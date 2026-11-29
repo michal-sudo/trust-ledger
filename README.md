@@ -51,3 +51,13 @@ MIT licence. Questions: michal@dolvero.com
 ### Staff-key signed replies (2 Nov 2026)
 
 A Dolvero reply published from the admin desk while a staff member is logged in is signed with the Dolvero staff key: Ed25519 over the reply hash (sha256 of the canonical reply payload). Its leaf payload is `{v: 1, kind: "reply", ...reply, signature: {method: "staff_key", alg: "ed25519", public_key_hex, signature, signer_user_id}}`, the public key is published in the feed as `staff_signing_key`, and `watchdog.mjs` verifies the signature as well as the leaf. A passkey-signed reply (device-bound) keeps the passkey assertion in its leaf as before.
+
+### Author edits and withdrawals (29 Nov 2026)
+
+The author of a review can edit or withdraw it. The signed original is never changed. Each change is a new version signed by the author in the same way as the review (verified e-mail, or a passkey whose challenge is the version hash), and it is its own leaf:
+
+```
+{v: 1, kind: "review_edit", edit: {v: 1, kind: "review_edit" | "review_withdraw", rid, review_id, supersedes, rating, title, body, ts}, signature: ...}
+```
+
+`supersedes` is the hash of the version it replaces, starting with the original review hash, so the versions of one review form a chain that cannot be reordered or have a link removed. In the feed a review carries `versions` (oldest first) and shows the latest wording; the earlier wording stays public. A withdrawal has no text: the review's status becomes `withdrawn`, the feed keeps only the hashes of the original and of every version, and the review leaves the rating. Dolvero cannot create a version; only the author's signed session can. `watchdog.mjs` checks each version's hash, its link to the previous one and its leaf.

@@ -25,6 +25,24 @@ for (const r of reviews) {
       if (leaf.toString('hex') !== r.leaf.leaf_hash) fail(`review ${r.id}: leaf hash`);
       if (r.leaf.sealed && climb(leaf, r.leaf.path) !== r.leaf.root) fail(`review ${r.id}: Merkle path does not reach root ${r.leaf.day}`); else if (r.leaf.sealed) ok(`review ${r.id} sealed in ${r.leaf.day}`);
     }
+    // Since 29 Nov 2026 the author can edit or withdraw a review. Each version is signed like the review, names the hash of
+    // the version it replaces ("supersedes", starting with the original review hash) and is its own leaf of kind review_edit.
+    let prevSha = r.payload_sha;
+    for (const v of r.versions || []) {
+      const pl = JSON.parse(v.payload);
+      if (createHash('sha256').update(v.payload).digest('hex') !== v.payload_sha) fail(`review ${r.id} version ${v.id}: payload hash`);
+      if (pl.supersedes !== prevSha || v.supersedes !== prevSha) fail(`review ${r.id} version ${v.id}: does not follow ${prevSha}`);
+      if (pl.rid !== JSON.parse(r.payload).rid) fail(`review ${r.id} version ${v.id}: belongs to another review`);
+      prevSha = v.payload_sha;
+      if (v.leaf) {
+        const vs = v.signature || {};
+        const sig = vs.method === 'passkey' ? { method: 'passkey', credential_sha: vs.credential_sha, alg: vs.alg, client_data_json: vs.client_data_json, authenticator_data: vs.authenticator_data, signature: vs.signature } : { method: 'session' };
+        const leaf = leafOf({ v: 1, kind: 'review_edit', edit: pl, signature: sig }, v.leaf.salt);
+        if (leaf.toString('hex') !== v.leaf.leaf_hash) fail(`review ${r.id} version ${v.id}: leaf hash`);
+        else if (v.leaf.sealed && climb(leaf, v.leaf.path) !== v.leaf.root) fail(`review ${r.id} version ${v.id}: Merkle path does not reach root ${v.leaf.day}`);
+        else if (v.leaf.sealed) ok(`review ${r.id} version ${v.id} sealed in ${v.leaf.day}`);
+      }
+    }
     // A reply leaf is its payload; a Dolvero reply signed with a passkey also carries the signature (same fields as a review).
     for (const x of r.replies || []) if (x.leaf) {
       const xs = x.signature || {};
