@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-11-30T05:21:01+00:00",
+    "generated_at": "2026-11-30T06:21:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -742,12 +742,12 @@
     ],
     "stats": {
         "count": 34,
-        "average": 4.26,
+        "average": 4.35,
         "distribution": {
-            "1": 4,
+            "1": 3,
             "2": 1,
             "3": 2,
-            "4": 2,
+            "4": 3,
             "5": 25
         },
         "partner_count": 0
@@ -853,13 +853,45 @@
                     "status": "confirmed"
                 }
             },
-            "rating": 1,
-            "title": "Worst Prop firm ever",
-            "body": "TRY Aqua funded is the best,I started dolvero in sep 5 instant accunt gone because of their hidden trading rules,my fifth account had a profit of $835 dollars never broken any rule while trading yesterday,i entered a buy entry by mistake and closed as soon as i can after 5 hours i close my profit they send an email my account failed prohibited strategies i tell them the buy wasnt part of the script i was entering sells,they tell ke i took 13 seconds and told me they make a decision today now they sent an email i failed my account lesson  is it can take you 3 weeks to get something right by the 4th week a $0,97 dollar mistake on a buy ruined everything,never buy from dolvero i been trading for 7 years never seen this before their 15% consistency rule is wack and there are hidden rules you wont know about until you prepare for a payout,i was only left with $700 to get my payout of $1100 they stopped it.",
+            "rating": 4,
+            "title": "Good",
+            "body": "I started dolvero in sep 5 instant accunt gone because of their hidden trading rules,my fifth account had a profit of $835 dollars never broken any rule while trading yesterday,i entered a buy entry by mistake and closed as soon as i can after 5 hours i close my profit they send an email my account failed prohibited strategies i tell them the buy wasnt part of the script i was entering sells,they tell ke i took 13 seconds and told me they make a decision today now they sent an email to reinstate ny account,lesson  is it can take you 3 weeks to get something right by the 4th week a $0,97 dollar mistake on a buy ruined everything,but their 15% consistency rule is not good wont lie it delays you to getting paid 30% is great idea dolvero i was only left with $700 to get my payout later on the team worked hard behind this and kept my account,follow your rules and follow Dolvero rules thats the way to gettibg a payout.",
             "lang": "en",
-            "original": null,
-            "versions": [],
-            "edited_at_utc": null,
+            "original": {
+                "rating": 1,
+                "title": "Worst Prop firm ever",
+                "body": "TRY Aqua funded is the best,I started dolvero in sep 5 instant accunt gone because of their hidden trading rules,my fifth account had a profit of $835 dollars never broken any rule while trading yesterday,i entered a buy entry by mistake and closed as soon as i can after 5 hours i close my profit they send an email my account failed prohibited strategies i tell them the buy wasnt part of the script i was entering sells,they tell ke i took 13 seconds and told me they make a decision today now they sent an email i failed my account lesson  is it can take you 3 weeks to get something right by the 4th week a $0,97 dollar mistake on a buy ruined everything,never buy from dolvero i been trading for 7 years never seen this before their 15% consistency rule is wack and there are hidden rules you wont know about until you prepare for a payout,i was only left with $700 to get my payout of $1100 they stopped it."
+            },
+            "versions": [
+                {
+                    "id": 5,
+                    "kind": "edit",
+                    "created_at_utc": "2026-11-30 05:40:13",
+                    "supersedes": "5c4c8b6c7b8c6d52c36461e3a77f7d2e20714a20c4a0fc3488d15d9808dae75a",
+                    "payload": "{\"body\":\"I started dolvero in sep 5 instant accunt gone because of their hidden trading rules,my fifth account had a profit of $835 dollars never broken any rule while trading yesterday,i entered a buy entry by mistake and closed as soon as i can after 5 hours i close my profit they send an email my account failed prohibited strategies i tell them the buy wasnt part of the script i was entering sells,they tell ke i took 13 seconds and told me they make a decision today now they sent an email to reinstate ny account,lesson  is it can take you 3 weeks to get something right by the 4th week a $0,97 dollar mistake on a buy ruined everything,but their 15% consistency rule is not good wont lie it delays you to getting paid 30% is great idea dolvero i was only left with $700 to get my payout later on the team worked hard behind this and kept my account,follow your rules and follow Dolvero rules thats the way to gettibg a payout.\",\"kind\":\"review_edit\",\"rating\":4,\"review_id\":36,\"rid\":\"2f038d93-21ed-439d-9f3a-ba281f2bb86b\",\"supersedes\":\"5c4c8b6c7b8c6d52c36461e3a77f7d2e20714a20c4a0fc3488d15d9808dae75a\",\"title\":\"Good\",\"ts\":\"2026-11-30T05:40:05Z\",\"v\":1}",
+                    "payload_sha": "e37cfb2556a392e9243124cb3ca5cfd15102bfcf21acf6dfa5ecf5fb098e1779",
+                    "signature": {
+                        "method": "passkey",
+                        "alg": -7,
+                        "credential_sha": "b49822316317e52d2d14a08a45e576035a2e6951ab176ee141a29cd96b0d8b9d",
+                        "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE5JSam6iZIUFO+p18gY3XlsC9v+of\nw6xG5h8epQ51EiPJg1JbmxrgFtWZzkAHIoosqi9YWTZskjr1+DjDk2MvJg==\n-----END PUBLIC KEY-----\n",
+                        "client_data_json": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiNDN6N0pWYWprdWtrTVNUTFBLWFAwVkVDdjg4aHJQYmZwZXoxLXdtT0YzayIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmRvbHZlcm8uY29tIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+                        "authenticator_data": "fvjRmJC4BnJAefbIjc1rNPzknijqBQN4oFPGh9rW9ccdAAAAAA",
+                        "signature": "MEUCICgHwAusPAVNcTAVo3GuytQp6mSoR9iwdKQU2uEvJ-CMAiEAkw3ED1hyUKlsWDPoBB4VDkoTzzPRl1BAOVem561Ffes"
+                    },
+                    "device": "mobile/Android",
+                    "rating": 4,
+                    "title": "Good",
+                    "body": "I started dolvero in sep 5 instant accunt gone because of their hidden trading rules,my fifth account had a profit of $835 dollars never broken any rule while trading yesterday,i entered a buy entry by mistake and closed as soon as i can after 5 hours i close my profit they send an email my account failed prohibited strategies i tell them the buy wasnt part of the script i was entering sells,they tell ke i took 13 seconds and told me they make a decision today now they sent an email to reinstate ny account,lesson  is it can take you 3 weeks to get something right by the 4th week a $0,97 dollar mistake on a buy ruined everything,but their 15% consistency rule is not good wont lie it delays you to getting paid 30% is great idea dolvero i was only left with $700 to get my payout later on the team worked hard behind this and kept my account,follow your rules and follow Dolvero rules thats the way to gettibg a payout.",
+                    "leaf": {
+                        "salt": "dda2508523cb37add1ff86d2426d2b61a1c02967ea80886aab07d3d46dc660b7",
+                        "leaf_hash": "410602ba91a35ee4cae0b1406ad5a50938a63294d5b43dd72414636462af5ff2",
+                        "day": "2026-11-30",
+                        "sealed": false
+                    }
+                }
+            ],
+            "edited_at_utc": "2026-11-30 05:40:13",
             "display_name": "Tshepiso M.",
             "handle": "tshepiso-m-b2da",
             "country": "ZA",
