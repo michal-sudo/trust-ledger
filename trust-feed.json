@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-02T02:21:01+00:00",
+    "generated_at": "2026-12-02T03:21:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -39,6 +39,12 @@
                     "tx": "10e4bd78f5be1c70b8994426a5b246c8214d2c9b0d6829535b0420320a850018",
                     "url": "https://base.easscan.org/attestation/view/0xe0bc6617da5a4fee18cf37bf953ab73ca0a8b0d71f96b74cb0fdb080a2cdda7b",
                     "tx_url": "https://basescan.org/tx/0x10e4bd78f5be1c70b8994426a5b246c8214d2c9b0d6829535b0420320a850018",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "AZI75RlmgIZ4LgLVxFxt_PLaACk2dtiABt9_KZsHphI",
+                    "url": "https://arweave.net/raw/AZI75RlmgIZ4LgLVxFxt_PLaACk2dtiABt9_KZsHphI",
+                    "view_url": "https://viewblock.io/arweave/tx/AZI75RlmgIZ4LgLVxFxt_PLaACk2dtiABt9_KZsHphI",
                     "status": "confirmed"
                 }
             }
@@ -4005,8 +4011,31 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-10-07",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 7.82% ($410.51 from peak $5,249.98), exceeding the trailing limit of 5.0% ($262.50). The lowest equity was $4,839.47 on 2026-11-10 at 11:23:47.104 (MT5 server time), $148.01 below the floor of $4,987.48; the measurement error bound for that day is $0.74. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 7.82% ($410.51 from peak $5,249.98), exceeding the trailing limit of 5.0% ($262.50). The lowest equity was $4,839.47 on 2026-11-10 at 11:23:47.104 (MT5 server time), $148.01 below the floor of $4,987.48; the measurement error bound for that day is $0.74. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-02 02:53:25",
+                        "agreement": {
+                            "no": "DLV-RLA-2610-03535",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "ee8e09cc186f05ad0a4b908822cb20306cb0c9ba69972e43a20bbf8a156fd7cc",
+                            "signed_at_utc": "2026-10-29 05:32:19",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2610-6379-3C7C"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2610078633-trailing-dd.html",
+                        "proof": {
+                            "salt": "c06e1bec2cefd1ce9b40284d736d48630ee74a574800183d29a2d3992d7f6c7c",
+                            "leaf_hash": "1eda27764bf900bda984607d1a59c3b951e1834eb36cd3468e854e6929aab33e",
+                            "day": "2026-12-02",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [
                     {
                         "paid_on": "2026-11-05",
