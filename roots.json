@@ -3,7 +3,15 @@
   "day": "2026-12-01",
   "root": "912de23c7b7669e5bf91eb799ad0859a76d1675104365b68155cf406c22a32b7",
   "bitcoin_block": null,
-  "chain": []
+  "chain": {
+   "base": {
+    "uid": "0xe0bc6617da5a4fee18cf37bf953ab73ca0a8b0d71f96b74cb0fdb080a2cdda7b",
+    "tx": "10e4bd78f5be1c70b8994426a5b246c8214d2c9b0d6829535b0420320a850018",
+    "url": "https://base.easscan.org/attestation/view/0xe0bc6617da5a4fee18cf37bf953ab73ca0a8b0d71f96b74cb0fdb080a2cdda7b",
+    "tx_url": "https://basescan.org/tx/0x10e4bd78f5be1c70b8994426a5b246c8214d2c9b0d6829535b0420320a850018",
+    "status": "confirmed"
+   }
+  }
  },
  {
   "day": "2026-11-30",
