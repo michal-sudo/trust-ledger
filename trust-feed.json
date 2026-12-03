@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-03T01:20:02+00:00",
+    "generated_at": "2026-12-03T02:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -29,8 +29,8 @@
         {
             "day": "2026-12-02",
             "root": "5bf075f08fa75f7da2cc9fc96c59e1a886b33f396e290fc71e82919f1f317b12",
-            "ots_status": "pending",
-            "bitcoin_block": null,
+            "ots_status": "complete",
+            "bitcoin_block": 978548,
             "sealed_at_utc": "2026-12-03 00:20:08",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-02",
             "chain": {
@@ -39,6 +39,12 @@
                     "tx": "e6a791b3812865ed831974d29f46437af86707c3efe3699b2c3cc7d622ccb167",
                     "url": "https://base.easscan.org/attestation/view/0xd432c6814a0bd7dc59431047fe1fe1cdbb0752e8ec3556d57399c8b51adbd5e1",
                     "tx_url": "https://basescan.org/tx/0xe6a791b3812865ed831974d29f46437af86707c3efe3699b2c3cc7d622ccb167",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "muDxnXj7vG14f_a9mIHHS3oltTA3Phod-4lEIZ3E1Bg",
+                    "url": "https://arweave.net/raw/muDxnXj7vG14f_a9mIHHS3oltTA3Phod-4lEIZ3E1Bg",
+                    "view_url": "https://viewblock.io/arweave/tx/muDxnXj7vG14f_a9mIHHS3oltTA3Phod-4lEIZ3E1Bg",
                     "status": "confirmed"
                 }
             }
@@ -4118,8 +4124,8 @@
                                 }
                             ],
                             "root": "5bf075f08fa75f7da2cc9fc96c59e1a886b33f396e290fc71e82919f1f317b12",
-                            "ots_status": "pending",
-                            "bitcoin_block": null,
+                            "ots_status": "complete",
+                            "bitcoin_block": 978548,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-02"
                         }
                     }
