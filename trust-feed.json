@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-05T16:21:02+00:00",
+    "generated_at": "2026-12-05T17:21:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -856,18 +856,77 @@
         }
     ],
     "stats": {
-        "count": 37,
-        "average": 4.41,
+        "count": 38,
+        "average": 4.42,
         "distribution": {
             "1": 3,
             "2": 1,
             "3": 2,
             "4": 3,
-            "5": 28
+            "5": 29
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 40,
+            "rid": "4f56b2d4-b0b8-47e2-b480-73c01fc737e4",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-05 16:49:44",
+            "payload_sha": "89b18502d52196233daa781ff93d077e4a33b1842d68da1e3f86e18e4b8ed1af",
+            "prev": "7d969b6ac81600c4b56e4bafbba804a7369a6e4d1067d6e7bca9f1f18844e62a",
+            "leaf": {
+                "salt": "df90ab380d0c40ca7b36a40e8adebf4102c5b8e4016bda320025c81c49574eed",
+                "leaf_hash": "03576cb74ef830df22505ea6833c53c7504292f31544b55d68fba8b651cc1e5b",
+                "day": "2026-12-05",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x6d3ac64b799fa507d06cece5ff6fdc3f5ab62aceb0223d0049246a2142066253",
+                    "tx": "549ecaa32474ba27133ef35cc14223ef187d714347e135f06ba31a5b3b04e45c",
+                    "url": "https://base.easscan.org/attestation/view/0x6d3ac64b799fa507d06cece5ff6fdc3f5ab62aceb0223d0049246a2142066253",
+                    "tx_url": "https://basescan.org/tx/0x549ecaa32474ba27133ef35cc14223ef187d714347e135f06ba31a5b3b04e45c",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "k32C7IK_S5aKeYxNmuvYwg544GF4WieScY5N-6sjzNs",
+                    "url": "https://arweave.net/raw/k32C7IK_S5aKeYxNmuvYwg544GF4WieScY5N-6sjzNs",
+                    "view_url": "https://viewblock.io/arweave/tx/k32C7IK_S5aKeYxNmuvYwg544GF4WieScY5N-6sjzNs",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 5,
+            "title": "Clear rules",
+            "body": "Perfect support so far, clear rules, and no issues yet.",
+            "lang": "cs",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Petr S.",
+            "handle": "petr-s-a0f4",
+            "country": "CZ",
+            "ip_country": "CZ",
+            "device": "desktop/Windows",
+            "payload": "{\"account_login\":\"LIVE2611070186\",\"body\":\"Perfect support so far, clear rules, and no issues yet.\",\"country\":\"CZ\",\"display_name\":\"Petr S.\",\"handle\":\"petr-s-a0f4\",\"kind\":\"review\",\"lang\":\"cs\",\"prev\":\"7d969b6ac81600c4b56e4bafbba804a7369a6e4d1067d6e7bca9f1f18844e62a\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-11-07\",\"rating\":5,\"rid\":\"4f56b2d4-b0b8-47e2-b480-73c01fc737e4\",\"title\":\"Clear rules\",\"ts\":\"2026-12-05T16:49:44Z\",\"v\":1}",
+            "signature": {
+                "method": "session"
+            },
+            "account": {
+                "login": "LIVE2611070186",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-11-07",
+                "status": "funded",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 39,
             "rid": "a90e53e4-0b02-4005-9b65-2583ba011305",
@@ -894,7 +953,7 @@
                     "id": "2WsKwKp86iCZIJ6YZdiXSkKJKFDCzEsx2D6h35VlShY",
                     "url": "https://arweave.net/raw/2WsKwKp86iCZIJ6YZdiXSkKJKFDCzEsx2D6h35VlShY",
                     "view_url": "https://viewblock.io/arweave/tx/2WsKwKp86iCZIJ6YZdiXSkKJKFDCzEsx2D6h35VlShY",
-                    "status": "sent"
+                    "status": "confirmed"
                 }
             },
             "rating": 5,
