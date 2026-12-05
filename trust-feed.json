@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-05T18:21:01+00:00",
+    "generated_at": "2026-12-05T19:21:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -856,18 +856,180 @@
         }
     ],
     "stats": {
-        "count": 39,
-        "average": 4.44,
+        "count": 40,
+        "average": 4.43,
         "distribution": {
             "1": 3,
             "2": 1,
             "3": 2,
-            "4": 3,
+            "4": 4,
             "5": 30
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 42,
+            "rid": "446aa6c9-e527-47ed-93e1-da18feacbe40",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-05 18:38:26",
+            "payload_sha": "fa2f13839d1a4e6a5c8a84888493b0a767321f9bd850d01e8a089c33eaa34420",
+            "prev": "3f245b250e8f5b88848270adaa07ef1cdf3612381cd5b05f2c7cf2e430f686b6",
+            "leaf": {
+                "salt": "fc302e826b1bf261feb267ee7338a60b7c8f4697a52a10cfb28d962ca4cb9f7a",
+                "leaf_hash": "5409b0e139833ea9441c803165cef892e51eceb60005c89a61cacae5bf3054bc",
+                "day": "2026-12-05",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0xff2e5754fa6b1b701799121d7de20a34df8dc53395b83fbed87697a040983564",
+                    "tx": "4efed322b3cc83172cc82e13f8143429351d4883e1b51e7bb12bd9dc1e27ccd4",
+                    "url": "https://base.easscan.org/attestation/view/0xff2e5754fa6b1b701799121d7de20a34df8dc53395b83fbed87697a040983564",
+                    "tx_url": "https://basescan.org/tx/0x4efed322b3cc83172cc82e13f8143429351d4883e1b51e7bb12bd9dc1e27ccd4",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "tNEvZC0OkLn0Z8doDXIJlUGYE2hCFGi8hhXdzf6BkQw",
+                    "url": "https://arweave.net/raw/tNEvZC0OkLn0Z8doDXIJlUGYE2hCFGi8hhXdzf6BkQw",
+                    "view_url": "https://viewblock.io/arweave/tx/tNEvZC0OkLn0Z8doDXIJlUGYE2hCFGi8hhXdzf6BkQw",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 4,
+            "title": "I liked this one",
+            "body": "Very good price for instant account but 15% consistency rule is a bit overkill",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Martin",
+            "handle": "martin-l-13d5",
+            "country": "SK",
+            "ip_country": "SK",
+            "device": "mobile/Android",
+            "payload": "{\"account_login\":\"LIVE2611052581\",\"body\":\"Very good price for instant account but 15% consistency rule is a bit overkill\",\"country\":\"SK\",\"display_name\":\"Martin\",\"handle\":\"martin-l-13d5\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"3f245b250e8f5b88848270adaa07ef1cdf3612381cd5b05f2c7cf2e430f686b6\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-11-05\",\"rating\":4,\"rid\":\"446aa6c9-e527-47ed-93e1-da18feacbe40\",\"title\":\"I liked this one\",\"ts\":\"2026-12-05T18:38:26Z\",\"v\":1}",
+            "signature": {
+                "method": "session"
+            },
+            "account": {
+                "login": "LIVE2611052581",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-11-05",
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Payout Withdrawal",
+                        "detail": "After your payout of $328.87 (PAY-2026-1985), $469.81 of profit was settled from the account (your share plus the firm's share), which brought the balance to $5,000.00. That is at or below the trailing drawdown floor of $5,196.32 (high-water mark $5,469.81 minus 5%). The trailing floor never descends, so the account is closed. This is the standard outcome of a full payout on a trailing-drawdown account: you broke no trading rule, and your profit is secured.",
+                        "summary": "After your payout of $328.87 (PAY-2026-1985), $469.81 of profit was settled from the account (your share plus the firm's share), which brought the balance to $5,000.00. That is at or below the trailing drawdown floor of $5,196.32 (high-water mark $5,469.81 minus 5%). The trailing floor never descends, so the account is closed.",
+                        "items": [
+                            "This is the standard outcome of a full payout on a trailing-drawdown account: you broke no trading rule, and your profit is secured."
+                        ],
+                        "items_label": "Further detail",
+                        "detected_at_utc": "2026-11-19 09:40:07",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-04357",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "c69d780cb1994a7bc5fe7ed860689a7957e78a66708709440bada77cc37065a4",
+                            "signed_at_utc": "2026-11-05 06:28:57",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-6023-8BD0"
+                        },
+                        "report_url": null,
+                        "proof": {
+                            "salt": "249b839b4056a1724131ddc7d4969925084053958de50f0f8d295ed78e306d6d",
+                            "leaf_hash": "a2318f9df011ca0f0833c72921c55a7d5292da2f416faf0e02135dc6d5d90e49",
+                            "day": "2026-11-19",
+                            "sealed": true,
+                            "index": 6197,
+                            "path": [
+                                {
+                                    "side": "L",
+                                    "hash": "5de4f474d2cb0f16c57aeabba931842b34bada00e6142e7c293b676cdfb511fb"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "ad1525d3355b678ce9e49e36f4e329d0203b525166dfa784e0f2e44ca308e2a0"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "2845686c145b3c18934de72c29136b75ccd4b648f8d6936e88e89cfaba56c706"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "572f444ff415c215f91bf5b36443ce44aaa717c463d5af48812bc3f3a7971f9e"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "0bc76d1b2b59c806e94bd3d26dd978936f437d047edfd4bde246561bfbba9489"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "d6acf0afe51d54fc4564e7caaffc14b16d588cd17c43bfa03c4d629b60a4625a"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "b6d35367859a859754fb80b6ab5a293a8d8763d58ac2117002f5ce6d3a1c0227"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "99c14adc262282ea87b8bfd1736fb050ae23637cff79bf7fc427a0d9c53cd306"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "9abc9a2919c8884c855acd0d9c850cc84003389005cbaf3e6018d864f051bd38"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "ea9012e4f203a7240aaf290b3e32e4a098d1a29b76badfea085babd8640ec0f9"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "5b6e3383c8c6afcd226bb0d5e9b713e6b1adabb46e5e2aab643a90c42235474c"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "690313dfb5de06e625ca60d3e9a1bb26444c9b136d1841ab4a0d5d9914ed0d58"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "7961a65d99451897fe6a7db6022186f3cb155df7f6c5119bcafb2d68cc5f0042"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "9c93f8c77dafc519e35429846463acc0c421ccdce997819e0996d8454300f769"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "5b9536f95d6815f30bf6e85ef8c35957b0e1ccf2248cb076256706b48897cfd5"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "6acec457f8f288adfc6178eddae81571ba905f01e484b9ba1465a5b2a0a2d504"
+                                }
+                            ],
+                            "root": "6a44c38c9a4e3658390f061bc321f5b3e5218f58dac9ddbbd06d43b52c32e9fa",
+                            "ots_status": "complete",
+                            "bitcoin_block": 976658,
+                            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-19"
+                        }
+                    }
+                ],
+                "payouts": [
+                    {
+                        "paid_on": "2026-11-19",
+                        "amount_usd": 328.87,
+                        "code": "DLV-TOQTIM-844E38",
+                        "verify_url": "https://app.dolvero.com/verify?code=DLV-TOQTIM-844E38"
+                    }
+                ],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 41,
             "rid": "d3e1115a-b90b-4be0-91e8-fad857808f96",
