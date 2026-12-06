@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-06T05:21:02+00:00",
+    "generated_at": "2026-12-06T06:21:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1486,11 +1486,37 @@
             },
             "rating": 5,
             "title": "Best prop firm",
-            "body": "First of all thanks to the dolvero prop firm especially ceo michal sir payout approved in 5 mins and processed in 15 mins that money was very important to me for my dad's medical treatment I always remember the prop firm I am trade or not. And one more thing I do not follow the rules but they give me full payout without deduction.overall best funding company trust me guys you don't regret I am sure💯",
+            "body": "First of all thanks to the dolvero prop firm especially ceo michal sir payout approved in 5 mins and processed in 15 mins that money was very important to me for my dad's medical treatment I always remember the prop firm I am trade or not. And one more thing I do not follow the one rule grid trading they give one time exception with warning.but they give me full payout without deduction.overall best funding company trust me guys you don't regret I am sure💯",
             "lang": "en",
-            "original": null,
-            "versions": [],
-            "edited_at_utc": null,
+            "original": {
+                "rating": 5,
+                "title": "Best prop firm",
+                "body": "First of all thanks to the dolvero prop firm especially ceo michal sir payout approved in 5 mins and processed in 15 mins that money was very important to me for my dad's medical treatment I always remember the prop firm I am trade or not. And one more thing I do not follow the rules but they give me full payout without deduction.overall best funding company trust me guys you don't regret I am sure💯"
+            },
+            "versions": [
+                {
+                    "id": 6,
+                    "kind": "edit",
+                    "created_at_utc": "2026-12-06 05:55:29",
+                    "supersedes": "50ac59cc5c6d047b16460be0ce20bbb176e1643d6fe9ebfb89569f7f267a019f",
+                    "payload": "{\"body\":\"First of all thanks to the dolvero prop firm especially ceo michal sir payout approved in 5 mins and processed in 15 mins that money was very important to me for my dad's medical treatment I always remember the prop firm I am trade or not. And one more thing I do not follow the one rule grid trading they give one time exception with warning.but they give me full payout without deduction.overall best funding company trust me guys you don't regret I am sure💯\",\"kind\":\"review_edit\",\"rating\":5,\"review_id\":39,\"rid\":\"a90e53e4-0b02-4005-9b65-2583ba011305\",\"supersedes\":\"50ac59cc5c6d047b16460be0ce20bbb176e1643d6fe9ebfb89569f7f267a019f\",\"title\":\"Best prop firm\",\"ts\":\"2026-12-06T05:55:29Z\",\"v\":1}",
+                    "payload_sha": "868894920e0724b76af9d11a0775545e0dc92e4d11e8cdae37b8dabf3ae77d40",
+                    "signature": {
+                        "method": "session"
+                    },
+                    "device": "mobile/Android",
+                    "rating": 5,
+                    "title": "Best prop firm",
+                    "body": "First of all thanks to the dolvero prop firm especially ceo michal sir payout approved in 5 mins and processed in 15 mins that money was very important to me for my dad's medical treatment I always remember the prop firm I am trade or not. And one more thing I do not follow the one rule grid trading they give one time exception with warning.but they give me full payout without deduction.overall best funding company trust me guys you don't regret I am sure💯",
+                    "leaf": {
+                        "salt": "a9872e031bc6b9d7dd77f868694589e77d45fd13f183d63db7172c94d32d3a35",
+                        "leaf_hash": "ae75e5554b01d169af8b639c68e57374ef11ebdf97b3ec56eda040751269036e",
+                        "day": "2026-12-06",
+                        "sealed": false
+                    }
+                }
+            ],
+            "edited_at_utc": "2026-12-06 05:55:29",
             "display_name": "Paul Antony V.",
             "handle": "paul-antony-v-6864",
             "country": "IN",
