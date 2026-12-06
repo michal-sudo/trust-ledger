@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-06T00:21:01+00:00",
+    "generated_at": "2026-12-06T01:21:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -29,11 +29,19 @@
         {
             "day": "2026-12-05",
             "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-            "ots_status": "pending",
-            "bitcoin_block": null,
+            "ots_status": "complete",
+            "bitcoin_block": 978947,
             "sealed_at_utc": "2026-12-06 00:20:05",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05",
-            "chain": []
+            "chain": {
+                "base": {
+                    "uid": "0xb5d013168a76870ce61a3c4156161d3d52fa90b6de7bef1e8cacc1821d945dc9",
+                    "tx": "771171743fb899fe65a89010472954dc9db78f539c79fc030a400014bfcec9fa",
+                    "url": "https://base.easscan.org/attestation/view/0xb5d013168a76870ce61a3c4156161d3d52fa90b6de7bef1e8cacc1821d945dc9",
+                    "tx_url": "https://basescan.org/tx/0x771171743fb899fe65a89010472954dc9db78f539c79fc030a400014bfcec9fa",
+                    "status": "confirmed"
+                }
+            }
         },
         {
             "day": "2026-12-04",
@@ -958,8 +966,8 @@
                     }
                 ],
                 "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-                "ots_status": "pending",
-                "bitcoin_block": null,
+                "ots_status": "complete",
+                "bitcoin_block": 978947,
                 "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05"
             },
             "chain": {
@@ -1191,8 +1199,8 @@
                     }
                 ],
                 "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-                "ots_status": "pending",
-                "bitcoin_block": null,
+                "ots_status": "complete",
+                "bitcoin_block": 978947,
                 "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05"
             },
             "chain": {
@@ -1321,8 +1329,8 @@
                     }
                 ],
                 "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-                "ots_status": "pending",
-                "bitcoin_block": null,
+                "ots_status": "complete",
+                "bitcoin_block": 978947,
                 "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05"
             },
             "chain": {
@@ -1451,8 +1459,8 @@
                     }
                 ],
                 "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-                "ots_status": "pending",
-                "bitcoin_block": null,
+                "ots_status": "complete",
+                "bitcoin_block": 978947,
                 "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05"
             },
             "chain": {
@@ -1684,8 +1692,8 @@
                     }
                 ],
                 "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-                "ots_status": "pending",
-                "bitcoin_block": null,
+                "ots_status": "complete",
+                "bitcoin_block": 978947,
                 "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05"
             },
             "chain": {
@@ -2010,8 +2018,8 @@
                     }
                 ],
                 "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae",
-                "ots_status": "pending",
-                "bitcoin_block": null,
+                "ots_status": "complete",
+                "bitcoin_block": 978947,
                 "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-05"
             },
             "chain": {
