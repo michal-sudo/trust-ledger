@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-07T07:20:02+00:00",
+    "generated_at": "2026-12-07T08:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -902,18 +902,91 @@
         }
     ],
     "stats": {
-        "count": 40,
-        "average": 4.43,
+        "count": 41,
+        "average": 4.41,
         "distribution": {
             "1": 3,
             "2": 1,
             "3": 2,
-            "4": 4,
+            "4": 5,
             "5": 30
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 43,
+            "rid": "e0120902-566d-43e4-8abf-47d013ce702e",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-07 07:28:01",
+            "payload_sha": "e089647fdb70c0d31dc61b18606b297974a8e8632d7bd7f841fcb4d9a9dbd8b9",
+            "prev": "5409b0e139833ea9441c803165cef892e51eceb60005c89a61cacae5bf3054bc",
+            "leaf": {
+                "salt": "a7d737614e3bc3b64623fd4ab6b9449af902265904c1ad70bd5c077d87b458fa",
+                "leaf_hash": "d3671756e2966788a9ca900c4dbea4762d2b05fe9491545e39f9e32b6d8b5a15",
+                "day": "2026-12-07",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0xeed0f121077411d6d10b3b068a0b151e50e570952605812eb533a929d075d669",
+                    "tx": "3cd9b811d42262412285e930e6bfca461ef167e666b15c8fb7fbf301ee1c8ce8",
+                    "url": "https://base.easscan.org/attestation/view/0xeed0f121077411d6d10b3b068a0b151e50e570952605812eb533a929d075d669",
+                    "tx_url": "https://basescan.org/tx/0x3cd9b811d42262412285e930e6bfca461ef167e666b15c8fb7fbf301ee1c8ce8",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "VsDJnYIqMzbKqvLb-c2jevy4c34DuB2kHgiVDtrDdh4",
+                    "url": "https://arweave.net/raw/VsDJnYIqMzbKqvLb-c2jevy4c34DuB2kHgiVDtrDdh4",
+                    "view_url": "https://viewblock.io/arweave/tx/VsDJnYIqMzbKqvLb-c2jevy4c34DuB2kHgiVDtrDdh4",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 4,
+            "title": "I've had a really great experience with Dolvero so far.",
+            "body": "I've had a really great experience with Dolvero so far. The support team is always helpful and responsive, and one of the best things is the affordable entry fee, which makes it accessible to more traders. I also appreciate that the CEO is a trader himself, so he understands the challenges traders face and knows what matters to them. Overall, a very positive experience, and I look forward to continuing with Dolvero!",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Abdulrehman A.",
+            "handle": "abdulrehman-a-7b8a",
+            "country": "PK",
+            "ip_country": "PK",
+            "device": "desktop/other",
+            "payload": "{\"account_login\":\"LIVE2610063512\",\"body\":\"I've had a really great experience with Dolvero so far. The support team is always helpful and responsive, and one of the best things is the affordable entry fee, which makes it accessible to more traders. I also appreciate that the CEO is a trader himself, so he understands the challenges traders face and knows what matters to them. Overall, a very positive experience, and I look forward to continuing with Dolvero!\",\"country\":\"PK\",\"display_name\":\"Abdulrehman A.\",\"handle\":\"abdulrehman-a-7b8a\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"5409b0e139833ea9441c803165cef892e51eceb60005c89a61cacae5bf3054bc\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-10-06\",\"rating\":4,\"rid\":\"e0120902-566d-43e4-8abf-47d013ce702e\",\"title\":\"I've had a really great experience with Dolvero so far.\",\"ts\":\"2026-12-07T07:27:51Z\",\"v\":1}",
+            "signature": {
+                "method": "passkey",
+                "alg": -7,
+                "credential_sha": "90129384fd933da671d0f09441a5e49eb3ae5f6764a5b8aaf2bca885779205bb",
+                "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQ2MyJE4DmJ/nh/RELfcXmofkLWBk\nfPpXj00ID461sZZeb95/9E48in0ZwbZ9+EQh0ISkSi9G9UZLoUM+Fb4ouQ==\n-----END PUBLIC KEY-----\n",
+                "client_data_json": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiNElsa2Y5dHd3Tk1keGhzWVlHc3BlWFNvNkdNdGU5ZjRRZnkwMmFuYjJMayIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmRvbHZlcm8uY29tIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+                "authenticator_data": "fvjRmJC4BnJAefbIjc1rNPzknijqBQN4oFPGh9rW9ccFaxZf_w",
+                "signature": "MEQCIGu-fYuZJ3STYC4tAkXeCWo2SsSgkFQlZ0LrkfCpDGaLAiBSyawWP68wJKbhFhlAQll_CEn9zQu360krMCKdMNTDkA"
+            },
+            "account": {
+                "login": "LIVE2610063512",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-10-06",
+                "status": "closed",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": [
+                    {
+                        "paid_on": "2026-09-14",
+                        "account_login": "LIVE2608162508",
+                        "amount_usd": 235,
+                        "code": "DLV-TLD6S1-44E4B0",
+                        "verify_url": "https://app.dolvero.com/verify?code=DLV-TLD6S1-44E4B0"
+                    }
+                ]
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 42,
             "rid": "446aa6c9-e527-47ed-93e1-da18feacbe40",
