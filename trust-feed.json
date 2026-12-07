@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-07T13:20:02+00:00",
+    "generated_at": "2026-12-07T14:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -902,18 +902,77 @@
         }
     ],
     "stats": {
-        "count": 42,
-        "average": 4.43,
+        "count": 43,
+        "average": 4.42,
         "distribution": {
             "1": 3,
             "2": 1,
             "3": 2,
-            "4": 5,
+            "4": 6,
             "5": 31
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 45,
+            "rid": "97e7f4ae-9e3e-4bde-a956-2ee0a4a70d92",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-07 14:09:53",
+            "payload_sha": "8f67adff38116add3516035406a0fde50f9ac6b7d73765ad2f5a780ba0d58e12",
+            "prev": "f0ea80d4ec6ef0f5260a21fef17b953b59f4ae38ed9867b312422a8c90fe1236",
+            "leaf": {
+                "salt": "79e8e48f810c6ee0eb89af50c22334cd1d04796f5bc89996b002f0fe53ddaf72",
+                "leaf_hash": "5b9a64ae01943641d6832c3afc80963650622b8ac81c6f98ee0c3c980dddbcbb",
+                "day": "2026-12-07",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x7b35b93f69594454fca6a232e963132b0832130dbeedc1024720e03f004ace63",
+                    "tx": "2131a55fe17568c393d4e7f11494bda2db17b75c0d5121488903b38ff38f2141",
+                    "url": "https://base.easscan.org/attestation/view/0x7b35b93f69594454fca6a232e963132b0832130dbeedc1024720e03f004ace63",
+                    "tx_url": "https://basescan.org/tx/0x2131a55fe17568c393d4e7f11494bda2db17b75c0d5121488903b38ff38f2141",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "ywJlIQ_DX07di8t7hVYJvIzPrYX3BUBNYNb2CAiTg7I",
+                    "url": "https://arweave.net/raw/ywJlIQ_DX07di8t7hVYJvIzPrYX3BUBNYNb2CAiTg7I",
+                    "view_url": "https://viewblock.io/arweave/tx/ywJlIQ_DX07di8t7hVYJvIzPrYX3BUBNYNb2CAiTg7I",
+                    "status": "sent"
+                }
+            },
+            "rating": 4,
+            "title": "1st 3 Months with Dolvero",
+            "body": "I started using Prop firms around 6 months ago and I blew too many accounts mainly because of what I thought were very strange rules like holding a trade for less than a minute.  A friend recommended Dolvero and although there offering is not as big as some firms, ie. no futures (At the moment I understand), I found them very approachable via Customer Support.  When I have had email conversations with Michel, he was very helpful.\n\nNow things are not perfect but they seem to be putting a lot of effort into their offering which cannot be a bad thing.  I look forward to staying with them as I learn the ropes of trading prop firms.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Peter N.",
+            "handle": "peter-n-0eda",
+            "country": "GB",
+            "ip_country": "GB",
+            "device": "desktop/Windows",
+            "payload": "{\"account_login\":\"EVAL2609276075\",\"body\":\"I started using Prop firms around 6 months ago and I blew too many accounts mainly because of what I thought were very strange rules like holding a trade for less than a minute.  A friend recommended Dolvero and although there offering is not as big as some firms, ie. no futures (At the moment I understand), I found them very approachable via Customer Support.  When I have had email conversations with Michel, he was very helpful.\\n\\nNow things are not perfect but they seem to be putting a lot of effort into their offering which cannot be a bad thing.  I look forward to staying with them as I learn the ropes of trading prop firms.\",\"country\":\"GB\",\"display_name\":\"Peter N.\",\"handle\":\"peter-n-0eda\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"f0ea80d4ec6ef0f5260a21fef17b953b59f4ae38ed9867b312422a8c90fe1236\",\"product\":\"$5,000 MT5 Evaluation\",\"purchased_on\":\"2026-09-27\",\"rating\":4,\"rid\":\"97e7f4ae-9e3e-4bde-a956-2ee0a4a70d92\",\"title\":\"1st 3 Months with Dolvero\",\"ts\":\"2026-12-07T14:09:53Z\",\"v\":1}",
+            "signature": {
+                "method": "session"
+            },
+            "account": {
+                "login": "EVAL2609276075",
+                "product": "$5,000 MT5 Evaluation",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-09-27",
+                "status": "active",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 44,
             "rid": "d8533c5f-b5f9-4c82-8005-428572b67504",
