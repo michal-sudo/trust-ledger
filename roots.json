@@ -2,7 +2,7 @@
  {
   "day": "2026-12-06",
   "root": "47727e7e44af393ca9d1a915ce08450aecbb0065a0c6446d961c429e9a18c21d",
-  "bitcoin_block": null,
+  "bitcoin_block": 979091,
   "chain": {
    "base": {
     "uid": "0xdaf45e125eb75d67fe4690b1209923463a4a369e4b5037e312677dda6cc6d29e",
