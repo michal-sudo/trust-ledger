@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-07T18:20:01+00:00",
+    "generated_at": "2026-12-07T19:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -902,18 +902,77 @@
         }
     ],
     "stats": {
-        "count": 44,
-        "average": 4.43,
+        "count": 45,
+        "average": 4.44,
         "distribution": {
             "1": 3,
             "2": 1,
             "3": 2,
             "4": 6,
-            "5": 32
+            "5": 33
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 47,
+            "rid": "7c56411a-fcd1-4b0e-8604-1c16e995f9bc",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-07 19:08:48",
+            "payload_sha": "1c64107a19118cddb026a32e2e19afb5d046fea60299096e9166a48b76582d9d",
+            "prev": "725f23748471c8a9e97235c99eb8b59690293c59b8ddd509c14ced3124b3697c",
+            "leaf": {
+                "salt": "393ceec7ed297d67e11737c33dbd035ebe0358420b7797989e6022a19a1853f5",
+                "leaf_hash": "af0367b5a23cbdcf8bcc153c4972b66cabd9009989c6fc4e57e411ed4a5c75da",
+                "day": "2026-12-07",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x1cbfa6c225e7b731c4baf46c69f2d1d420b8b396ca67f55c054e33c71d9d5d15",
+                    "tx": "edc9162073e41edd30708481be445df0fe5d03861b11bc53d6b3759c8958be13",
+                    "url": "https://base.easscan.org/attestation/view/0x1cbfa6c225e7b731c4baf46c69f2d1d420b8b396ca67f55c054e33c71d9d5d15",
+                    "tx_url": "https://basescan.org/tx/0xedc9162073e41edd30708481be445df0fe5d03861b11bc53d6b3759c8958be13",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "n-lqB7cnHvkANngUewwq8oXgyMnQOgZYRnhDnT2-oDs",
+                    "url": "https://arweave.net/raw/n-lqB7cnHvkANngUewwq8oXgyMnQOgZYRnhDnT2-oDs",
+                    "view_url": "https://viewblock.io/arweave/tx/n-lqB7cnHvkANngUewwq8oXgyMnQOgZYRnhDnT2-oDs",
+                    "status": "sent"
+                }
+            },
+            "rating": 5,
+            "title": "Why I’m sticking with Dolvero even though I’m still at breakeven",
+            "body": "Most glowing prop firm reviews are written right after someone hits a big payout. Mine is different. I’ve been trading with Dolvero since October, and I’m still grinding around breakeven — no payout yet. So why bother writing this? Because you don’t see a firm’s true colors when everything goes smoothly, you see them when something breaks.\n\nLet’s be real: in this industry, most firms hide behind fine print the second a technical glitch happens or a trader makes an honest slip-up. Dolvero is a young company, so it has its growing pains — I’ve dealt with broker-side spread spikes and a server disconnect that left me stuck in a losing trade (fair enough, it took a second reach-out via Discord to get that one sorted). Another time, I flat-out forgot to apply a promo code — totally my fault.\n\nEvery single time, instead of brushing me off with template rules, the team actually looked at the facts, acted fairly, and restored my balance — even on my own mistake. Knowing the CEO Michal stays genuinely accessible and actually steps in to help regular traders says everything about the culture here.\n\nRight now, I’m going through a tough financial stretch where every dollar counts. Having a firm with transparent rules, a clean dashboard, affordable small accounts, and a massive range of instruments — indices, metals, forex, and crypto, with a genuinely wide selection even on a standard classic account — means a lot when you’re trying to build consistency without fearing unfair traps.\n\nIgnore the noise. If you trade honestly and respect the rules, Dolvero has your back. Still fighting for that first payout — and glad I’m doing it here.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Andrii S.",
+            "handle": "andrii-s-adac",
+            "country": "UA",
+            "ip_country": "UA",
+            "device": "desktop/Windows",
+            "payload": "{\"account_login\":\"LIVE2610179309\",\"body\":\"Most glowing prop firm reviews are written right after someone hits a big payout. Mine is different. I’ve been trading with Dolvero since October, and I’m still grinding around breakeven — no payout yet. So why bother writing this? Because you don’t see a firm’s true colors when everything goes smoothly, you see them when something breaks.\\n\\nLet’s be real: in this industry, most firms hide behind fine print the second a technical glitch happens or a trader makes an honest slip-up. Dolvero is a young company, so it has its growing pains — I’ve dealt with broker-side spread spikes and a server disconnect that left me stuck in a losing trade (fair enough, it took a second reach-out via Discord to get that one sorted). Another time, I flat-out forgot to apply a promo code — totally my fault.\\n\\nEvery single time, instead of brushing me off with template rules, the team actually looked at the facts, acted fairly, and restored my balance — even on my own mistake. Knowing the CEO Michal stays genuinely accessible and actually steps in to help regular traders says everything about the culture here.\\n\\nRight now, I’m going through a tough financial stretch where every dollar counts. Having a firm with transparent rules, a clean dashboard, affordable small accounts, and a massive range of instruments — indices, metals, forex, and crypto, with a genuinely wide selection even on a standard classic account — means a lot when you’re trying to build consistency without fearing unfair traps.\\n\\nIgnore the noise. If you trade honestly and respect the rules, Dolvero has your back. Still fighting for that first payout — and glad I’m doing it here.\",\"country\":\"UA\",\"display_name\":\"Andrii S.\",\"handle\":\"andrii-s-adac\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"725f23748471c8a9e97235c99eb8b59690293c59b8ddd509c14ced3124b3697c\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-10-17\",\"rating\":5,\"rid\":\"7c56411a-fcd1-4b0e-8604-1c16e995f9bc\",\"title\":\"Why I’m sticking with Dolvero even though I’m still at breakeven\",\"ts\":\"2026-12-07T19:08:48Z\",\"v\":1}",
+            "signature": {
+                "method": "session"
+            },
+            "account": {
+                "login": "LIVE2610179309",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-10-17",
+                "status": "funded",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 46,
             "rid": "d17c02e9-fb85-4972-b9c8-368984313d00",
