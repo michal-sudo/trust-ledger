@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-07T15:20:01+00:00",
+    "generated_at": "2026-12-07T16:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -928,7 +928,21 @@
                 "day": "2026-12-07",
                 "sealed": false
             },
-            "chain": [],
+            "chain": {
+                "base": {
+                    "uid": "0x97e16f68d4e0400c1a30f65ebb72cf147cbc0b7b6a207d1e72ac90d617bdd0b1",
+                    "tx": "bef61d1ca28fddccdb99c86fea7b60c0016e6166650f6377874c19b184dacd2b",
+                    "url": "https://base.easscan.org/attestation/view/0x97e16f68d4e0400c1a30f65ebb72cf147cbc0b7b6a207d1e72ac90d617bdd0b1",
+                    "tx_url": "https://basescan.org/tx/0xbef61d1ca28fddccdb99c86fea7b60c0016e6166650f6377874c19b184dacd2b",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "0Mefhux5toIGM0ZSJAdRAWZIDAcnvf5RwBXnP6HN-QY",
+                    "url": "https://arweave.net/raw/0Mefhux5toIGM0ZSJAdRAWZIDAcnvf5RwBXnP6HN-QY",
+                    "view_url": "https://viewblock.io/arweave/tx/0Mefhux5toIGM0ZSJAdRAWZIDAcnvf5RwBXnP6HN-QY",
+                    "status": "confirmed"
+                }
+            },
             "rating": 5,
             "title": "My experience",
             "body": "I have been using Dolvero for about two months. What I appreciate is that there are no hidden rules—everything is clearly defined. At the time, the MT5 platform wasn't available, so I had to trade using the web-based platform. However, a recurring issue was that my limit orders often failed to execute, even when the price had moved 10 to 20 pips beyond my set limit. I truly hope that Dolvero can ensure this doesn't happen again in the future. Thank you for the overall experience, and a special thanks to the Dolvero support team for their consistently fast responses.",
