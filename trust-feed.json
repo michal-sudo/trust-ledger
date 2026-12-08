@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-08T07:20:01+00:00",
+    "generated_at": "2026-12-08T08:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -3978,104 +3978,8 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-11-23",
-                "status": "failed",
-                "breaches": [
-                    {
-                        "rule": "Prohibited Strategies",
-                        "detail": "Prohibited trading strategies detected: Detected: 1 hedging. These strategies are not allowed as they can be used to manipulate drawdown calculations or constitute gambling behavior. Details: Hedging on EURUSD: Trade #2218688 (BUY, 0.01 lots) vs Trade #2219021 (SELL, 1.00 lots) - opposite positions open simultaneously",
-                        "summary": "1 hedging pair on EURUSD: a buy and a sell on the same instrument were open at the same moment.",
-                        "items": [
-                            "#2218688 BUY 0.01 vs #2219021 SELL 1.00 lots"
-                        ],
-                        "items_label": "Pairs",
-                        "detected_at_utc": "2026-11-24 19:25:23",
-                        "agreement": {
-                            "no": "DLV-RLA-2611-05479",
-                            "rules_sha256": "3904922d9ec691dc615d42676ce9be9a92a5f43665eb072427d526b9f5043614",
-                            "doc_sha256": "0aae9c06c40f7a67de97ca19b37690456530e823c244e7e5d9832748ce5b9986",
-                            "signed_at_utc": "2026-11-23 18:04:25",
-                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-CB59-7224"
-                        },
-                        "report_url": "https://dolvero.com/reviews/live2611239763-hedging.html",
-                        "proof": {
-                            "salt": "6df23ae20eb7f76ebf8ebf029869d23f66d356e5ebc463376207aeb932b8d885",
-                            "leaf_hash": "99f11c4402ee46ba1a35a2e116daf19ae8d305be5c00f32c37af015deba3cccf",
-                            "day": "2026-11-24",
-                            "sealed": true,
-                            "index": 34632,
-                            "path": [
-                                {
-                                    "side": "R",
-                                    "hash": "d2ff9d71f5f80b9ed69e0c75e2dcbd4598dfec47dfe43565714afd46305211ff"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "0d1708e0a1811e4c43dc9c162bdc86fed73e6d4bc46e5d59ea05a0850b80e82d"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "39db8ae67102bfd13381689973cd4451e0af0bde41e5a1048d959aba43414857"
-                                },
-                                {
-                                    "side": "L",
-                                    "hash": "6896de33957e76cc004635c542f4a1d8470f461119986810fc8fb4e818f4fc23"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "89f84d8e94597a804c4d981492ef014c216f0913f5a53cdf0b51b9cc5195207d"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "7062cea137f4dc04e6e1dea6442ef775117b496d8445b9e82b86664a89ad7022"
-                                },
-                                {
-                                    "side": "L",
-                                    "hash": "4efa2753456e07355c6905615db7eb8bee459c3632e7871e3f3ca4d9b3eb7df3"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "9a98f674b6d8946ddbdde668ddd6f84bb8f551c816400c99d7d6131a68661c3e"
-                                },
-                                {
-                                    "side": "L",
-                                    "hash": "fce42f4164a359272c69954c9e2c14411f67954431c18fd5eff06e77ddc1ad1c"
-                                },
-                                {
-                                    "side": "L",
-                                    "hash": "d1d196c6071b61fe18e3e8158be83e7ee48c709c217a6bf68e5bff99da070359"
-                                },
-                                {
-                                    "side": "L",
-                                    "hash": "e7e61c15ad106cb7c27cc28338300eecccac44867f9b743f0762c449cd0cde52"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "9090fe3561f962bcc33fc53bc292b4da35e4291ba56205a53be663162ef58bb0"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "3e919eef4b4b2cc5a403972dfef6dc820d6236324150a2814aade4e87fbdaa67"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "b4c8c194630e5c01572c2d59af86499256240e78a3ffc49908f6918d47cdebb1"
-                                },
-                                {
-                                    "side": "R",
-                                    "hash": "5e7c11228de8a4de80ab7b1550c7a577ed01256582eb61276eb947bde5ccf508"
-                                },
-                                {
-                                    "side": "L",
-                                    "hash": "1f1c67c1d076fdaf9e60b4c8a23f6f4daf7d945e37caf3d859b7e22e9d526590"
-                                }
-                            ],
-                            "root": "1874c8d12105b715fb03d8e9b19f87139ceeca790528590454687e09498fc589",
-                            "ots_status": "complete",
-                            "bitcoin_block": 977442,
-                            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-24"
-                        }
-                    }
-                ],
+                "status": "funded",
+                "breaches": [],
                 "payouts": [],
                 "payouts_all": []
             },
