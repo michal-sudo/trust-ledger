@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-08T11:20:02+00:00",
+    "generated_at": "2026-12-08T12:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -3978,8 +3978,61 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-11-23",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Daily Loss Limit",
+                        "detail": "On 2026-12-08, the combined daily net P&L measured on equity was -$212.22 (4.24% of starting balance $5,000.00). The lowest equity of the day was $4,803.42 at 2026-12-08 12:45:18.942 (MT5 server time) against a day-start equity of $5,015.64. This exceeds the daily loss limit of 3.0% ($150.00) by $62.22; the measurement error bound for this day is $9.05. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server. Trades on this day: #2446198 GBPUSD SELL 0.50L P&L: +$2.50; #2446208 GBPUSD BUY 0.50L P&L: +$5.00; #2446838 EURUSD SELL 1.00L P&L: +$10.00; #2446853 EURUSD SELL 1.00L P&L: +$16.00; #2446829 USDCHF BUY 0.05L P&L: +$0.59; #2446900 EURUSD BUY 3.00L P&L: +$60.00; #2447235 EURUSD SELL 3.00L P&L: +$60.00 Intraday equity minimum of $4,848.42 at 2026-12-08 12:46:07 (broker time, minute sampler) was $167.22 below the day-start equity of $5,015.64; the lowest point of the day counts, not only the moment of this check.",
+                        "summary": "On 2026-12-08, the combined daily net P&L measured on equity was -$212.22 (4.24% of starting balance $5,000.00). The lowest equity of the day was $4,803.42 at 2026-12-08 12:45:18.942 (MT5 server time) against a day-start equity of $5,015.64. This exceeds the daily loss limit of 3.0% ($150.00) by $62.22; the measurement error bound for this day is $9.05. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server. Intraday equity minimum of $4,848.42 at 2026-12-08 12:46:07 (broker time, minute sampler) was $167.22 below the day-start equity of $5,015.64; the lowest point of the day counts, not only the moment of this check.",
+                        "items": [
+                            "#2446198 GBPUSD SELL 0.50L P&L: +$2.50",
+                            "#2446208 GBPUSD BUY 0.50L P&L: +$5.00",
+                            "#2446838 EURUSD SELL 1.00L P&L: +$10.00",
+                            "#2446853 EURUSD SELL 1.00L P&L: +$16.00",
+                            "#2446829 USDCHF BUY 0.05L P&L: +$0.59",
+                            "#2446900 EURUSD BUY 3.00L P&L: +$60.00",
+                            "#2447235 EURUSD SELL 3.00L P&L: +$60.00"
+                        ],
+                        "items_label": "Trades on this day",
+                        "detected_at_utc": "2026-12-08 11:46:31",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-05479",
+                            "rules_sha256": "3904922d9ec691dc615d42676ce9be9a92a5f43665eb072427d526b9f5043614",
+                            "doc_sha256": "0aae9c06c40f7a67de97ca19b37690456530e823c244e7e5d9832748ce5b9986",
+                            "signed_at_utc": "2026-11-23 18:04:25",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-CB59-7224"
+                        },
+                        "report_url": "https://dolvero.com/reviews/live2611239763-hedging.html",
+                        "proof": {
+                            "salt": "60481a5b6091ba32ba6e9854ee3d8e2b9c8ab94133c60e9184331791b497cb88",
+                            "leaf_hash": "4b8e4be44287ba2fd375715a2f992ece5daaa6bd30a540842bc4ffd6b4b631f1",
+                            "day": "2026-12-08",
+                            "sealed": false
+                        }
+                    },
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 7.09% ($366.31 from peak $5,169.73), exceeding the trailing limit of 5.0% ($258.49). The lowest equity was $4,803.42 on 2026-12-08 at 12:45:21.565 (MT5 server time), $107.82 below the floor of $4,911.24; the measurement error bound for that day is $9.05. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 7.09% ($366.31 from peak $5,169.73), exceeding the trailing limit of 5.0% ($258.49). The lowest equity was $4,803.42 on 2026-12-08 at 12:45:21.565 (MT5 server time), $107.82 below the floor of $4,911.24; the measurement error bound for that day is $9.05. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-08 11:46:31",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-05479",
+                            "rules_sha256": "3904922d9ec691dc615d42676ce9be9a92a5f43665eb072427d526b9f5043614",
+                            "doc_sha256": "0aae9c06c40f7a67de97ca19b37690456530e823c244e7e5d9832748ce5b9986",
+                            "signed_at_utc": "2026-11-23 18:04:25",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-CB59-7224"
+                        },
+                        "report_url": "https://dolvero.com/reviews/live2611239763-hedging.html",
+                        "proof": {
+                            "salt": "2c072f2bbdf66770aef57bef5ac96aa71eda581510c541af8e4383822b467363",
+                            "leaf_hash": "c788bf07fa2cd95133908c0c0da2fe9e016cb9b3bbc4b942626981d9caaa4a2c",
+                            "day": "2026-12-08",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [],
                 "payouts_all": []
             },
