@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-09T17:20:01+00:00",
+    "generated_at": "2026-12-09T18:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -3635,8 +3635,31 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-11-07",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 5.07% ($314.02 from peak $6,188.07), exceeding the trailing limit of 5.0% ($309.40). The lowest equity was $5,874.05 on 2026-12-09 at 18:44:16.662 (MT5 server time), $4.62 below the floor of $5,878.67; the measurement error bound for that day is $0.16. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 5.07% ($314.02 from peak $6,188.07), exceeding the trailing limit of 5.0% ($309.40). The lowest equity was $5,874.05 on 2026-12-09 at 18:44:16.662 (MT5 server time), $4.62 below the floor of $5,878.67; the measurement error bound for that day is $0.16. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-09 17:48:44",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-04584",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "86deb92b8c2703cbc229e41839780ffc6b8e7e06dc9a6559d65e218c5f08d1c6",
+                            "signed_at_utc": "2026-11-07 12:23:44",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-8384-42B3"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2611071081-trailing-dd.html",
+                        "proof": {
+                            "salt": "fbb612262db1f95c1595e326e0d05bd36416679ebff18ca3b68f3bc14725dfd6",
+                            "leaf_hash": "25c6b0bfbf43fa2e12b7c96c4b1396e21cebe4c819e486afc50a21e32472f229",
+                            "day": "2026-12-09",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [],
                 "payouts_all": []
             },
