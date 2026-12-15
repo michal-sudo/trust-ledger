@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-15T14:22:01+00:00",
+    "generated_at": "2026-12-15T15:22:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1086,10 +1086,10 @@
         }
     ],
     "stats": {
-        "count": 46,
-        "average": 4.46,
+        "count": 47,
+        "average": 4.38,
         "distribution": {
-            "1": 3,
+            "1": 4,
             "2": 1,
             "3": 2,
             "4": 6,
@@ -1098,6 +1098,97 @@
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 49,
+            "rid": "79b01ae8-a5ea-4a94-a5c6-72e5dd20fb76",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-15 14:39:59",
+            "payload_sha": "593b7fee6b6e78851d6640831e13b70591fac3c08bb1297e0b8c5b1334be923d",
+            "prev": "07180affb57a5c64acbb5a55a4f620c48858b90c98284dd34ea280e1305d473c",
+            "leaf": {
+                "salt": "f2d07ec9ee3ea9c2e703c13da67adcf0865110684b99338523c43c62070231e4",
+                "leaf_hash": "47c42099e75e839d407eed061cb723d6acf35ff3ace093e3e615ff539ba58e64",
+                "day": "2026-12-15",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x7890ffeec139c5aa8d1f8d758cb8acafb080c1822faf254bc0a5f876024669c9",
+                    "tx": "641f36c397b2da118d2759496c40bd95700ff81d6a2cedbc6502bdc273b21fa2",
+                    "url": "https://base.easscan.org/attestation/view/0x7890ffeec139c5aa8d1f8d758cb8acafb080c1822faf254bc0a5f876024669c9",
+                    "tx_url": "https://basescan.org/tx/0x641f36c397b2da118d2759496c40bd95700ff81d6a2cedbc6502bdc273b21fa2",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "XWQ5YalQlnxTzhp2GnOGX-HOr56HO-7Mfv3lGl4eito",
+                    "url": "https://arweave.net/raw/XWQ5YalQlnxTzhp2GnOGX-HOr56HO-7Mfv3lGl4eito",
+                    "view_url": "https://viewblock.io/arweave/tx/XWQ5YalQlnxTzhp2GnOGX-HOr56HO-7Mfv3lGl4eito",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 1,
+            "title": "Scam",
+            "body": "Nothing happened, as soon as I started making profit, they blocked me.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Hamza N.",
+            "handle": "hamza-n-0ed7",
+            "country": "PK",
+            "ip_country": "PK",
+            "device": "desktop/macOS",
+            "payload": "{\"account_login\":\"LIVE2612149894\",\"body\":\"Nothing happened, as soon as I started making profit, they blocked me.\",\"country\":\"PK\",\"display_name\":\"Hamza N.\",\"handle\":\"hamza-n-0ed7\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"07180affb57a5c64acbb5a55a4f620c48858b90c98284dd34ea280e1305d473c\",\"product\":\"$3,000 DolveroTrader Instant Funding Promo\",\"purchased_on\":\"2026-12-14\",\"rating\":1,\"rid\":\"79b01ae8-a5ea-4a94-a5c6-72e5dd20fb76\",\"title\":\"Scam\",\"ts\":\"2026-12-15T14:39:46Z\",\"v\":1}",
+            "signature": {
+                "method": "passkey",
+                "alg": -7,
+                "credential_sha": "07865522f4398226be5e1718480ee00dd99bfa20997138a2c0b9e52ec31a32bf",
+                "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOl5kB8GrT8sSmWkarMLjyjLRcIvn\noMZJk+kALFYXT7VQBKRztFOgUF7by0eJqneJJn+rfNlIKrtPpU9N9XZ/nA==\n-----END PUBLIC KEY-----\n",
+                "client_data_json": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiV1R0XzdtdHVlSVVkWmtDREhoTzNCWkg2dzhDTHNTbC1DNHhiRXpTLWtqMCIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmRvbHZlcm8uY29tIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+                "authenticator_data": "fvjRmJC4BnJAefbIjc1rNPzknijqBQN4oFPGh9rW9ccdAAAAAA",
+                "signature": "MEQCIC5w3hb4SFFelgQRMNqTmfnEPhKeeBa9nkZOMWEYYk0hAiADboC3_PAi8qrTo8AqS9Dv0KXf-wUUiBZuY_diY4lDdA"
+            },
+            "account": {
+                "login": "LIVE2612149894",
+                "product": "$3,000 DolveroTrader Instant Funding Promo",
+                "platform": "DOLVEROTRADER",
+                "size_usd": 3000,
+                "purchased_on": "2026-12-14",
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Prohibited Strategies",
+                        "detail": "Prohibited trading strategies detected: Detected: 2 hedging. These strategies are not allowed as they can be used to manipulate drawdown calculations or constitute gambling behavior. Details: Hedging on AUDCHF: Trade #600019687017 (SELL, 0.33 lots) vs Trade #600019687013 (BUY, 0.18 lots) - opposite positions open simultaneously; Hedging on AUDCHF: Trade #600019687017 (SELL, 0.33 lots) vs Trade #600019687015 (BUY, 0.66 lots) - opposite positions open simultaneously",
+                        "summary": "2 hedging pairs on AUDCHF: a buy and a sell on the same instrument were open at the same moment.",
+                        "items": [
+                            "#600019687017 SELL 0.33 vs #600019687013 BUY 0.18 lots",
+                            "#600019687017 SELL 0.33 vs #600019687015 BUY 0.66 lots"
+                        ],
+                        "items_label": "Pairs",
+                        "detected_at_utc": "2026-12-15 00:26:44",
+                        "agreement": {
+                            "no": "DLV-RLA-2612-06144",
+                            "rules_sha256": "43be84d922e5763300c8ae762a06e0f7453a6035feea4c224f09319d3b7f0487",
+                            "doc_sha256": "a968b50b33ca8ff30fddc4f3f36e727a8a081291a71e228e420de89739d24cfa",
+                            "signed_at_utc": "2026-12-14 09:43:48",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-0564-2028"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2612149894-hedging.html",
+                        "proof": {
+                            "salt": "03fc8152f42a90cad905f94f1743b3bae5fc0c30cf9e25ff7a43b24b38df23f9",
+                            "leaf_hash": "768dc337f9bc9471c5aad051702e8ab937e9e33b1269838394a9fde5a62192cc",
+                            "day": "2026-12-15",
+                            "sealed": false
+                        }
+                    }
+                ],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 48,
             "rid": "238fd5b5-18c7-4ce7-b06f-635d0111511c",
