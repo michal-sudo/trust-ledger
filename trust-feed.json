@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-15T02:22:01+00:00",
+    "generated_at": "2026-12-15T03:22:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -39,6 +39,12 @@
                     "tx": "d6e54011bc1306851b57970f0b400c490ca8bb859d6604029bf20cda66c2a179",
                     "url": "https://base.easscan.org/attestation/view/0x9e431975060fdd05eb586295e98ea3244dfaa3f41fd28986e1d77154248da13e",
                     "tx_url": "https://basescan.org/tx/0xd6e54011bc1306851b57970f0b400c490ca8bb859d6604029bf20cda66c2a179",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "XK1zxZaodF_jBuDWJCty-VwxS-WYo78QV0x9QWGZZQw",
+                    "url": "https://arweave.net/raw/XK1zxZaodF_jBuDWJCty-VwxS-WYo78QV0x9QWGZZQw",
+                    "view_url": "https://viewblock.io/arweave/tx/XK1zxZaodF_jBuDWJCty-VwxS-WYo78QV0x9QWGZZQw",
                     "status": "confirmed"
                 }
             }
