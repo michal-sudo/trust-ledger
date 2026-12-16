@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-16T00:22:01+00:00",
+    "generated_at": "2026-12-16T01:22:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -33,7 +33,15 @@
             "bitcoin_block": null,
             "sealed_at_utc": "2026-12-16 00:20:06",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-15",
-            "chain": []
+            "chain": {
+                "base": {
+                    "uid": "0xa507736c44073e77ab139e2d4b7567305089e9979ba2d0ba17ea4226367bfbcd",
+                    "tx": "2237ee0de8cd6f56ae67b7916a0fbc58a457972e7a39a7502d11f356ccb9df07",
+                    "url": "https://base.easscan.org/attestation/view/0xa507736c44073e77ab139e2d4b7567305089e9979ba2d0ba17ea4226367bfbcd",
+                    "tx_url": "https://basescan.org/tx/0x2237ee0de8cd6f56ae67b7916a0fbc58a457972e7a39a7502d11f356ccb9df07",
+                    "status": "confirmed"
+                }
+            }
         },
         {
             "day": "2026-12-14",
@@ -1095,18 +1103,83 @@
         }
     ],
     "stats": {
-        "count": 47,
-        "average": 4.38,
+        "count": 48,
+        "average": 4.4,
         "distribution": {
             "1": 4,
             "2": 1,
             "3": 2,
             "4": 6,
-            "5": 34
+            "5": 35
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 50,
+            "rid": "a3608e23-c9ab-4765-8801-f4f9edde844a",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-16 01:04:45",
+            "payload_sha": "6fc849a6c76fa071c457a026b264444e37fedb310ff9ca01c60347231fdb37b3",
+            "prev": "47c42099e75e839d407eed061cb723d6acf35ff3ace093e3e615ff539ba58e64",
+            "leaf": {
+                "salt": "6310f587601e1ded618dd55595d1e42e544e018810f858dbb2768694067e03e3",
+                "leaf_hash": "ef8e0fea4b56b6784bd5ab5c274187985be476b85f9f9358ea66e0059609d847",
+                "day": "2026-12-16",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x8b59f169415ad0f8b3908a7004b0f9da71152f79b065df333a0f6db61ca9a4af",
+                    "tx": "c0f40f056d08552decca868e72fbfc307165f50818fc44f42c723482bf6036c7",
+                    "url": "https://base.easscan.org/attestation/view/0x8b59f169415ad0f8b3908a7004b0f9da71152f79b065df333a0f6db61ca9a4af",
+                    "tx_url": "https://basescan.org/tx/0xc0f40f056d08552decca868e72fbfc307165f50818fc44f42c723482bf6036c7",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "oo60My2CNdFtx6onVwEymkwW2R75rQ9aWkdTwWGI7RE",
+                    "url": "https://arweave.net/raw/oo60My2CNdFtx6onVwEymkwW2R75rQ9aWkdTwWGI7RE",
+                    "view_url": "https://viewblock.io/arweave/tx/oo60My2CNdFtx6onVwEymkwW2R75rQ9aWkdTwWGI7RE",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 5,
+            "title": "Misclick of sell entry",
+            "body": "Dollvero support team have supported me in this issue , really good support from dolvero.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Thomas G.",
+            "handle": "thomas-g-a264",
+            "country": "IN",
+            "ip_country": "IN",
+            "device": "desktop/Linux",
+            "payload": "{\"account_login\":\"LIVE2612142223\",\"body\":\"Dollvero support team have supported me in this issue , really good support from dolvero.\",\"country\":\"IN\",\"display_name\":\"Thomas G.\",\"handle\":\"thomas-g-a264\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"47c42099e75e839d407eed061cb723d6acf35ff3ace093e3e615ff539ba58e64\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-12-14\",\"rating\":5,\"rid\":\"a3608e23-c9ab-4765-8801-f4f9edde844a\",\"title\":\"Misclick of sell entry\",\"ts\":\"2026-12-16T01:04:42Z\",\"v\":1}",
+            "signature": {
+                "method": "passkey",
+                "alg": -7,
+                "credential_sha": "808ca0c1818c0669294b6d1b609b009cca0fedfea4b11f94fb76009e03a5e68b",
+                "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEvDh2/okD9rznwbuXdGbKQ9c0Myyw\npDp1NAYt4BxPt0H9i8oJSFdatKYbYicmuQaE6j0hJ6DPcMairDsr2EDGdw==\n-----END PUBLIC KEY-----\n",
+                "client_data_json": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiYjhoSnBzZHZvSEhFVjZBbXNtUkVUamYtMnpFUC1jb0J4Z05ISXhfYk43TSIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmRvbHZlcm8uY29tIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+                "authenticator_data": "fvjRmJC4BnJAefbIjc1rNPzknijqBQN4oFPGh9rW9ccdAAAAAA",
+                "signature": "MEQCIEtg4zKzLe4YcXDpt-Xp_DmO7nH95xsG0M9q5zzwOb8wAiB1hNQR8pBdR_HzrYkNZ-m8T8yWawPnE6aUuRztapCLFA"
+            },
+            "account": {
+                "login": "LIVE2612142223",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-12-14",
+                "status": "funded",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 49,
             "rid": "79b01ae8-a5ea-4a94-a5c6-72e5dd20fb76",
