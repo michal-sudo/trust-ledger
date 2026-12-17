@@ -1,5 +1,11 @@
 [
  {
+  "day": "2026-12-16",
+  "root": "f6269efd2bc7e3c557afd09826f91b8ec231945fbbbcf43b46585bcdcb008e50",
+  "bitcoin_block": null,
+  "chain": []
+ },
+ {
   "day": "2026-12-15",
   "root": "a29ecf33934885febf48369e8e2b5f572d3e96f918dbf15401ffed523f2aee6e",
   "bitcoin_block": 980345,
