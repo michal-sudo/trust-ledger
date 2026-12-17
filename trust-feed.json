@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-17T10:22:01+00:00",
+    "generated_at": "2026-12-17T11:22:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1641,8 +1641,35 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-11-21",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "News Trading",
+                        "detail": "1 trade(s) were opened within 10 minutes before or after a high-impact economic release, on an instrument that release affects. The rule prohibits opening a position in that window on any instrument priced in or built on the release currency (for US releases this includes gold, silver, US indices, oil and USD-quoted crypto). A position opened before the window may be held through the release and closed, including by a stop loss or take profit fill. All times below are shown in MT5 server time (UTC+01:00). Violations: Trade #2534634 USDCHF opened at 2026-12-16 14:37, 8 min from \"Core Retail Sales m/m\" (USD) at 2026-12-16 14:30",
+                        "summary": "1 trade(s) were opened within 10 minutes before or after a high-impact economic release, on an instrument that release affects. The rule prohibits opening a position in that window on any instrument priced in or built on the release currency (for US releases this includes gold, silver, US indices, oil and USD-quoted crypto).",
+                        "items": [
+                            "A position opened before the window may be held through the release and closed, including by a stop loss or take profit fill.",
+                            "All times below are shown in MT5 server time (UTC+01:00).",
+                            "Violations: Trade #2534634 USDCHF opened at 2026-12-16 14:37, 8 min from \"Core Retail Sales m/m\" (USD) at 2026-12-16 14:30"
+                        ],
+                        "items_label": "Further detail",
+                        "detected_at_utc": "2026-12-17 10:56:54",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-05424",
+                            "rules_sha256": "3904922d9ec691dc615d42676ce9be9a92a5f43665eb072427d526b9f5043614",
+                            "doc_sha256": "441ffcab2b0a79b407bc353cc99b4df93ead37020ab0aa942392aec6d29000cc",
+                            "signed_at_utc": "2026-11-21 15:32:47",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-FD31-0A71"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2611212876-news.html",
+                        "proof": {
+                            "salt": "bf87d6d1b1e5a8d7f564dd07347e77ded4ef46ef6f3500b71e9bd20d8e99c4e6",
+                            "leaf_hash": "48e19bb9ef671ec010ef774779b5564b7f280fb479c33eb5746f6de9290735eb",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [
                     {
                         "paid_on": "2026-12-11",
@@ -2463,6 +2490,28 @@
                             "bitcoin_block": 976809,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-20"
                         }
+                    },
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 7.17% ($386.18 from peak $5,386.18), exceeding the trailing limit of 5.0% ($269.31). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $5,000.00 on 2026-11-20 at 2026-11-20 11:45:06.779 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 7.17% ($386.18 from peak $5,386.18), exceeding the trailing limit of 5.0% ($269.31). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $5,000.00 on 2026-11-20 at 2026-11-20 11:45:06.779 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-17 10:55:48",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-04295",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "e51ffdb220e117e47d973d949fbbe3ea761848ff26acd8a3dcc7968b10f9a565",
+                            "signed_at_utc": "2026-11-04 19:45:50",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-D475-CE51"
+                        },
+                        "report_url": null,
+                        "proof": {
+                            "salt": "d31c46075407e6cc57f77a4fd28f887ca8546b218e1b8f8c883f576f798a82c2",
+                            "leaf_hash": "d7e5b66caeebecf72874d13d86737b6e0fff6b037ce9987e051706d59add3593",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
                     }
                 ],
                 "payouts": [
@@ -2840,6 +2889,28 @@
                             "bitcoin_block": 976658,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-19"
                         }
+                    },
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 8.59% ($469.81 from peak $5,469.81), exceeding the trailing limit of 5.0% ($273.49). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $5,000.00 on 2026-11-19 at 2026-11-19 10:40:06.159 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 8.59% ($469.81 from peak $5,469.81), exceeding the trailing limit of 5.0% ($273.49). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $5,000.00 on 2026-11-19 at 2026-11-19 10:40:06.159 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-17 10:55:50",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-04357",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "c69d780cb1994a7bc5fe7ed860689a7957e78a66708709440bada77cc37065a4",
+                            "signed_at_utc": "2026-11-05 06:28:57",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-6023-8BD0"
+                        },
+                        "report_url": null,
+                        "proof": {
+                            "salt": "cf73a14a70fc5a7b75650de5c81c7192a591f8d8785912addb08a40d10730eb1",
+                            "leaf_hash": "27ded46d484c06ddd5424061244ef6f9c9b5e437a1a24e5b7ae6c46620219a47",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
                     }
                 ],
                 "payouts": [
@@ -3107,8 +3178,59 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-11-07",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 5.52% ($290.50 from peak $5,258.91), exceeding the trailing limit of 5.0% ($262.95). The lowest equity was $4,968.41 on 2026-12-04 at 03:17:26.719 (MT5 server time), $27.55 below the floor of $4,995.96; the measurement error bound for that day is $0.91. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 5.52% ($290.50 from peak $5,258.91), exceeding the trailing limit of 5.0% ($262.95). The lowest equity was $4,968.41 on 2026-12-04 at 03:17:26.719 (MT5 server time), $27.55 below the floor of $4,995.96; the measurement error bound for that day is $0.91. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-17 10:56:09",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-04535",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "f5690a7d8bab71964247d5a6b1ca6f3fbd1a2b1d9ce4783614d66941b23ca588",
+                            "signed_at_utc": "2026-11-07 01:51:18",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-AF5E-DD62"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2611070186-trailing-dd.html",
+                        "proof": {
+                            "salt": "487990d1742037ba1e151cca2174c5bd6966e49835e5379468d7ffdc1a379a2e",
+                            "leaf_hash": "c3a54a67376d77256efa1dd9356e13bbe254ff22a4aaac0de8f4033c28690a86",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
+                    },
+                    {
+                        "rule": "Daily Loss Limit",
+                        "detail": "On 2026-12-16, the combined daily net P&L (closed trades plus floating P&L on open positions) was -$150.02 (3.00% of starting balance $5,000.00). This exceeds the daily loss limit of 3.0% ($150.00) by $0.02. Trades on this day: #2533893 XAUUSD BUY 0.06L P&L: $-46.38; #2534771 XAUUSD BUY 0.06L P&L: $-31.44; #2534005 XAUUSD BUY 0.07L P&L: $-38.36; #2535521 XAUUSD BUY 0.10L P&L: $-22.30; #2535617 XAUUSD BUY 0.02L P&L: $-9.56",
+                        "summary": "On 2026-12-16, the combined daily net P&L (closed trades plus floating P&L on open positions) was -$150.02 (3.00% of starting balance $5,000.00). This exceeds the daily loss limit of 3.0% ($150.00) by $0.02.",
+                        "items": [
+                            "#2533893 XAUUSD BUY 0.06L P&L: $-46.38",
+                            "#2534771 XAUUSD BUY 0.06L P&L: $-31.44",
+                            "#2534005 XAUUSD BUY 0.07L P&L: $-38.36",
+                            "#2535521 XAUUSD BUY 0.10L P&L: $-22.30",
+                            "#2535617 XAUUSD BUY 0.02L P&L: $-9.56"
+                        ],
+                        "items_label": "Trades on this day",
+                        "detected_at_utc": "2026-12-17 11:16:37",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-04535",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "f5690a7d8bab71964247d5a6b1ca6f3fbd1a2b1d9ce4783614d66941b23ca588",
+                            "signed_at_utc": "2026-11-07 01:51:18",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-AF5E-DD62"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2611070186-trailing-dd.html",
+                        "proof": {
+                            "salt": "7fd8aaae1a9834ebf16c4c7980371e0af1dc91639c29da54dbd50c3c2999f686",
+                            "leaf_hash": "a0cc89de8bff57ad91a4d2641dfa40d8206600a3114d4802f64a7ef318570408",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [],
                 "payouts_all": []
             },
@@ -6461,6 +6583,28 @@
                             "ots_status": "complete",
                             "bitcoin_block": 977442,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-24"
+                        }
+                    },
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 5.09% ($255.24 from peak $5,015.37), exceeding the trailing limit of 5.0% ($250.77). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $4,760.13 on 2026-11-24 at 2026-11-24 03:56:40.937 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 5.09% ($255.24 from peak $5,015.37), exceeding the trailing limit of 5.0% ($250.77). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $4,760.13 on 2026-11-24 at 2026-11-24 03:56:40.937 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-17 10:57:04",
+                        "agreement": {
+                            "no": "DLV-RLA-2611-05483",
+                            "rules_sha256": "3904922d9ec691dc615d42676ce9be9a92a5f43665eb072427d526b9f5043614",
+                            "doc_sha256": "2273ed727a7777ea7b7eecb437f287bbf66918c957a51f4e9a0ad37c85e3d03c",
+                            "signed_at_utc": "2026-11-23 21:02:34",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2611-794F-717F"
+                        },
+                        "report_url": "https://dolvero.com/reviews/live2611235573-daily-loss.html",
+                        "proof": {
+                            "salt": "31854a14d2c93e96bee651803a321d1aeef9fecaf5227c9774829d4808312a75",
+                            "leaf_hash": "377d874d6b7dcbce1ddaf3b61e5eb2ce7089fe43a4d3d6cda2a759125c2c5166",
+                            "day": "2026-12-17",
+                            "sealed": false
                         }
                     }
                 ],
@@ -11358,6 +11502,40 @@
                             "bitcoin_block": 974047,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-10-31"
                         }
+                    },
+                    {
+                        "rule": "Daily Loss Limit",
+                        "detail": "On 2026-10-28, the combined daily net P&L (closed trades plus floating P&L on open positions) was -$5,192.00 (5.19% of starting balance $100,000.00). This exceeds the daily loss limit of 5.0% ($5,000.00) by $192.00. Trades on this day: #1884228 XAUUSD SELL 0.20L P&L: $-319.60; #1884235 XAUUSD SELL 0.20L P&L: $-206.20; #1884248 XAUUSD SELL 0.20L P&L: $-97.20; #1884320 XAUUSD BUY 1.00L P&L: $-556.00; #1884323 XAUUSD BUY 1.00L P&L: $-522.00; #1884324 XAUUSD BUY 1.00L P&L: $-532.00; #1884325 XAUUSD BUY 1.00L P&L: $-535.00; #1884326 XAUUSD BUY 1.00L P&L: $-527.00; #1884327 XAUUSD BUY 1.00L P&L: $-520.00; #1884328 XAUUSD BUY 1.00L P&L: $-511.00; #1884329 XAUUSD BUY 1.00L P&L: $-373.00",
+                        "summary": "On 2026-10-28, the combined daily net P&L (closed trades plus floating P&L on open positions) was -$5,192.00 (5.19% of starting balance $100,000.00). This exceeds the daily loss limit of 5.0% ($5,000.00) by $192.00.",
+                        "items": [
+                            "#1884228 XAUUSD SELL 0.20L P&L: $-319.60",
+                            "#1884235 XAUUSD SELL 0.20L P&L: $-206.20",
+                            "#1884248 XAUUSD SELL 0.20L P&L: $-97.20",
+                            "#1884320 XAUUSD BUY 1.00L P&L: $-556.00",
+                            "#1884323 XAUUSD BUY 1.00L P&L: $-522.00",
+                            "#1884324 XAUUSD BUY 1.00L P&L: $-532.00",
+                            "#1884325 XAUUSD BUY 1.00L P&L: $-535.00",
+                            "#1884326 XAUUSD BUY 1.00L P&L: $-527.00",
+                            "#1884327 XAUUSD BUY 1.00L P&L: $-520.00",
+                            "#1884328 XAUUSD BUY 1.00L P&L: $-511.00",
+                            "#1884329 XAUUSD BUY 1.00L P&L: $-373.00"
+                        ],
+                        "items_label": "Trades on this day",
+                        "detected_at_utc": "2026-12-17 10:54:38",
+                        "agreement": {
+                            "no": "DLV-RLA-2610-03597",
+                            "rules_sha256": "145301f0dcb5e3e6164f0393669cd14c600e4399fdd10d30f48702b6b8c78b89",
+                            "doc_sha256": "89ba505ebbc18e35540f9e2cbd23a96543e9eaa8134ed0087f516c3176c40943",
+                            "signed_at_utc": "2026-10-29 07:08:57",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2610-094D-72AC"
+                        },
+                        "report_url": "https://dolvero.com/reviews/eval2610207103-hedging.html",
+                        "proof": {
+                            "salt": "90c4d850353fdb3cc247653b13936fe2db7036446523a0283be1e4d279d08722",
+                            "leaf_hash": "11665203dc74f126458febaf2aed1d600ff8c36cc0d6a6f1cae06acbe09caf40",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
                     }
                 ],
                 "payouts": [],
@@ -15280,6 +15458,28 @@
                             "bitcoin_block": 974047,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-10-31"
                         }
+                    },
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 6.13% ($326.71 from peak $5,326.71), exceeding the trailing limit of 5.0% ($266.34). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $5,000.00 on 2026-10-27 at 2026-10-27 16:18:02.818 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 6.13% ($326.71 from peak $5,326.71), exceeding the trailing limit of 5.0% ($266.34). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $5,000.00 on 2026-10-27 at 2026-10-27 16:18:02.818 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-17 10:53:54",
+                        "agreement": {
+                            "no": "DLV-RLA-2610-01344",
+                            "rules_sha256": "357d62308cb5eb5dcbf3890adbcc081662cb82d851dad475094cc4c7c0126b47",
+                            "doc_sha256": "a84ebd82564310e202c370dcd7c5ba480d87c51b73cc82f3d2fd1c2d998485a8",
+                            "signed_at_utc": "2026-10-12 15:19:39",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2610-630A-6A89"
+                        },
+                        "report_url": null,
+                        "proof": {
+                            "salt": "e4351878e7b4aea33610fc9996e9ce60355988ff23463b1657eb5a8be763eb46",
+                            "leaf_hash": "8e531fad9f910ae7373cfcf9e59a1403893c0414bcf76c69bd1b9c9fe6698cc0",
+                            "day": "2026-12-17",
+                            "sealed": false
+                        }
                     }
                 ],
                 "payouts": [
@@ -15632,6 +15832,28 @@
                             "ots_status": "complete",
                             "bitcoin_block": 974877,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-06"
+                        }
+                    },
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "Maximum drawdown reached 7.67% ($398.88 from peak $5,202.71), exceeding the trailing limit of 5.0% ($260.14). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $4,803.83 on 2026-11-06 at 2026-11-06 06:50:58.408 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "summary": "Maximum drawdown reached 7.67% ($398.88 from peak $5,202.71), exceeding the trailing limit of 5.0% ($260.14). Trailing drawdown is measured from the highest equity point (high-water mark), which only rises and never descends. Measured at the lowest equity of $4,803.83 on 2026-11-06 at 2026-11-06 06:50:58.408 (MT5 server time), reconstructed on every TTT server tick and validated against the MT5 server.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-17 10:53:49",
+                        "agreement": {
+                            "no": "DLV-RLA-2610-02908",
+                            "rules_sha256": "ef8d4ca6be13536c77cc4045c7c367799ff8ed8f671d1f80f1a0dd1db7260e58",
+                            "doc_sha256": "3259c85e6b402a1d8bff5df920c2e92eee68238b56b309d68c48f61883e35593",
+                            "signed_at_utc": "2026-10-29 06:57:43",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2610-F246-5286"
+                        },
+                        "report_url": "https://dolvero.com/reviews/live2610102679-daily-loss.html",
+                        "proof": {
+                            "salt": "93b4abf2f1ff70a597d9f4d32918ac32227acc27cbf585dce1cf3fa639323954",
+                            "leaf_hash": "91ae2c57d33a2fcec2d281af6d5dc456bb3d98607bafad878cca4dfc44826bdc",
+                            "day": "2026-12-17",
+                            "sealed": false
                         }
                     }
                 ],
