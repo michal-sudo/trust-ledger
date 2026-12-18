@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-18T02:20:02+00:00",
+    "generated_at": "2026-12-18T03:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -7045,8 +7045,8 @@
                                 }
                             ],
                             "root": "92cb5de8025f51d7e9da19a7cdb55a5b28957920e3b9d691cd9949024af79eb6",
-                            "ots_status": "pending",
-                            "bitcoin_block": null,
+                            "ots_status": "complete",
+                            "bitcoin_block": 980616,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-17"
                         }
                     }
@@ -12046,8 +12046,8 @@
                                 }
                             ],
                             "root": "92cb5de8025f51d7e9da19a7cdb55a5b28957920e3b9d691cd9949024af79eb6",
-                            "ots_status": "pending",
-                            "bitcoin_block": null,
+                            "ots_status": "complete",
+                            "bitcoin_block": 980616,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-17"
                         }
                     }
@@ -16061,8 +16061,8 @@
                                 }
                             ],
                             "root": "92cb5de8025f51d7e9da19a7cdb55a5b28957920e3b9d691cd9949024af79eb6",
-                            "ots_status": "pending",
-                            "bitcoin_block": null,
+                            "ots_status": "complete",
+                            "bitcoin_block": 980616,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-17"
                         }
                     }
@@ -16507,8 +16507,8 @@
                                 }
                             ],
                             "root": "92cb5de8025f51d7e9da19a7cdb55a5b28957920e3b9d691cd9949024af79eb6",
-                            "ots_status": "pending",
-                            "bitcoin_block": null,
+                            "ots_status": "complete",
+                            "bitcoin_block": 980616,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-17"
                         }
                     }
