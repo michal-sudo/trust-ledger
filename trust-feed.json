@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-19T19:21:02+00:00",
+    "generated_at": "2026-12-19T20:21:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1324,7 +1324,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 50,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Thomas. The article on opposing positions in your agreement lets one unmistakable misclick be exempted after a review, and that is what was applied here. It is a one-time exemption, so take care with the order buttons from now on.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:38:51",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Thomas. The article on opposing positions in your agreement lets one unmistakable misclick be exempted after a review, and that is what was applied here. It is a one-time exemption, so take care with the order buttons from now on.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":50,\"review_sha\":\"6fc849a6c76fa071c457a026b264444e37fedb310ff9ca01c60347231fdb37b3\",\"supersedes\":null,\"ts\":\"2026-12-19T19:38:51Z\",\"v\":1}",
+                    "payload_sha": "1cea5fc6a6721c5a9731683d7b7f18b41b85f0d2e68ac5cbc0995aa815d64f16",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "1E5-MXgZvWYykEnrupGzx15lwe5EWqsXPL5qNvpehUP83meyyotUxNIAAsWZdNiNdS-Ko3ahE5ji89-2hBB0AA",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "0d9120bfe49d693766ba623eeafa08ef0ab98998dc002c115e6b0eeebc9032dc",
+                        "leaf_hash": "a67d0596cc078aadab8c2b374120395ee41fd073c62c425dbef8259b01047f84",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xd18c79e243286ff0c9ad1173b28b2713ce490a000ebc41e7b251b07efc3b113f",
+                            "tx": "e545d0a007dc86b39e560a4d36e2348bc0955509ef115e39582d39bf31dc156e",
+                            "url": "https://base.easscan.org/attestation/view/0xd18c79e243286ff0c9ad1173b28b2713ce490a000ebc41e7b251b07efc3b113f",
+                            "tx_url": "https://basescan.org/tx/0xe545d0a007dc86b39e560a4d36e2348bc0955509ef115e39582d39bf31dc156e",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "AU74Y6sgr4BhlxixO5T72x9twBV5kB4ob-L-rnF8v98",
+                            "url": "https://arweave.net/raw/AU74Y6sgr4BhlxixO5T72x9twBV5kB4ob-L-rnF8v98",
+                            "view_url": "https://viewblock.io/arweave/tx/AU74Y6sgr4BhlxixO5T72x9twBV5kB4ob-L-rnF8v98",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 49,
@@ -1557,7 +1596,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 49,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Hamza, the account was not closed for making a profit. It stood $9.90 above its starting balance.\n\nThe reason is on the account record. On 14 December two AUDCHF buys (0.18 and 0.66 lots) were open when a SELL 0.33 on AUDCHF was opened at 21:27:00 UTC, and it stayed open for 10 minutes 37 seconds. The agreement you signed that morning at 09:43 UTC says: \"A buy and a sell on the same instrument, open at the same moment, is a breach.\" The same article lets an unmistakable misclick be exempted after a review, and a position held for more than ten minutes is not one.\n\nYou received this record in your ticket on 15 December.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:36:56",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Hamza, the account was not closed for making a profit. It stood $9.90 above its starting balance.\\n\\nThe reason is on the account record. On 14 December two AUDCHF buys (0.18 and 0.66 lots) were open when a SELL 0.33 on AUDCHF was opened at 21:27:00 UTC, and it stayed open for 10 minutes 37 seconds. The agreement you signed that morning at 09:43 UTC says: \\\"A buy and a sell on the same instrument, open at the same moment, is a breach.\\\" The same article lets an unmistakable misclick be exempted after a review, and a position held for more than ten minutes is not one.\\n\\nYou received this record in your ticket on 15 December.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":49,\"review_sha\":\"593b7fee6b6e78851d6640831e13b70591fac3c08bb1297e0b8c5b1334be923d\",\"supersedes\":null,\"ts\":\"2026-12-19T19:36:56Z\",\"v\":1}",
+                    "payload_sha": "707fc2445e8656ae3a22d62b163eddf7518d0b17acc023bbe003932f3ffe8d21",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "o9Ju1F7wendAX3Zks4Dx1hVdiE0wrsZJ97Y4scWYAtdf1WiJR_psys3K7Ts8cUiIoVAp21LiPbDqlN2i0UzUAg",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "939a21e1d32196452382f86939444fe9627a0a3ccc4069d1dc82b49116070a12",
+                        "leaf_hash": "be390fd2e886c364bea45f32304595451b150aa749e94c696762df8688a07d8f",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x9084eeee6f631ed62b836e0de248ddef2e6e14cb28769d31a5bf021b71667ffe",
+                            "tx": "2435d2523c9fa6fc02cf799d49cd4231d881943bd0621f8c5d72070de5fa608f",
+                            "url": "https://base.easscan.org/attestation/view/0x9084eeee6f631ed62b836e0de248ddef2e6e14cb28769d31a5bf021b71667ffe",
+                            "tx_url": "https://basescan.org/tx/0x2435d2523c9fa6fc02cf799d49cd4231d881943bd0621f8c5d72070de5fa608f",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "_ieeFUJBQLQ58xX1M73YGv5hlRU7KThQ0yDpl84Xqcg",
+                            "url": "https://arweave.net/raw/_ieeFUJBQLQ58xX1M73YGv5hlRU7KThQ0yDpl84Xqcg",
+                            "view_url": "https://viewblock.io/arweave/tx/_ieeFUJBQLQ58xX1M73YGv5hlRU7KThQ0yDpl84Xqcg",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 48,
@@ -1798,7 +1876,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 48,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you for the honest view. Asking about a rule until it is clear is exactly the right way to use support. Your payout of 11 December is on the public ledger with its time.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:35:41",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you for the honest view. Asking about a rule until it is clear is exactly the right way to use support. Your payout of 11 December is on the public ledger with its time.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":48,\"review_sha\":\"bd03a77d2e278c7577b25491c34e3a58bc38817f87377e486151770d50e385eb\",\"supersedes\":null,\"ts\":\"2026-12-19T19:35:41Z\",\"v\":1}",
+                    "payload_sha": "c2ef8bf80d3c688cab92d4595829a5d58aeff8723d69f4a2c68bb95dfb6b0454",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "3Zzs7y46S7RR5e0yFPJOuGPTKimrhkohl_uWJIX9FDNJyVMpH3LSzd3yY2o4mqBKPt8_hayeiMlqvl8vHLJGAg",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "d95cf1bf5aaa7e56477cb6734a215a05f91c6765dc25602bf6528c8c9def4e7f",
+                        "leaf_hash": "85a8d20c5782f58145cea96436e1c61eba4bbcc493239c9dcba62a32f7401b36",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xaf8f53c060ca7347947c088fff2ee9026d3d8d41b28ebc0db5fc1988bfc9fc72",
+                            "tx": "5aeaf341612c03c1ab80320e84e6bf52236385492787921d323f39592e6804da",
+                            "url": "https://base.easscan.org/attestation/view/0xaf8f53c060ca7347947c088fff2ee9026d3d8d41b28ebc0db5fc1988bfc9fc72",
+                            "tx_url": "https://basescan.org/tx/0x5aeaf341612c03c1ab80320e84e6bf52236385492787921d323f39592e6804da",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "6DBy0A8Ku71DQw3qZ-1_hi3oxqU4BAiure4EhSbdksA",
+                            "url": "https://arweave.net/raw/6DBy0A8Ku71DQw3qZ-1_hi3oxqU4BAiure4EhSbdksA",
+                            "view_url": "https://viewblock.io/arweave/tx/6DBy0A8Ku71DQw3qZ-1_hi3oxqU4BAiure4EhSbdksA",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 47,
@@ -1928,7 +2045,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 47,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Andrii, thank you for writing this while you are still at breakeven. That is rarer than a review after a payout.\n\nThe technical side you name is mine. A spread spike and a disconnect each leave a record on the server, and that record is what a decision is made from, whichever way it points. You should not have needed a second message to get the disconnect looked at.\n\nStill fighting for the first payout is an honest place to be. Good trading.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:34:36",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Andrii, thank you for writing this while you are still at breakeven. That is rarer than a review after a payout.\\n\\nThe technical side you name is mine. A spread spike and a disconnect each leave a record on the server, and that record is what a decision is made from, whichever way it points. You should not have needed a second message to get the disconnect looked at.\\n\\nStill fighting for the first payout is an honest place to be. Good trading.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":47,\"review_sha\":\"1c64107a19118cddb026a32e2e19afb5d046fea60299096e9166a48b76582d9d\",\"supersedes\":null,\"ts\":\"2026-12-19T19:34:36Z\",\"v\":1}",
+                    "payload_sha": "1dd83887afa48387f489d899d4d7feadc0ab0fbe3bd80f4bfbe039a339ba037a",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "-AGNrgTx4uaI8_JHh9mBfxmzRwRyO9eup_j_t5PWTt-8eVY67pL1KOw4YKaRarWWQeRuSIc3COYwSI5MQL4RAg",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "2896a9ccef631df5a1502636c588f429c3324ac3f1d404c2e45d1a64f59053ed",
+                        "leaf_hash": "3d985da18e1725a1d48d50da70688ba67ba80666a150febc9f9de7a7efc4440c",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x5eda43073e4a0e0f6e352dce9ca941381c9d5f1721250dd4f24b225f3d8d2870",
+                            "tx": "3da32f1be5c236c1e72860d75ffaa26222ea8660fe691c81545f4b6c617464c8",
+                            "url": "https://base.easscan.org/attestation/view/0x5eda43073e4a0e0f6e352dce9ca941381c9d5f1721250dd4f24b225f3d8d2870",
+                            "tx_url": "https://basescan.org/tx/0x3da32f1be5c236c1e72860d75ffaa26222ea8660fe691c81545f4b6c617464c8",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "ob9SUnZRLp17xyHuC6AoyJ0wCR1iSLKNCKmhyAUgeEo",
+                            "url": "https://arweave.net/raw/ob9SUnZRLp17xyHuC6AoyJ0wCR1iSLKNCKmhyAUgeEo",
+                            "view_url": "https://viewblock.io/arweave/tx/ob9SUnZRLp17xyHuC6AoyJ0wCR1iSLKNCKmhyAUgeEo",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 46,
@@ -2257,7 +2413,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 46,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Milki. The limit orders are mine to answer. A limit order that stays unfilled after the price has gone through it is checked order by order against the price record. If it happens again, send the time of the order and the symbol in a ticket and that exact order will be checked. MT5 is available now as well.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:33:31",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Milki. The limit orders are mine to answer. A limit order that stays unfilled after the price has gone through it is checked order by order against the price record. If it happens again, send the time of the order and the symbol in a ticket and that exact order will be checked. MT5 is available now as well.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":46,\"review_sha\":\"d75bb50981d70dab1ef79a945dd2aeada56b40154076bb1471196e46578bc5b9\",\"supersedes\":null,\"ts\":\"2026-12-19T19:33:31Z\",\"v\":1}",
+                    "payload_sha": "42c1a5b394e803b8cef6bd25bb541c3510f9c4bea9657f69a39a97473f1edc7c",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "-whzSuvKRrSiZvQJlQn3sz_xX7d_vwIBba-m94SvEh2Ye9DLl-DYsd9VDgOmnwvf9ssbSurrSqCFg2prpWnBDQ",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "c8c47d4d8938cd9876ca0be3e3dcab0d57197bd49eb567fa1c64b64edffef55f",
+                        "leaf_hash": "b99fb8148bbb4dedb67ff2f46711d696edfd06612504aea2f278fbf882787f0b",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xb51674c77a7399f3c39bdbce028e60c8caf367cfde8e9548841fd3e15b6076d2",
+                            "tx": "e99c3225ac76be221279d4cc8ddb0951621a8d19a6ffa8f7aaa97d4633ad83e2",
+                            "url": "https://base.easscan.org/attestation/view/0xb51674c77a7399f3c39bdbce028e60c8caf367cfde8e9548841fd3e15b6076d2",
+                            "tx_url": "https://basescan.org/tx/0xe99c3225ac76be221279d4cc8ddb0951621a8d19a6ffa8f7aaa97d4633ad83e2",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "bM9Wq-4ssVXdmo332mn8bXW425NM7bIPU3uRki_9t6Q",
+                            "url": "https://arweave.net/raw/bM9Wq-4ssVXdmo332mn8bXW425NM7bIPU3uRki_9t6Q",
+                            "view_url": "https://viewblock.io/arweave/tx/bM9Wq-4ssVXdmo332mn8bXW425NM7bIPU3uRki_9t6Q",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 45,
@@ -2387,7 +2582,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 45,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Peter. \"Not perfect\" is fair, and more use to us than praise. Three months in and still learning how prop accounts work is a sound place to be. On futures I will not give a date in a review reply: when a product is live, it is on the site together with its rules.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:32:23",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Peter. \\\"Not perfect\\\" is fair, and more use to us than praise. Three months in and still learning how prop accounts work is a sound place to be. On futures I will not give a date in a review reply: when a product is live, it is on the site together with its rules.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":45,\"review_sha\":\"8f67adff38116add3516035406a0fde50f9ac6b7d73765ad2f5a780ba0d58e12\",\"supersedes\":null,\"ts\":\"2026-12-19T19:32:23Z\",\"v\":1}",
+                    "payload_sha": "73d4a292f47fc73c9606c5ee8d53933ff12f4182549cea637c8b5600603d81df",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "lDP4CL7aUKR9RTYEeLv2ACldeYaSuWWeLmssqrXYxGW53MAtFqRgu5yrYYUZFj_zwtczlYFD3_Y4d6sPED1QCQ",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "11f4b3eac0e6602dd0d7d44a05a510da77e215e272c0c0981a8b5af25c380770",
+                        "leaf_hash": "82c7cdf2aded11cc472e64c847fd8f03de023c64b64580af9532b325f0c58e6f",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xa0ffd7f058b9d22414504e9510d7da7fee20e0845eafa93a6c066a8d64eac6fc",
+                            "tx": "7007b4f9a30d0c3175c27d7de0440804318ab82f7515bd38e19269941be75814",
+                            "url": "https://base.easscan.org/attestation/view/0xa0ffd7f058b9d22414504e9510d7da7fee20e0845eafa93a6c066a8d64eac6fc",
+                            "tx_url": "https://basescan.org/tx/0x7007b4f9a30d0c3175c27d7de0440804318ab82f7515bd38e19269941be75814",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "n-30tb52Nranup534AYYkykwpCmMRN2ywGConTJ4psM",
+                            "url": "https://arweave.net/raw/n-30tb52Nranup534AYYkykwpCmMRN2ywGConTJ4psM",
+                            "view_url": "https://viewblock.io/arweave/tx/n-30tb52Nranup534AYYkykwpCmMRN2ywGConTJ4psM",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 44,
@@ -2713,7 +2947,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 44,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Nelson. You were sceptical about the price, traded by the rules and took a first payout: that is the account doing what it was built for. Your payout of 20 November is on the public ledger with its time.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:30:27",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Nelson. You were sceptical about the price, traded by the rules and took a first payout: that is the account doing what it was built for. Your payout of 20 November is on the public ledger with its time.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":44,\"review_sha\":\"bf3452fd74da4e16b6e97335232131b80f6cf9eac4099f720d00283bb5c27349\",\"supersedes\":null,\"ts\":\"2026-12-19T19:30:27Z\",\"v\":1}",
+                    "payload_sha": "54d5d365f797cb6d98f1a8a07249326bf31170c029c040316c97d54726b5fa39",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "ysLtw81HDupyiPlSi7q1RslkQ0MqUUldiPX1KPRM23hhdhvNDEsD0ffcVN1KfKxZbdJ5Sot1VV0FEmQMUkWfBA",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "b5f5f2d3f25489c98b68a624027cc719c9ab6b69b4d6f9eb89314a1173772a50",
+                        "leaf_hash": "9f92705c21b5b771ad046d2a6e66210b2f5b4602031fd661fc4509e1853cda6c",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xa340834946f87589b6ca6e210be878fe0315e6abd25a0cbbfd19ed920965be45",
+                            "tx": "47a87f2515771c7d88a24c48949f73e6e1eea08633ac7f3bbdf720b58c2317cc",
+                            "url": "https://base.easscan.org/attestation/view/0xa340834946f87589b6ca6e210be878fe0315e6abd25a0cbbfd19ed920965be45",
+                            "tx_url": "https://basescan.org/tx/0x47a87f2515771c7d88a24c48949f73e6e1eea08633ac7f3bbdf720b58c2317cc",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "3rE04Y-AVjoQc-0W3Mb95Hi9mqb0KnmBfStZf_71lEI",
+                            "url": "https://arweave.net/raw/3rE04Y-AVjoQc-0W3Mb95Hi9mqb0KnmBfStZf_71lEI",
+                            "view_url": "https://viewblock.io/arweave/tx/3rE04Y-AVjoQc-0W3Mb95Hi9mqb0KnmBfStZf_71lEI",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 43,
@@ -2857,7 +3130,46 @@
                 ]
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 43,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Abdulrehman. Michal reads these reviews himself, so your words reached him. A low entry price is only worth something when the rules behind it are clear and somebody answers when you ask, so it is good to hear that both hold for you.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:29:02",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Abdulrehman. Michal reads these reviews himself, so your words reached him. A low entry price is only worth something when the rules behind it are clear and somebody answers when you ask, so it is good to hear that both hold for you.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":43,\"review_sha\":\"e089647fdb70c0d31dc61b18606b297974a8e8632d7bd7f841fcb4d9a9dbd8b9\",\"supersedes\":null,\"ts\":\"2026-12-19T19:29:02Z\",\"v\":1}",
+                    "payload_sha": "f6c162c61d55e908b8a4f27792df8fd905fbf5e994652990bc38a8f68cc3e803",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "egWUDMo2MepMmVaRZyc1jsR8CUzBOo7AJbd-pVUzLcNGjcIANhRPA6O_96PL-Zui-LISQSXD_fijbEjOVfKcCQ",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "57a312f0d06c45e246e431b8d85552d2fc28c9b33706f9e538ce9212311dede6",
+                        "leaf_hash": "545393c9aa28e89ef4e1d1d656c957a37391b93e18b5deda035f12f74edbaba3",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x5001858792f626658b2f206b174ffc6975f4bfb6280c674e0462a0037bca44fc",
+                            "tx": "0f861486b134157407a6205c63af56921ee8d630681c030325146139ed07615d",
+                            "url": "https://base.easscan.org/attestation/view/0x5001858792f626658b2f206b174ffc6975f4bfb6280c674e0462a0037bca44fc",
+                            "tx_url": "https://basescan.org/tx/0xf861486b134157407a6205c63af56921ee8d630681c030325146139ed07615d",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "xi9sBR33AqaXrsxB5G2kQQaFHHCx3wHqwv1TLxKjYKk",
+                            "url": "https://arweave.net/raw/xi9sBR33AqaXrsxB5G2kQQaFHHCx3wHqwv1TLxKjYKk",
+                            "view_url": "https://viewblock.io/arweave/tx/xi9sBR33AqaXrsxB5G2kQQaFHHCx3wHqwv1TLxKjYKk",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 42,
@@ -3183,7 +3495,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 42,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Martin. Fair point, plainly put. The 15% never closes an account. It only means a payout waits until the best day is no more than 15% of the total profit, and you get there by continuing to trade. It is also part of the reason the Instant account can be offered at that price.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:27:04",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Martin. Fair point, plainly put. The 15% never closes an account. It only means a payout waits until the best day is no more than 15% of the total profit, and you get there by continuing to trade. It is also part of the reason the Instant account can be offered at that price.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":42,\"review_sha\":\"fa2f13839d1a4e6a5c8a84888493b0a767321f9bd850d01e8a089c33eaa34420\",\"supersedes\":null,\"ts\":\"2026-12-19T19:27:04Z\",\"v\":1}",
+                    "payload_sha": "7a963bf4204a0f7cfcff85acfb72ddeb83628594a96f7a5421110f0dc879ef55",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "Q2OKhhh4-AXZiCbrZFM09xZOErp-64pUPNqzyiO8NsXK_SE1vcpUMoRrjTtL1vXZE6dzxN8mu_WyC-BHo6V-Ag",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "3e9b095fe6326b3be24cdb8d9e7fe36c6e2f3f0698a2e1a3db545e9fb28623fd",
+                        "leaf_hash": "62939bcf085991e65dfb4591ad3af2cb6aadab9721a886e72e9cd798e9f96dca",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x8965c630f0b9d437ebb1004dbbcb65cb7616cbc0ba2315eb63d26465bab89716",
+                            "tx": "e056628693dd9201740804cfd71ca93dec44a79b4501fa6f0ee70f4555b1bb3e",
+                            "url": "https://base.easscan.org/attestation/view/0x8965c630f0b9d437ebb1004dbbcb65cb7616cbc0ba2315eb63d26465bab89716",
+                            "tx_url": "https://basescan.org/tx/0xe056628693dd9201740804cfd71ca93dec44a79b4501fa6f0ee70f4555b1bb3e",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "hPOBc0A2bl11ieUDh0TgOM8-HS-5N6pFSaXRmmE_Xkk",
+                            "url": "https://arweave.net/raw/hPOBc0A2bl11ieUDh0TgOM8-HS-5N6pFSaXRmmE_Xkk",
+                            "view_url": "https://viewblock.io/arweave/tx/hPOBc0A2bl11ieUDh0TgOM8-HS-5N6pFSaXRmmE_Xkk",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 41,
@@ -3313,7 +3664,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 41,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Lalit. You read the rule correctly. The agreement says every account has to be traded on its own, as if it were the only one, so the same entries or the same strategy running on several accounts at once are not allowed. The reason is that each account has to show a result of its own, and two accounts run as one show nothing.\n\nThe way to more size on one strategy is one larger account, not several small ones.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:26:04",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Lalit. You read the rule correctly. The agreement says every account has to be traded on its own, as if it were the only one, so the same entries or the same strategy running on several accounts at once are not allowed. The reason is that each account has to show a result of its own, and two accounts run as one show nothing.\\n\\nThe way to more size on one strategy is one larger account, not several small ones.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":41,\"review_sha\":\"666ea8cfc02ec9024bedd1d23a05f6aad9d98bc9d53e9d74ebb605eeb1b2efba\",\"supersedes\":null,\"ts\":\"2026-12-19T19:26:04Z\",\"v\":1}",
+                    "payload_sha": "87ce663869f12b04e182fcc5276dfe38a94160e190c47def2bd9d1a725fc3214",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "g8d1tpIC1T-7L0YEAfYdy9KFUA-_OKkT1sjxQ9YCXRj09qNKnFRJzoBAd-4iXWXXZwCeUC-UERmR0-kBHezhDg",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "951f3adee3ac614ff3bdf06e46a0812264556fec5a9c61fe4f0a49ac18649507",
+                        "leaf_hash": "cad599c13ea27cca81b6a2be24d29a94686199272f5538791326ec7d18783105",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x80b8f0c0a27234b72d08ea7e9deb9a13e396414f4a08afe84f190c7ac1927693",
+                            "tx": "98b48da352d595484a8bd38df02c30f6b05bca5b452ada40a460b34b1aa82887",
+                            "url": "https://base.easscan.org/attestation/view/0x80b8f0c0a27234b72d08ea7e9deb9a13e396414f4a08afe84f190c7ac1927693",
+                            "tx_url": "https://basescan.org/tx/0x98b48da352d595484a8bd38df02c30f6b05bca5b452ada40a460b34b1aa82887",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "DonGHVyrh4tdjhmDYFPvrZyMa4ZPM7eEsFpUValmCWA",
+                            "url": "https://arweave.net/raw/DonGHVyrh4tdjhmDYFPvrZyMa4ZPM7eEsFpUValmCWA",
+                            "view_url": "https://viewblock.io/arweave/tx/DonGHVyrh4tdjhmDYFPvrZyMa4ZPM7eEsFpUValmCWA",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 40,
@@ -3636,7 +4026,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 40,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Petr. Clear rules and no issues is how it should stay. If something does come up, write to support and it will be looked at.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:24:54",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Petr. Clear rules and no issues is how it should stay. If something does come up, write to support and it will be looked at.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":40,\"review_sha\":\"89b18502d52196233daa781ff93d077e4a33b1842d68da1e3f86e18e4b8ed1af\",\"supersedes\":null,\"ts\":\"2026-12-19T19:24:54Z\",\"v\":1}",
+                    "payload_sha": "3478257c149df896f230fdba8ea44eb7626cbf002119311282d62c97beaf27be",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "u4egK2GczXREpGcUh8-UEdXNB_xDtLBi-ARa7dCljaEeyL1dvBnJzwARCBO410r9YU1Adthl8fpMHNCjtGHeDQ",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "5f9c9d1ae380b45602b9e9589caecbb14af77a9af15d975aa0f85bc8706cbf48",
+                        "leaf_hash": "0e478bb5759a72c24678455a9948ac35a26653af345fd3fa2a43ff6ecac5a0de",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xbd9ed78baecec68c7ce91200c74d2ff958f6f2bdce23a33f7e2bcd98b6ad5423",
+                            "tx": "54f60493f421c3d55520b8e830a9c0234123777ce01dcb24174ec8e13791a523",
+                            "url": "https://base.easscan.org/attestation/view/0xbd9ed78baecec68c7ce91200c74d2ff958f6f2bdce23a33f7e2bcd98b6ad5423",
+                            "tx_url": "https://basescan.org/tx/0x54f60493f421c3d55520b8e830a9c0234123777ce01dcb24174ec8e13791a523",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "hXipIgYddYuspfH2T7u_5xSJ1WjtSUktRpGUgRd26EI",
+                            "url": "https://arweave.net/raw/hXipIgYddYuspfH2T7u_5xSJ1WjtSUktRpGUgRd26EI",
+                            "view_url": "https://viewblock.io/arweave/tx/hXipIgYddYuspfH2T7u_5xSJ1WjtSUktRpGUgRd26EI",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 39,
@@ -3966,7 +4395,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 39,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Paul, thank you. Good to hear the payout of 12 November reached you when it mattered. It is on the public ledger with its time.\n\nOne thing for other readers, so nobody takes the wrong lesson from it: adding to a losing position is prohibited in the agreement, and a finding on that rule in the review before a payout closes the account and declines the payout. The warning you describe was a one-off.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:23:28",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Paul, thank you. Good to hear the payout of 12 November reached you when it mattered. It is on the public ledger with its time.\\n\\nOne thing for other readers, so nobody takes the wrong lesson from it: adding to a losing position is prohibited in the agreement, and a finding on that rule in the review before a payout closes the account and declines the payout. The warning you describe was a one-off.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":39,\"review_sha\":\"50ac59cc5c6d047b16460be0ce20bbb176e1643d6fe9ebfb89569f7f267a019f\",\"supersedes\":null,\"ts\":\"2026-12-19T19:23:28Z\",\"v\":1}",
+                    "payload_sha": "bee6e75da8dc844b5eb81abe94553b802695e7a0fc7d693ef7335461f5cbba73",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "Jc2vnMUPihPoFSQE8mH3n_IMhqInKp3jy7trkuj47LmpxS30Gs95GxJfIbOsSYGbWscZy-UAHfSXVsRTn7zTAQ",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "9cd155d00789585fb4bd615b4852ef2e405db453397012b3b33d949928af9acf",
+                        "leaf_hash": "b17815c6afadcc6e7557beccf4d80b740f6ab64abb6026a66969a1d350806112",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x5ea422b499fd2c1766341cc30f831652aef92f0cb55219ecaa2815a0cee5d262",
+                            "tx": "b403484753eee86092729318e37e8b0a1d2b5dd062c4af60d7eb03f940b213f2",
+                            "url": "https://base.easscan.org/attestation/view/0x5ea422b499fd2c1766341cc30f831652aef92f0cb55219ecaa2815a0cee5d262",
+                            "tx_url": "https://basescan.org/tx/0xb403484753eee86092729318e37e8b0a1d2b5dd062c4af60d7eb03f940b213f2",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "gRGniPWbBEr3G-RdO0v-GVVRw3VhNjuPYNMkMwYKYrQ",
+                            "url": "https://arweave.net/raw/gRGniPWbBEr3G-RdO0v-GVVRw3VhNjuPYNMkMwYKYrQ",
+                            "view_url": "https://viewblock.io/arweave/tx/gRGniPWbBEr3G-RdO0v-GVVRw3VhNjuPYNMkMwYKYrQ",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 38,
@@ -4292,7 +4760,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 38,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Khumanthem. Clear rules, a fair price and people who answer: short and to the point. Good trading.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:22:21",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Khumanthem. Clear rules, a fair price and people who answer: short and to the point. Good trading.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":38,\"review_sha\":\"87cf0c0e58a46a30205b61087e5a67f1355a204d8ce15d50d57d059cd6752a51\",\"supersedes\":null,\"ts\":\"2026-12-19T19:22:21Z\",\"v\":1}",
+                    "payload_sha": "5fdde744450763113559acd403aed74b4c2f4dc43444d8133c64653e8c09ed5f",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "cmGRRWvYM_2Maa2k4gGbylpo_g5d-87DvIS19sSk9k74tholDMVe9TbmMQrYN8efyR_Q6C2y_PueEna27-B5Ag",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "85af64025275b8120b309b1f1f9b43b46455f2623720efb0bfe3d01a2cc11ee7",
+                        "leaf_hash": "54454222ab642e795c4e55b6fbf706790ac85ceebe201aa7df9deeee8cbdd105",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x9df1fe1c58464370f87f09265161d069b6cb22f2f20a39653f5abf5ca35b1754",
+                            "tx": "418d7dac1d2c7f5305c0f3bc678bd31e94190837c029245b0b0829c77958296a",
+                            "url": "https://base.easscan.org/attestation/view/0x9df1fe1c58464370f87f09265161d069b6cb22f2f20a39653f5abf5ca35b1754",
+                            "tx_url": "https://basescan.org/tx/0x418d7dac1d2c7f5305c0f3bc678bd31e94190837c029245b0b0829c77958296a",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "jXL7pCHDHXILmytoypjXNS6bQ8awf2rOLrp3QsCg3ME",
+                            "url": "https://arweave.net/raw/jXL7pCHDHXILmytoypjXNS6bQ8awf2rOLrp3QsCg3ME",
+                            "view_url": "https://viewblock.io/arweave/tx/jXL7pCHDHXILmytoypjXNS6bQ8awf2rOLrp3QsCg3ME",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 37,
@@ -4656,7 +5163,7 @@
                             "id": "V9LnS3Tyh0KnK5Ok9h6LrhCjx7FHu0P5RWBkSaaI-Ww",
                             "url": "https://arweave.net/raw/V9LnS3Tyh0KnK5Ok9h6LrhCjx7FHu0P5RWBkSaaI-Ww",
                             "view_url": "https://viewblock.io/arweave/tx/V9LnS3Tyh0KnK5Ok9h6LrhCjx7FHu0P5RWBkSaaI-Ww",
-                            "status": "sent"
+                            "status": "confirmed"
                         }
                     }
                 }
@@ -5016,7 +5523,21 @@
                         "day": "2026-12-19",
                         "sealed": false
                     },
-                    "chain": []
+                    "chain": {
+                        "base": {
+                            "uid": "0x63e859bcdb5f0565bbd870ecff7b2c89dd0b68a2008328637ac69f5ec2195822",
+                            "tx": "3e163f627c92eac27d2b0d1aaaff3eb40dd4e736770e5e03c633e5f0ded3f565",
+                            "url": "https://base.easscan.org/attestation/view/0x63e859bcdb5f0565bbd870ecff7b2c89dd0b68a2008328637ac69f5ec2195822",
+                            "tx_url": "https://basescan.org/tx/0x3e163f627c92eac27d2b0d1aaaff3eb40dd4e736770e5e03c633e5f0ded3f565",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "w04AF-YgbmIBnUO749pXSG8gGPTV5VfWW0lMYq9g4kM",
+                            "url": "https://arweave.net/raw/w04AF-YgbmIBnUO749pXSG8gGPTV5VfWW0lMYq9g4kM",
+                            "view_url": "https://viewblock.io/arweave/tx/w04AF-YgbmIBnUO749pXSG8gGPTV5VfWW0lMYq9g4kM",
+                            "status": "confirmed"
+                        }
+                    }
                 }
             ]
         },
@@ -5283,7 +5804,7 @@
                             "id": "-XsJaU8U-r8kKZYRhMGFaUv-cxbew3K9Hjy6PqnmRd0",
                             "url": "https://arweave.net/raw/-XsJaU8U-r8kKZYRhMGFaUv-cxbew3K9Hjy6PqnmRd0",
                             "view_url": "https://viewblock.io/arweave/tx/-XsJaU8U-r8kKZYRhMGFaUv-cxbew3K9Hjy6PqnmRd0",
-                            "status": "sent"
+                            "status": "confirmed"
                         }
                     }
                 }
