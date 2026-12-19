@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-19T18:22:02+00:00",
+    "generated_at": "2026-12-19T19:21:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -4621,7 +4621,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 35,
+                    "author": "dolvero",
+                    "author_name": "Dominika",
+                    "body": "Petro, děkujeme za recenzi i za to, že v ní píšete také to, co vám nesedí. Delší načítání dat při přepnutí časového rámce i opačné pořadí tlačítek Sell a Buy oproti MT5 jsou přesně ty poznámky, které potřebujeme slyšet. Vaše výplata ze 4. prosince je i s časem ve veřejném přehledu výplat. Ať se daří na dalším účtu.\n\nDominika",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:18:22",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Dominika\",\"body\":\"Petro, děkujeme za recenzi i za to, že v ní píšete také to, co vám nesedí. Delší načítání dat při přepnutí časového rámce i opačné pořadí tlačítek Sell a Buy oproti MT5 jsou přesně ty poznámky, které potřebujeme slyšet. Vaše výplata ze 4. prosince je i s časem ve veřejném přehledu výplat. Ať se daří na dalším účtu.\\n\\nDominika\",\"kind\":\"reply\",\"review_id\":37,\"review_sha\":\"ea94ec571e6c94f299554819997e6a953bc3a07248fdc822bfc48fa1b4b96bd9\",\"supersedes\":null,\"ts\":\"2026-12-19T19:18:22Z\",\"v\":1}",
+                    "payload_sha": "e164b961767230ca920fd4455a8193d90253096cfaa1a12a5b870407a1215a58",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "Yu56liNCRych7GKBRBGcqRv8nv5BOPCWAhuBQG9EeIRqykjhYU7kFbR4erJsTXgnz6JI-tlA1yNQhGAIxKTVCA",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "656b51810c50e4c0f3ccf1cc90583b8deb22d2fa04e6b17c2ffd18b744b857ce",
+                        "leaf_hash": "f723026c1e262bed46c082a361039779f763ec07d15e2528fe708b8efc26212b",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x36c2f5b09a9d606f1f71850992895238d048fbefc06f2dd08a7a214989ecebd9",
+                            "tx": "34c865d72bb52cb51e14f57585d702362abb9c36784f4d18550c684e6030f57c",
+                            "url": "https://base.easscan.org/attestation/view/0x36c2f5b09a9d606f1f71850992895238d048fbefc06f2dd08a7a214989ecebd9",
+                            "tx_url": "https://basescan.org/tx/0x34c865d72bb52cb51e14f57585d702362abb9c36784f4d18550c684e6030f57c",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "V9LnS3Tyh0KnK5Ok9h6LrhCjx7FHu0P5RWBkSaaI-Ww",
+                            "url": "https://arweave.net/raw/V9LnS3Tyh0KnK5Ok9h6LrhCjx7FHu0P5RWBkSaaI-Ww",
+                            "view_url": "https://viewblock.io/arweave/tx/V9LnS3Tyh0KnK5Ok9h6LrhCjx7FHu0P5RWBkSaaI-Ww",
+                            "status": "sent"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 36,
@@ -4954,7 +4993,32 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 37,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Tshepiso, thank you for coming back and updating this once the case was decided.\n\nFor anyone reading, the record is this: on 27 November a BUY 0.02 on XAUUSD was open for 13 seconds against a sell that was still open. The agreement you signed on 7 November has an article on opposing positions, and the same article lets one unmistakable misclick be exempted after a review. That is what was applied, and the account was reopened on 29 November with its balance unchanged. The review took a day longer than we told you, and that part was on us.\n\nThe rules are not hidden. Every one of them is in the agreement signed before the first trade, and the 15% consistency rule never closes an account: it only makes a payout wait until the best day fits.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:20:41",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Tshepiso, thank you for coming back and updating this once the case was decided.\\n\\nFor anyone reading, the record is this: on 27 November a BUY 0.02 on XAUUSD was open for 13 seconds against a sell that was still open. The agreement you signed on 7 November has an article on opposing positions, and the same article lets one unmistakable misclick be exempted after a review. That is what was applied, and the account was reopened on 29 November with its balance unchanged. The review took a day longer than we told you, and that part was on us.\\n\\nThe rules are not hidden. Every one of them is in the agreement signed before the first trade, and the 15% consistency rule never closes an account: it only makes a payout wait until the best day fits.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":36,\"review_sha\":\"5c4c8b6c7b8c6d52c36461e3a77f7d2e20714a20c4a0fc3488d15d9808dae75a\",\"supersedes\":null,\"ts\":\"2026-12-19T19:20:41Z\",\"v\":1}",
+                    "payload_sha": "e3dff0dc1ef483935f50e4a08d3dfa158226d9c5d880ce4b605f4fbcb15c796e",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "GdUcxF_8NqCIVjQ2c4ib5d8LkIT8aN4uns1GzG9Zm2ruq4B7j5fpafNi7OTj6Kqmn0XX6RRiUtL7TSvVgawnCA",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "bf87193f5fc83f9b6d2012119240d7662c635a3a9c765536910561702c024685",
+                        "leaf_hash": "925c3f5c8d10547a915cc214401ad3ee13c411a2df565c56138f82798b3909e2",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": []
+                }
+            ]
         },
         {
             "id": 35,
@@ -5184,7 +5248,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 36,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Shahidul, thank you, and thank you for saying what you would change. The 15% in the consistency rule is in the agreement signed before the first trade: the single best day may not be more than 15% of the total profit. It never closes an account. It only means a payout waits until more trading days stand next to the best one, and you get there by continuing to trade.\n\nOn hedging: a buy and a sell open at the same moment on the same instrument is a breach on every account. Two opposing positions cancel each other and make the account look calmer than it is, so the risk limits would measure nothing.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-19 19:19:38",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Shahidul, thank you, and thank you for saying what you would change. The 15% in the consistency rule is in the agreement signed before the first trade: the single best day may not be more than 15% of the total profit. It never closes an account. It only means a payout waits until more trading days stand next to the best one, and you get there by continuing to trade.\\n\\nOn hedging: a buy and a sell open at the same moment on the same instrument is a breach on every account. Two opposing positions cancel each other and make the account look calmer than it is, so the risk limits would measure nothing.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":35,\"review_sha\":\"9ad0b3ce45cb6e016ffb33265f7692281fa1734aea95d0759d192c6a227b7db5\",\"supersedes\":null,\"ts\":\"2026-12-19T19:19:38Z\",\"v\":1}",
+                    "payload_sha": "082bac61f0be88ba0a96f0b3e8f6ad1826cb6d623496fbb4ea7c5e7be7fa2740",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "zbOD5C_-_V60DvQr5SHptFI155gl0f99fH_8pkt88F3QW__A1NwvLHbv7PIr0GanJuFxcgcYp6BzcjW66c3gCQ",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "4b57fca88bf0820af1b1e3e4e525693b0d226cfea902ec62b8b38787de58ebb9",
+                        "leaf_hash": "a3968cec5f366e11bddccd01dce5881120799da4c7733c24fba1e3744c2c89e4",
+                        "day": "2026-12-19",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xa7703a02fdf6105cc5dc05c031e27a22beb4b35c2bb4b04f1adaee0de9d4b873",
+                            "tx": "35d8655323acef93c07d8f1293fd6779f8f9690f0d73852bd1bde3df43adbd01",
+                            "url": "https://base.easscan.org/attestation/view/0xa7703a02fdf6105cc5dc05c031e27a22beb4b35c2bb4b04f1adaee0de9d4b873",
+                            "tx_url": "https://basescan.org/tx/0x35d8655323acef93c07d8f1293fd6779f8f9690f0d73852bd1bde3df43adbd01",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "-XsJaU8U-r8kKZYRhMGFaUv-cxbew3K9Hjy6PqnmRd0",
+                            "url": "https://arweave.net/raw/-XsJaU8U-r8kKZYRhMGFaUv-cxbew3K9Hjy6PqnmRd0",
+                            "view_url": "https://viewblock.io/arweave/tx/-XsJaU8U-r8kKZYRhMGFaUv-cxbew3K9Hjy6PqnmRd0",
+                            "status": "sent"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 34,
