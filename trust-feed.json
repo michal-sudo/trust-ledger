@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-19T00:21:02+00:00",
+    "generated_at": "2026-12-19T01:21:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -33,7 +33,15 @@
             "bitcoin_block": null,
             "sealed_at_utc": "2026-12-19 00:20:06",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-18",
-            "chain": []
+            "chain": {
+                "base": {
+                    "uid": "0x22d257895015004afaebbfd7b95ac6df53d936c42318aa8294e0bc829851e503",
+                    "tx": "1095dc357032c7e984bff758f0b8f375206c0683e12b9c8cb1f43eacfb0ead28",
+                    "url": "https://base.easscan.org/attestation/view/0x22d257895015004afaebbfd7b95ac6df53d936c42318aa8294e0bc829851e503",
+                    "tx_url": "https://basescan.org/tx/0x1095dc357032c7e984bff758f0b8f375206c0683e12b9c8cb1f43eacfb0ead28",
+                    "status": "confirmed"
+                }
+            }
         },
         {
             "day": "2026-12-17",
