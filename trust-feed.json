@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-20T11:20:01+00:00",
+    "generated_at": "2026-12-20T12:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1201,18 +1201,91 @@
         }
     ],
     "stats": {
-        "count": 48,
-        "average": 4.4,
+        "count": 49,
+        "average": 4.41,
         "distribution": {
             "1": 4,
             "2": 1,
             "3": 2,
             "4": 6,
-            "5": 35
+            "5": 36
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 51,
+            "rid": "7a815ba0-650f-4ba3-902f-341d08e2533c",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-20 11:53:00",
+            "payload_sha": "84b05420edc171d7946946750eb9368d4c24f60d3ce4100a486f94aadea8efd9",
+            "prev": "ef8e0fea4b56b6784bd5ab5c274187985be476b85f9f9358ea66e0059609d847",
+            "leaf": {
+                "salt": "388c4efce74ca33d6ecba030132d36bbc80b9e641d2ee8249094bb3eb9529c16",
+                "leaf_hash": "7763adf744850af3f737ca71a928f6ae2c5e92a4b0a062215b2caf47cf82b7c8",
+                "day": "2026-12-20",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x77f6a2768837b0128f9b31964a663b461a8faad2434f87ec5cf8fc136d0299ad",
+                    "tx": "923fbb4487d9abe45c052d292835485e334d1966d62b46d280739c62407b5e93",
+                    "url": "https://base.easscan.org/attestation/view/0x77f6a2768837b0128f9b31964a663b461a8faad2434f87ec5cf8fc136d0299ad",
+                    "tx_url": "https://basescan.org/tx/0x923fbb4487d9abe45c052d292835485e334d1966d62b46d280739c62407b5e93",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "aHW1NCfMC3A0j0oaT7ReaJIhDwOqw28QZG9B-33OU5A",
+                    "url": "https://arweave.net/raw/aHW1NCfMC3A0j0oaT7ReaJIhDwOqw28QZG9B-33OU5A",
+                    "view_url": "https://viewblock.io/arweave/tx/aHW1NCfMC3A0j0oaT7ReaJIhDwOqw28QZG9B-33OU5A",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 5,
+            "title": "Best propfirm",
+            "body": "I hope the company continues to maintain the trust of its traders—fast support and fast payouts.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Andika S.",
+            "handle": "andika-s-a5b9",
+            "country": "ID",
+            "ip_country": "ID",
+            "device": "mobile/Android",
+            "payload": "{\"account_login\":\"LIVE2612182347\",\"body\":\"I hope the company continues to maintain the trust of its traders—fast support and fast payouts.\",\"country\":\"ID\",\"display_name\":\"Andika S.\",\"handle\":\"andika-s-a5b9\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"ef8e0fea4b56b6784bd5ab5c274187985be476b85f9f9358ea66e0059609d847\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-12-18\",\"rating\":5,\"rid\":\"7a815ba0-650f-4ba3-902f-341d08e2533c\",\"title\":\"Best propfirm\",\"ts\":\"2026-12-20T11:52:53Z\",\"v\":1}",
+            "signature": {
+                "method": "passkey",
+                "alg": -7,
+                "credential_sha": "8ef03f8bee08ca9dbb1ca10712d5bb886b64a7fd1c659aa287b49e8170af4192",
+                "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU5wWu4ADXJENXNU4kSyuep8yrnZN\n8brTjSsNnTuVvaIOJMxDkdxJikfDzRhZ0m/bKKVKIJfwBD/Vg4UcBPS/bQ==\n-----END PUBLIC KEY-----\n",
+                "client_data_json": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiaExCVUlPM0JjZGVVYVVaMURyazJqVXdrOWcwODVCQUtTRy1VcXQ2bzc5ayIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmRvbHZlcm8uY29tIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+                "authenticator_data": "fvjRmJC4BnJAefbIjc1rNPzknijqBQN4oFPGh9rW9ccdAAAAAA",
+                "signature": "MEUCIQDFIC0TuTsBcJaWQKMyY5hMLpRAt5xGum8XqRIoLOJvrAIgGujfWQ5_p3Pwmzui9Q9j0iz8Mg84pKpQF2-FAmFO8iI"
+            },
+            "account": {
+                "login": "LIVE2612182347",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-12-18",
+                "status": "funded",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": [
+                    {
+                        "paid_on": "2026-10-22",
+                        "account_login": "LIVE2609266331",
+                        "amount_usd": 277.02,
+                        "code": "DLV-TNBC1B-27767E",
+                        "verify_url": "https://app.dolvero.com/verify?code=DLV-TNBC1B-27767E"
+                    }
+                ]
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 50,
             "rid": "a3608e23-c9ab-4765-8801-f4f9edde844a",
