@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-22T11:20:02+00:00",
+    "generated_at": "2026-12-22T12:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -6355,7 +6355,15 @@
                         "verify_url": "https://app.dolvero.com/verify?code=DLV-TPIZ3O-BAAC11"
                     }
                 ],
-                "payouts_all": []
+                "payouts_all": [
+                    {
+                        "paid_on": "2026-12-22",
+                        "account_login": "LIVE2612041130",
+                        "amount_usd": 201.71,
+                        "code": "DLV-TQG4US-0B56F5",
+                        "verify_url": "https://app.dolvero.com/verify?code=DLV-TQG4US-0B56F5"
+                    }
+                ]
             },
             "partner": null,
             "replies": [
