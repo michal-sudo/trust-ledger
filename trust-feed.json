@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-22T00:21:01+00:00",
+    "generated_at": "2026-12-22T01:21:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -29,11 +29,19 @@
         {
             "day": "2026-12-21",
             "root": "2fad0b02282f1e2eef5417b8c3dd7b085e6a96260634a6ee80f16a91cccd7241",
-            "ots_status": "pending",
-            "bitcoin_block": null,
+            "ots_status": "complete",
+            "bitcoin_block": 981116,
             "sealed_at_utc": "2026-12-22 00:20:07",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-21",
-            "chain": []
+            "chain": {
+                "base": {
+                    "uid": "0x24bc97941f6f32aad2b1cb951db6badd186b6cf95fa7993c2c290a7e6c3b80f2",
+                    "tx": "c2d56145d30742ff486872c468f2e4a1a915faac72588607af23106947984633",
+                    "url": "https://base.easscan.org/attestation/view/0x24bc97941f6f32aad2b1cb951db6badd186b6cf95fa7993c2c290a7e6c3b80f2",
+                    "tx_url": "https://basescan.org/tx/0xc2d56145d30742ff486872c468f2e4a1a915faac72588607af23106947984633",
+                    "status": "confirmed"
+                }
+            }
         },
         {
             "day": "2026-12-20",
@@ -1607,8 +1615,8 @@
                                 }
                             ],
                             "root": "2fad0b02282f1e2eef5417b8c3dd7b085e6a96260634a6ee80f16a91cccd7241",
-                            "ots_status": "pending",
-                            "bitcoin_block": null,
+                            "ots_status": "complete",
+                            "bitcoin_block": 981116,
                             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-21"
                         }
                     }
