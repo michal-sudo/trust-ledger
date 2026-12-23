@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-22T23:20:02+00:00",
+    "generated_at": "2026-12-23T00:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1387,8 +1387,39 @@
                 "platform": "MT5",
                 "size_usd": 5000,
                 "purchased_on": "2026-12-18",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Daily Loss Limit",
+                        "detail": "On 2026-12-23, the combined daily net P&L measured on equity was -$179.21 (3.58% of starting balance $5,000.00). The lowest equity of the day was $5,259.13 at 2026-12-23 01:09:26.861 (MT5 server time) against a day-start equity of $5,438.34. This exceeds the daily loss limit of 3.0% ($150.00) by $29.21; the measurement error bound for this day is $0.16. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server. Trades on this day: #2581194 USDJPY SELL 0.50L P&L: $-5.57; #2581248 USDJPY SELL 0.50L P&L: $-8.04; #2581302 UT100 SELL 5.00L P&L: $-71.25; #2581308 UT100 BUY 5.00L P&L: +$3.15; #2581357 UT100 SELL 5.00L P&L: $-58.50; #2581362 UT100 BUY 5.00L P&L: $-7.75; #2581365 UT100 BUY 5.00L P&L: +$4.15 On 2026-12-18 the lowest equity was $4,985.80 at 2026-12-18 17:13:20.258 (MT5 server time), reconstructed on every TTT server tick from the account's own deals and validated against the MT5 server, $14.20 below the day-start equity of $5,000.00. On 2026-12-21 the lowest equity was $4,919.40 at 2026-12-21 16:48:07.018 (MT5 server time), reconstructed on every TTT server tick from the account's own deals and validated against the MT5 server, $106.90 below the day-start equity of $5,026.30. On 2026-12-22 the lowest equity was $5,163.01 at 2026-12-22 01:04:58.501 (MT5 server time), reconstructed on every TTT server tick from the account's own deals and validated against the MT5 server, $19.75 below the day-start equity of $5,182.76.",
+                        "summary": "On 2026-12-23, the combined daily net P&L measured on equity was -$179.21 (3.58% of starting balance $5,000.00). The lowest equity of the day was $5,259.13 at 2026-12-23 01:09:26.861 (MT5 server time) against a day-start equity of $5,438.34. This exceeds the daily loss limit of 3.0% ($150.00) by $29.21; the measurement error bound for this day is $0.16. Source: equity reconstructed on every stored TTT server tick from the account's own deals, validated against the MT5 server. On 2026-12-18 the lowest equity was $4,985.80 at 2026-12-18 17:13:20.258 (MT5 server time), reconstructed on every TTT server tick from the account's own deals and validated against the MT5 server, $14.20 below the day-start equity of $5,000.00. On 2026-12-21 the lowest equity was $4,919.40 at 2026-12-21 16:48:07.018 (MT5 server time), reconstructed on every TTT server tick from the account's own deals and validated against the MT5 server, $106.90 below the day-start equity of $5,026.30. On 2026-12-22 the lowest equity was $5,163.01 at 2026-12-22 01:04:58.501 (MT5 server time), reconstructed on every TTT server tick from the account's own deals and validated against the MT5 server, $19.75 below the day-start equity of $5,182.76.",
+                        "items": [
+                            "#2581194 USDJPY SELL 0.50L P&L: $-5.57",
+                            "#2581248 USDJPY SELL 0.50L P&L: $-8.04",
+                            "#2581302 UT100 SELL 5.00L P&L: $-71.25",
+                            "#2581308 UT100 BUY 5.00L P&L: +$3.15",
+                            "#2581357 UT100 SELL 5.00L P&L: $-58.50",
+                            "#2581362 UT100 BUY 5.00L P&L: $-7.75",
+                            "#2581365 UT100 BUY 5.00L P&L: +$4.15"
+                        ],
+                        "items_label": "Trades on this day",
+                        "detected_at_utc": "2026-12-23 00:09:43",
+                        "agreement": {
+                            "no": "DLV-RLA-2612-06334",
+                            "rules_sha256": "65d6ce0b0a3c083c971b636e9f03f53d15a860799f4829af1e8f3fea0c8cde3d",
+                            "doc_sha256": "40f14b5ec106b1720b50bd874f4082aec57ab3fbc143fcf169989f343739d403",
+                            "signed_at_utc": "2026-12-18 16:10:39",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-2BA3-83D8"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2612182347-daily-loss.html",
+                        "proof": {
+                            "salt": "31da642cbf9807ae16e5e0ace288352a4bb13ab48ed0b2738a492ee4bfbea361",
+                            "leaf_hash": "4cf35735e022df472d91e78e1328df356521adfdee9538ae8d215750b11808df",
+                            "day": "2026-12-23",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [],
                 "payouts_all": [
                     {
