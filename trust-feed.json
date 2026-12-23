@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-23T17:20:01+00:00",
+    "generated_at": "2026-12-23T18:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1455,7 +1455,46 @@
                 ]
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 51,
+                    "author": "dolvero",
+                    "author_name": "Miguel",
+                    "body": "Andika, thank you! Your $277.02 payout went out in October exactly as promised, and it sits in our public payout record where anyone can check it. That is the whole idea: traders get paid, fast, and the proof is out in the open.\n\nFast support and fast payouts are not a slogan for us. They are the job we show up for every single day, and a review like yours tells us we are doing it right. We will keep earning that trust, one payout at a time.\n\nHere is to the next certificate with your name on it. See you on the charts!\n\nMiguel, Dolvero team",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-23 18:07:30",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Miguel\",\"body\":\"Andika, thank you! Your $277.02 payout went out in October exactly as promised, and it sits in our public payout record where anyone can check it. That is the whole idea: traders get paid, fast, and the proof is out in the open.\\n\\nFast support and fast payouts are not a slogan for us. They are the job we show up for every single day, and a review like yours tells us we are doing it right. We will keep earning that trust, one payout at a time.\\n\\nHere is to the next certificate with your name on it. See you on the charts!\\n\\nMiguel, Dolvero team\",\"kind\":\"reply\",\"review_id\":51,\"review_sha\":\"84b05420edc171d7946946750eb9368d4c24f60d3ce4100a486f94aadea8efd9\",\"supersedes\":null,\"ts\":\"2026-12-23T18:07:30Z\",\"v\":1}",
+                    "payload_sha": "b31f36b5c4b52323ad64292f74b4e2326bc320aff529912105b73a1b6f1f49a9",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "X6Tg7LNOqGIup-yabFV3wRmw5XWyEcbaAxhzhfL_NK2MEHVbfhD0e0UdvUTdGTOj8rwoj1AipG1UVXryQgjlBA",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "ec4fde3226563edfb404dc60288fd8a1174ca72139576a7e9b55308c6acb2ad4",
+                        "leaf_hash": "5cdf70ecbcd32e82c1b935d1eaa0c90bb993e94ed0c3a24928e0e386cd1a99d6",
+                        "day": "2026-12-23",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x08f9cfcd623773c0baf689906987ebfa6ac735138c671f4b7acb8ee1e973bb84",
+                            "tx": "d1ccd7b7ecc146daf946a277cab5e8a78891ad5541c258694162eaa4cbf98889",
+                            "url": "https://base.easscan.org/attestation/view/0x08f9cfcd623773c0baf689906987ebfa6ac735138c671f4b7acb8ee1e973bb84",
+                            "tx_url": "https://basescan.org/tx/0xd1ccd7b7ecc146daf946a277cab5e8a78891ad5541c258694162eaa4cbf98889",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "kZ9AJJoOz7XZsZ94iwAlVhBEqU8-7_X3eftOzH6zeAU",
+                            "url": "https://arweave.net/raw/kZ9AJJoOz7XZsZ94iwAlVhBEqU8-7_X3eftOzH6zeAU",
+                            "view_url": "https://viewblock.io/arweave/tx/kZ9AJJoOz7XZsZ94iwAlVhBEqU8-7_X3eftOzH6zeAU",
+                            "status": "sent"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 50,
