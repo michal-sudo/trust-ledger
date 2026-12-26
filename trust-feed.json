@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-26T05:20:01+00:00",
+    "generated_at": "2026-12-26T06:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1339,18 +1339,77 @@
         }
     ],
     "stats": {
-        "count": 49,
-        "average": 4.41,
+        "count": 50,
+        "average": 4.42,
         "distribution": {
             "1": 4,
             "2": 1,
             "3": 2,
             "4": 6,
-            "5": 36
+            "5": 37
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 52,
+            "rid": "ceac5c12-1530-4bf5-bc4c-4f256552a9b6",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-26 05:37:37",
+            "payload_sha": "57d0acfa76ea10484d8c72e659385df5321c30a1e4dbcb7aadada5b721aacc39",
+            "prev": "7763adf744850af3f737ca71a928f6ae2c5e92a4b0a062215b2caf47cf82b7c8",
+            "leaf": {
+                "salt": "124f1917eee72d12a1d783aa5c53dfb8ad116dce858d357b9b84f0195a242d7d",
+                "leaf_hash": "43b2ef912cee7073232c0af5a488c2467b3f87f604fa8248f422c7612f8d215f",
+                "day": "2026-12-26",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0xeda1cc36b548a3253df0d0c549fdde7f26f29f23551bf19e25757d03522662ed",
+                    "tx": "6c45eb9648b512b1f6d869ad1eae0bca2f64c0ee6fc1485d9090366855492218",
+                    "url": "https://base.easscan.org/attestation/view/0xeda1cc36b548a3253df0d0c549fdde7f26f29f23551bf19e25757d03522662ed",
+                    "tx_url": "https://basescan.org/tx/0x6c45eb9648b512b1f6d869ad1eae0bca2f64c0ee6fc1485d9090366855492218",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "sPFFGP_w__IkLayi8kOIgv9M2xj-z1-imV8OFdqcWzc",
+                    "url": "https://arweave.net/raw/sPFFGP_w__IkLayi8kOIgv9M2xj-z1-imV8OFdqcWzc",
+                    "view_url": "https://viewblock.io/arweave/tx/sPFFGP_w__IkLayi8kOIgv9M2xj-z1-imV8OFdqcWzc",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 5,
+            "title": "Unable to open a trade",
+            "body": "I am unable to open any trade. Started my journey today but still not able to open any trade.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Binayak D.",
+            "handle": "binayak-d-d7e8",
+            "country": "IN",
+            "ip_country": "IN",
+            "device": "mobile/Android",
+            "payload": "{\"account_login\":\"LIVE2612261658\",\"body\":\"I am unable to open any trade. Started my journey today but still not able to open any trade.\",\"country\":\"IN\",\"display_name\":\"Binayak D.\",\"handle\":\"binayak-d-d7e8\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"7763adf744850af3f737ca71a928f6ae2c5e92a4b0a062215b2caf47cf82b7c8\",\"product\":\"$3,000 DolveroTrader Instant Funding Promo\",\"purchased_on\":\"2026-12-26\",\"rating\":5,\"rid\":\"ceac5c12-1530-4bf5-bc4c-4f256552a9b6\",\"title\":\"Unable to open a trade\",\"ts\":\"2026-12-26T05:37:37Z\",\"v\":1}",
+            "signature": {
+                "method": "session"
+            },
+            "account": {
+                "login": "LIVE2612261658",
+                "product": "$3,000 DolveroTrader Instant Funding Promo",
+                "platform": "DOLVEROTRADER",
+                "size_usd": 3000,
+                "purchased_on": "2026-12-26",
+                "status": "funded",
+                "breaches": [],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 51,
             "rid": "7a815ba0-650f-4ba3-902f-341d08e2533c",
