@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-26T17:20:01+00:00",
+    "generated_at": "2026-12-26T18:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1443,7 +1443,7 @@
                             "id": "_sbi3yPKUtXXFcewyxeo8P3cFyD5fcd8MqPo21inWVk",
                             "url": "https://arweave.net/raw/_sbi3yPKUtXXFcewyxeo8P3cFyD5fcd8MqPo21inWVk",
                             "view_url": "https://viewblock.io/arweave/tx/_sbi3yPKUtXXFcewyxeo8P3cFyD5fcd8MqPo21inWVk",
-                            "status": "sent"
+                            "status": "confirmed"
                         }
                     }
                 }
