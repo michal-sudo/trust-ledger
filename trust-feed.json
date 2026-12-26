@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-26T16:20:02+00:00",
+    "generated_at": "2026-12-26T17:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1408,7 +1408,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 52,
+                    "author": "dolvero",
+                    "author_name": "James",
+                    "body": "Hi Binayak, welcome to Dolvero, and thank you for the five stars on day one.\n\nNothing is wrong with your account. Your $3,000 Instant account does not allow weekend holding, so new positions cannot be opened between Saturday 00:00 and Sunday 20:00 UTC. You joined on Saturday at 01:43 UTC, a few minutes into that window, and the terminal refuses new orders until it closes. The rule is in the Trading Rules Agreement you signed at checkout.\n\nYou can place your first trade from Sunday 20:00 UTC, which is 01:30 on Monday in India. Your $3,000 balance is untouched and your account is ready.\n\nGood luck with the first one.\nJames",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-26 17:03:41",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"James\",\"body\":\"Hi Binayak, welcome to Dolvero, and thank you for the five stars on day one.\\n\\nNothing is wrong with your account. Your $3,000 Instant account does not allow weekend holding, so new positions cannot be opened between Saturday 00:00 and Sunday 20:00 UTC. You joined on Saturday at 01:43 UTC, a few minutes into that window, and the terminal refuses new orders until it closes. The rule is in the Trading Rules Agreement you signed at checkout.\\n\\nYou can place your first trade from Sunday 20:00 UTC, which is 01:30 on Monday in India. Your $3,000 balance is untouched and your account is ready.\\n\\nGood luck with the first one.\\nJames\",\"kind\":\"reply\",\"review_id\":52,\"review_sha\":\"57d0acfa76ea10484d8c72e659385df5321c30a1e4dbcb7aadada5b721aacc39\",\"supersedes\":null,\"ts\":\"2026-12-26T17:03:41Z\",\"v\":1}",
+                    "payload_sha": "fa3c5ec965a9e7bb8e316a8e95e5d1d5c975f4b521e5db966e36f96787a45e19",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "y8DoJ9_dWS9mzeNUFqXF3cBLiS0u8h1Pytql8APSsDgtkb1VSUwdjQUgF0C1pbcZ7RRf_7XRClE4ukI166zxCg",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "57a88bb895789a83503fade1d91f3d8a13a0e8f0ff1ad3263fa2a82b5e619777",
+                        "leaf_hash": "ab17f3d341c349f462e02cc096d67ecaea2d4ef50ac99eef7bc95f938141a4be",
+                        "day": "2026-12-26",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0xf34d8c8f07dc25e2b798e6fcece1877950c0727743a3b2db9ecef6007ed0697c",
+                            "tx": "d1f18d0972d0c1eb7ff9e193e345beda20959da65b4308fc14ae442e3559f3df",
+                            "url": "https://base.easscan.org/attestation/view/0xf34d8c8f07dc25e2b798e6fcece1877950c0727743a3b2db9ecef6007ed0697c",
+                            "tx_url": "https://basescan.org/tx/0xd1f18d0972d0c1eb7ff9e193e345beda20959da65b4308fc14ae442e3559f3df",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "_sbi3yPKUtXXFcewyxeo8P3cFyD5fcd8MqPo21inWVk",
+                            "url": "https://arweave.net/raw/_sbi3yPKUtXXFcewyxeo8P3cFyD5fcd8MqPo21inWVk",
+                            "view_url": "https://viewblock.io/arweave/tx/_sbi3yPKUtXXFcewyxeo8P3cFyD5fcd8MqPo21inWVk",
+                            "status": "sent"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 51,
