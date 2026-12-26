@@ -2,13 +2,19 @@
  {
   "day": "2026-12-25",
   "root": "fe6e3fa4cf230e8db85823210de0346e6542ffd2ff9f824380a48e8bfdb7e354",
-  "bitcoin_block": null,
+  "bitcoin_block": 981616,
   "chain": {
    "base": {
     "uid": "0x3b32debe410b8e299a4bbeeb571347228875814a710b6ab0c24686114bec40bc",
     "tx": "b85ee8cd2cf953a1387cb4c44764f85732d2ce04e23c704d07e5cbd198fd3bd6",
     "url": "https://base.easscan.org/attestation/view/0x3b32debe410b8e299a4bbeeb571347228875814a710b6ab0c24686114bec40bc",
     "tx_url": "https://basescan.org/tx/0xb85ee8cd2cf953a1387cb4c44764f85732d2ce04e23c704d07e5cbd198fd3bd6",
+    "status": "confirmed"
+   },
+   "arweave": {
+    "id": "q7a-pdyYDuoyxdgME4nLx7FP99gTUaFGarJT98FLCgI",
+    "url": "https://arweave.net/raw/q7a-pdyYDuoyxdgME4nLx7FP99gTUaFGarJT98FLCgI",
+    "view_url": "https://viewblock.io/arweave/tx/q7a-pdyYDuoyxdgME4nLx7FP99gTUaFGarJT98FLCgI",
     "status": "confirmed"
    }
   }
