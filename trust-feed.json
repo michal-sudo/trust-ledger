@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-28T02:20:02+00:00",
+    "generated_at": "2026-12-28T03:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -29,8 +29,8 @@
         {
             "day": "2026-12-27",
             "root": "6f27738d151d26e26f89ab16f132420ee50bcae1d736f308898c0dffb807f770",
-            "ots_status": "pending",
-            "bitcoin_block": null,
+            "ots_status": "complete",
+            "bitcoin_block": 981916,
             "sealed_at_utc": "2026-12-28 00:20:08",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-27",
             "chain": {
@@ -39,6 +39,12 @@
                     "tx": "b6bd037b39784d838a8383b63acf777ec7d92d35872b8273efd63b2a8d809f2f",
                     "url": "https://base.easscan.org/attestation/view/0x5d984166d048fadd438238d4ea0c18d12990980c575af1f802ffe533dcf65e31",
                     "tx_url": "https://basescan.org/tx/0xb6bd037b39784d838a8383b63acf777ec7d92d35872b8273efd63b2a8d809f2f",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "sisJsdDxU1ROCNa5HAgB7MuL5FsP_UQZPQewflFdCpM",
+                    "url": "https://arweave.net/raw/sisJsdDxU1ROCNa5HAgB7MuL5FsP_UQZPQewflFdCpM",
+                    "view_url": "https://viewblock.io/arweave/tx/sisJsdDxU1ROCNa5HAgB7MuL5FsP_UQZPQewflFdCpM",
                     "status": "confirmed"
                 }
             }
