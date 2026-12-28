@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-28T14:20:01+00:00",
+    "generated_at": "2026-12-28T15:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1385,18 +1385,174 @@
         }
     ],
     "stats": {
-        "count": 50,
-        "average": 4.42,
+        "count": 51,
+        "average": 4.41,
         "distribution": {
             "1": 4,
             "2": 1,
             "3": 2,
-            "4": 6,
+            "4": 7,
             "5": 37
         },
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 53,
+            "rid": "d0fae7f9-0e9b-4ceb-b1fb-1c7c9d851cbc",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-28 14:27:31",
+            "payload_sha": "c0d66354939dd916559cf9aeef37c3dba9cc28f86f4ba7af8c7d6a5b28e95eac",
+            "prev": "43b2ef912cee7073232c0af5a488c2467b3f87f604fa8248f422c7612f8d215f",
+            "leaf": {
+                "salt": "e798a8c374bdd6c3315a7a01d576ef1d16a0be6ac620813b74df11da51fe0e4a",
+                "leaf_hash": "08cf85b275d3dea38611055f3777c4b5615a981981d9155bd37a851a44ee7675",
+                "day": "2026-12-28",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0x28bdb94ee88a01c9fdde824927fadb40efb8da8599a9edb61588e13e1507b69a",
+                    "tx": "840a0333007482643dcea878e4aa4ce5bf63c71d5644e4a2fd2278bfb61c212a",
+                    "url": "https://base.easscan.org/attestation/view/0x28bdb94ee88a01c9fdde824927fadb40efb8da8599a9edb61588e13e1507b69a",
+                    "tx_url": "https://basescan.org/tx/0x840a0333007482643dcea878e4aa4ce5bf63c71d5644e4a2fd2278bfb61c212a",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "TQiKB5j0ACaSkwrcsvf7BCY-T8ut553yU1ueEHSEhZ0",
+                    "url": "https://arweave.net/raw/TQiKB5j0ACaSkwrcsvf7BCY-T8ut553yU1ueEHSEhZ0",
+                    "view_url": "https://viewblock.io/arweave/tx/TQiKB5j0ACaSkwrcsvf7BCY-T8ut553yU1ueEHSEhZ0",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 4,
+            "title": "Excellent",
+            "body": "The mistake I made is news trading and all other experience is best and well",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Rohit R K",
+            "handle": "rohit-k-7f35",
+            "country": "IN",
+            "ip_country": "IN",
+            "device": "mobile/Android",
+            "payload": "{\"account_login\":\"LIVE2612074427\",\"body\":\"The mistake I made is news trading and all other experience is best and well\",\"country\":\"IN\",\"display_name\":\"Rohit R K\",\"handle\":\"rohit-k-7f35\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"43b2ef912cee7073232c0af5a488c2467b3f87f604fa8248f422c7612f8d215f\",\"product\":\"$5,000 DolveroTrader Instant Funding\",\"purchased_on\":\"2026-12-07\",\"rating\":4,\"rid\":\"d0fae7f9-0e9b-4ceb-b1fb-1c7c9d851cbc\",\"title\":\"Excellent\",\"ts\":\"2026-12-28T14:27:30Z\",\"v\":1}",
+            "signature": {
+                "method": "session"
+            },
+            "account": {
+                "login": "LIVE2612074427",
+                "product": "$5,000 DolveroTrader Instant Funding",
+                "platform": "DOLVEROTRADER",
+                "size_usd": 5000,
+                "purchased_on": "2026-12-07",
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "News Trading",
+                        "detail": "1 trade(s) were opened within 10 minutes before or after a high-impact economic release, on an instrument that release affects. The rule prohibits opening a position in that window on any instrument priced in or built on the release currency (for US releases this includes gold, silver, US indices, oil and USD-quoted crypto). A position opened before the window may be held through the release and closed, including by a stop loss or take profit fill. All times below are shown in UTC. Violations: Trade #600019691545 XAUUSD opened at 2026-12-23 13:31, 1 min from \"Core PCE Price Index m/m\" (USD) at 2026-12-23 13:30",
+                        "summary": "1 trade(s) were opened within 10 minutes before or after a high-impact economic release, on an instrument that release affects. The rule prohibits opening a position in that window on any instrument priced in or built on the release currency (for US releases this includes gold, silver, US indices, oil and USD-quoted crypto). All times below are shown in UTC.",
+                        "items": [
+                            "A position opened before the window may be held through the release and closed, including by a stop loss or take profit fill.",
+                            "Violations: Trade #600019691545 XAUUSD opened at 2026-12-23 13:31, 1 min from \"Core PCE Price Index m/m\" (USD) at 2026-12-23 13:30"
+                        ],
+                        "items_label": "Further detail",
+                        "detected_at_utc": "2026-12-23 13:39:29",
+                        "agreement": {
+                            "no": "DLV-RLA-2612-05919",
+                            "rules_sha256": "abbe28a390a22dc2b280e4cd23a7fec391fd43d495c896eb3ad6f9dbb896dc67",
+                            "doc_sha256": "b4a7e5122bdb49568ede187436eb6383a9e164d35f1423856cf6d65f5901cc7e",
+                            "signed_at_utc": "2026-12-07 18:50:21",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-FA7B-1169"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2612074427-news.html",
+                        "proof": {
+                            "salt": "47a82cd6ca61f20db37994f329a5bff0a8960898ec7a2926d9dc06ad04a4adc5",
+                            "leaf_hash": "5614944ba550d781a48eef10cd4a2ca370f0157bd91755b93b46a3bfc14088db",
+                            "day": "2026-12-23",
+                            "sealed": true,
+                            "index": 20073,
+                            "path": [
+                                {
+                                    "side": "L",
+                                    "hash": "3c7a85d6efafcccbacb28ef3a00779304eb5dfc44a8e0fc7eb5910bd500c1155"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "58462f8506b3c72c8c7c2086f76f29f0b3d22c920c221e686d99d4ce3a3c1536"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "597e1eec0bb762d31326bca9cd30b44a41d92b08458e784085309351385c74e7"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "4b40300d9454cc314ec97eb745508b5d3d4bf3b3f674f1b6ac5c049defd2dc93"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "afdaf48a6312400d6a5d97f56c4a1682a0929287b2ff5578cca3ace56f940d85"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "4ee252d43bdf3743b60bbce420a316c06316f5a7e1d29c4fa0ff8ddc0bb0fa72"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "1f51243d8f38bab7a9c92e6a01aedd91ffad67adc01314d986a671e46f954c13"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "2399f1c13fe47c172216b72e69a40adc67ba4049014646ccfda98177b1897d48"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "a7512ccb6d44c6c78815829b724805cda64d8c716b02b1bfb8fc8e35f469f3bb"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "1a308e9c611bdd9e726805a45a96c6c043d1cbc40af33bc6e9959ad3b272c077"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "d12be9bdd9b4e90181cde3f1f7b1790a140780804da9acad1c2354d11c9f4a4a"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "ce5e7c75f5b77e150077e8d9d982d66e819bc1ce862ce67fab056acde778e497"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "f5ad1d0de3209de86c5af06c21f3192476a9311bb266e4dceae3d99ed036925d"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "3fa7d14eac7e18e982d362e14c900ac98b66cad82322422b1e91aae245bd89d9"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "8efa61186b3c0b079b2b65a48d597ec70e4c66f481985b360f96ffe71e497463"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "236c0b71213f9a7aa44d2d30e60a6b4697dae451512505c97ec90ab53a5d73df"
+                                }
+                            ],
+                            "root": "133cadc562c23ffb6cacf3e06a9f5aea6e234b1feaddf63c1b2fd4e652c9c65b",
+                            "ots_status": "complete",
+                            "bitcoin_block": 981366,
+                            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-23"
+                        }
+                    }
+                ],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 52,
             "rid": "ceac5c12-1530-4bf5-bc4c-4f256552a9b6",
