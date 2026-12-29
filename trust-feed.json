@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-29T06:20:01+00:00",
+    "generated_at": "2026-12-29T07:20:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1408,10 +1408,10 @@
         }
     ],
     "stats": {
-        "count": 51,
-        "average": 4.41,
+        "count": 52,
+        "average": 4.35,
         "distribution": {
-            "1": 4,
+            "1": 5,
             "2": 1,
             "3": 2,
             "4": 7,
@@ -1420,6 +1420,97 @@
         "partner_count": 0
     },
     "reviews": [
+        {
+            "id": 54,
+            "rid": "ca82cc0e-c33f-4df0-a13b-bcab7cf4f94f",
+            "reviewer": "trader",
+            "status": "published",
+            "created_at_utc": "2026-12-29 06:31:28",
+            "payload_sha": "819ab8bbfa65db13df902cc5306f9d8871584ad4f68329ce2897a7fa9cb48652",
+            "prev": "08cf85b275d3dea38611055f3777c4b5615a981981d9155bd37a851a44ee7675",
+            "leaf": {
+                "salt": "3bce206d611fdbec21d08b7ec8de1e906c10ec0c3ba66f2c62623003e7075c78",
+                "leaf_hash": "8e06c8912100fcab916932213bad3dbe193651ee4c5800e797e8bd7b3f28faff",
+                "day": "2026-12-29",
+                "sealed": false
+            },
+            "chain": {
+                "base": {
+                    "uid": "0xeb31094b66970ef460ee5aa8ec5920f58e7aef751f164d39e24700d38693a23a",
+                    "tx": "02bc9a04e71ce5ed67ddc3e914580fa0b9badcfd792749464ddb0b6b450ec3e4",
+                    "url": "https://base.easscan.org/attestation/view/0xeb31094b66970ef460ee5aa8ec5920f58e7aef751f164d39e24700d38693a23a",
+                    "tx_url": "https://basescan.org/tx/0x2bc9a04e71ce5ed67ddc3e914580fa0b9badcfd792749464ddb0b6b450ec3e4",
+                    "status": "confirmed"
+                },
+                "arweave": {
+                    "id": "DS0QsbXKh7A1XaPxslO4BhdD1RGEkwZPkjiAH1PiR80",
+                    "url": "https://arweave.net/raw/DS0QsbXKh7A1XaPxslO4BhdD1RGEkwZPkjiAH1PiR80",
+                    "view_url": "https://viewblock.io/arweave/tx/DS0QsbXKh7A1XaPxslO4BhdD1RGEkwZPkjiAH1PiR80",
+                    "status": "confirmed"
+                }
+            },
+            "rating": 1,
+            "title": "Dont Buy Any challanges from this scamming company",
+            "body": "This company hide rules in the name of agreement..then decline payout  I had e very awefull expirence with the bullshi t compant.",
+            "lang": "en",
+            "original": null,
+            "versions": [],
+            "edited_at_utc": null,
+            "display_name": "Pervez Emtiaz P.",
+            "handle": "pervez-emtiaz-p-db0a",
+            "country": "BD",
+            "ip_country": "BD",
+            "device": "desktop/Windows",
+            "payload": "{\"account_login\":\"LIVE2612128330\",\"body\":\"This company hide rules in the name of agreement..then decline payout  I had e very awefull expirence with the bullshi t compant.\",\"country\":\"BD\",\"display_name\":\"Pervez Emtiaz P.\",\"handle\":\"pervez-emtiaz-p-db0a\",\"kind\":\"review\",\"lang\":\"en\",\"prev\":\"08cf85b275d3dea38611055f3777c4b5615a981981d9155bd37a851a44ee7675\",\"product\":\"$5,000 MT5 Instant Funding\",\"purchased_on\":\"2026-12-12\",\"rating\":1,\"rid\":\"ca82cc0e-c33f-4df0-a13b-bcab7cf4f94f\",\"title\":\"Dont Buy Any challanges from this scamming company\",\"ts\":\"2026-12-29T06:31:22Z\",\"v\":1}",
+            "signature": {
+                "method": "passkey",
+                "alg": -7,
+                "credential_sha": "f4c35de5bfcf03327551e062e63ab32b182c8a60349d34ba5ae6dcad09267281",
+                "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQIstXicDuobZ5GQ1s7zPI8jqggen\nADIyH7EwJ0xI33Pw45omemeO8ZnlWdJ4GxceoU/hx3cdW3M6r2Qz7BXGrw==\n-----END PUBLIC KEY-----\n",
+                "client_data_json": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZ1pxNHVfcGwyeFBma0N6Rk1HLWRpSEZZU3RUMmd5bk9LSmVuLXB5MGhsSSIsIm9yaWdpbiI6Imh0dHBzOi8vYXBwLmRvbHZlcm8uY29tIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+                "authenticator_data": "fvjRmJC4BnJAefbIjc1rNPzknijqBQN4oFPGh9rW9ccZAAAAAA",
+                "signature": "MEUCIHObcmb7q2SP_cL14LaZlvrtpgrtckvOzCtdw1mJK9JMAiEA5rjqRA0CUdJEKeO7TaVLe5pelBl9N4iNsORxaika-Sc"
+            },
+            "account": {
+                "login": "LIVE2612128330",
+                "product": "$5,000 MT5 Instant Funding",
+                "platform": "MT5",
+                "size_usd": 5000,
+                "purchased_on": "2026-12-12",
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Prohibited Strategies",
+                        "detail": "Prohibited strategy: grid and layering (averaging down a loss). The signed Trading Rules Agreement DLV-RLA-2612-06110 states: \"Adding positions against the price on the same instrument and in the same direction to average down a loss is not allowed, whether the lot stays the same or grows.\" Finding of the review before payout PAY-2026-1795 on LIVE2612128330 (124 trades): 21 times between 14 Dec and 25 Dec 2026 a further position was opened on the same instrument in the same direction at a worse price, more than two minutes after an earlier position that was still open and in loss. Examples, times in MT5 server time (UTC+1): 14 Dec XAUUSD: #2500455 BUY 0.02 at 3708.53 (07:11:03, open until 09:06:12), then #2501212 BUY 0.02 at 3702.75 (08:32:14), 81 minutes later; 22 Dec XAUUSD: #2569982 SELL 0.02 at 3615.65 (03:37:35, open until 05:11:51), then #2570253 SELL 0.02 at 3620.79 (04:17:34), 40 minutes later; 25 Dec ETHUSD: #2602745 BUY 0.71 at 1565.1 (02:09:13, open until 04:00:54), then #2602761 BUY 0.71 at 1562.5 (02:28:41), 19 minutes later; 25 Dec ETHUSD: #2602745 BUY 0.71 at 1565.1 (02:09:13, open until 04:00:54), then #2602776 BUY 1.81 at 1563.2 (03:51:50), 103 minutes later; 25 Dec ETHUSD: #2602745 BUY 0.71 at 1565.1 (02:09:13, open until 04:00:54), then #2602777 BUY 1.81 at 1563 (03:52:42), 103 minutes later; 25 Dec ETHUSD: #2602796 SELL 4.81 at 1560.5 (04:28:29, open until 04:52:38), then #2602800 SELL 4.81 at 1564.4 (04:40:58), 12 minutes later. Added positions within two minutes of the first entry are not counted. Dolvero risk review, 29 Dec 2026, under the standing instruction of Michal Krol.",
+                        "summary": "Prohibited strategy: grid and layering (averaging down a loss). Added positions within two minutes of the first entry are not counted. Dolvero risk review, 29 Dec 2026, under the standing instruction of Michal Krol.",
+                        "items": [
+                            "The signed Trading Rules Agreement DLV-RLA-2612-06110 states: \"Adding positions against the price on the same instrument and in the same direction to average down a loss is not allowed, whether the lot stays the same or grows.\" Finding of the review before payout PAY-2026-1795 on LIVE2612128330 (124 trades): 21 times between 14 Dec and 25 Dec 2026 a further position was opened on the same instrument in the same direction at a worse price, more than two minutes after an earlier position that was still open and in loss.",
+                            "Examples, times in MT5 server time (UTC+1): 14 Dec XAUUSD: #2500455 BUY 0.02 at 3708.53 (07:11:03, open until 09:06:12), then #2501212 BUY 0.02 at 3702.75 (08:32:14), 81 minutes later; 22 Dec XAUUSD: #2569982 SELL 0.02 at 3615.65 (03:37:35, open until 05:11:51), then #2570253 SELL 0.02 at 3620.79 (04:17:34), 40 minutes later; 25 Dec ETHUSD: #2602745 BUY 0.71 at 1565.1 (02:09:13, open until 04:00:54), then #2602761 BUY 0.71 at 1562.5 (02:28:41), 19 minutes later; 25 Dec ETHUSD: #2602745 BUY 0.71 at 1565.1 (02:09:13, open until 04:00:54), then #2602776 BUY 1.81 at 1563.2 (03:51:50), 103 minutes later; 25 Dec ETHUSD: #2602745 BUY 0.71 at 1565.1 (02:09:13, open until 04:00:54), then #2602777 BUY 1.81 at 1563 (03:52:42), 103 minutes later; 25 Dec ETHUSD: #2602796 SELL 4.81 at 1560.5 (04:28:29, open until 04:52:38), then #2602800 SELL 4.81 at 1564.4 (04:40:58), 12 minutes later."
+                        ],
+                        "items_label": "Further detail",
+                        "detected_at_utc": "2026-12-29 02:51:57",
+                        "agreement": {
+                            "no": "DLV-RLA-2612-06110",
+                            "rules_sha256": "65d6ce0b0a3c083c971b636e9f03f53d15a860799f4829af1e8f3fea0c8cde3d",
+                            "doc_sha256": "0782f616076681ab0dcd7a825d589f7e9a405fa43e90ad755941911333cb9bdf",
+                            "signed_at_utc": "2026-12-13 12:27:45",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-037B-9C2C"
+                        },
+                        "report_url": null,
+                        "proof": {
+                            "salt": "fdcf031a71e143bee0793d846961c3befaa515ea4d8d9bb3cc3998e55362c3c0",
+                            "leaf_hash": "c3cfe0fcc2db044f885ecd524fa12929571d9bf9611a6b0e39edc8d7b0313854",
+                            "day": "2026-12-29",
+                            "sealed": false
+                        }
+                    }
+                ],
+                "payouts": [],
+                "payouts_all": []
+            },
+            "partner": null,
+            "replies": []
+        },
         {
             "id": 53,
             "rid": "d0fae7f9-0e9b-4ceb-b1fb-1c7c9d851cbc",
