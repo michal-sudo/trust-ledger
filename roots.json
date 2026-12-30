@@ -1,5 +1,19 @@
 [
  {
+  "day": "2026-12-29",
+  "root": "86eb29a4de60ecc638883f67405f59699499bc62b7aeb6e4ce24747965d4adbc",
+  "bitcoin_block": null,
+  "chain": {
+   "base": {
+    "uid": "0x941533c42918499c65521a87fc1fb0f809b5852e1e3ba9ee50d8f90512b7dc3e",
+    "tx": "b6e03e13ed00716bf1179c45439010e07313860d2f4df8a9d902626996720bcf",
+    "url": "https://base.easscan.org/attestation/view/0x941533c42918499c65521a87fc1fb0f809b5852e1e3ba9ee50d8f90512b7dc3e",
+    "tx_url": "https://basescan.org/tx/0xb6e03e13ed00716bf1179c45439010e07313860d2f4df8a9d902626996720bcf",
+    "status": "confirmed"
+   }
+  }
+ },
+ {
   "day": "2026-12-28",
   "root": "edcf1326e1c7b80dd354fd6d6adb910ea897d0501e2c7ffee602b63ad1c51b0b",
   "bitcoin_block": 982082,
@@ -1175,26 +1189,6 @@
     "id": "5UR4zWs79edtfyGrYnlphna0oCvdXhS7ZcNikTBrrFM",
     "url": "https://arweave.net/raw/5UR4zWs79edtfyGrYnlphna0oCvdXhS7ZcNikTBrrFM",
     "view_url": "https://viewblock.io/arweave/tx/5UR4zWs79edtfyGrYnlphna0oCvdXhS7ZcNikTBrrFM",
-    "status": "confirmed"
-   }
-  }
- },
- {
-  "day": "2026-10-30",
-  "root": "1885aea37b5f43135639a265cc45d794c881ed34f8536187dac804fbc752e832",
-  "bitcoin_block": 973962,
-  "chain": {
-   "base": {
-    "uid": "0xabe5b87d8561313782465347fe1d471069d875099814d90459a5f0afb14b9f27",
-    "tx": "f58c8d34ce486272f42eb98338cdd2c4b4d6daba20d5195fb015eaea521f8722",
-    "url": "https://base.easscan.org/attestation/view/0xabe5b87d8561313782465347fe1d471069d875099814d90459a5f0afb14b9f27",
-    "tx_url": "https://basescan.org/tx/0xf58c8d34ce486272f42eb98338cdd2c4b4d6daba20d5195fb015eaea521f8722",
-    "status": "confirmed"
-   },
-   "arweave": {
-    "id": "1yDkDu1XXkkBlsPE_OmeQsonQviMpsq8SAC2bOHyhKA",
-    "url": "https://arweave.net/raw/1yDkDu1XXkkBlsPE_OmeQsonQviMpsq8SAC2bOHyhKA",
-    "view_url": "https://viewblock.io/arweave/tx/1yDkDu1XXkkBlsPE_OmeQsonQviMpsq8SAC2bOHyhKA",
     "status": "confirmed"
    }
   }

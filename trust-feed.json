@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-30T00:20:02+00:00",
+    "generated_at": "2026-12-30T01:20:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -26,6 +26,23 @@
         }
     },
     "anchors": [
+        {
+            "day": "2026-12-29",
+            "root": "86eb29a4de60ecc638883f67405f59699499bc62b7aeb6e4ce24747965d4adbc",
+            "ots_status": "pending",
+            "bitcoin_block": null,
+            "sealed_at_utc": "2026-12-30 00:20:09",
+            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-29",
+            "chain": {
+                "base": {
+                    "uid": "0x941533c42918499c65521a87fc1fb0f809b5852e1e3ba9ee50d8f90512b7dc3e",
+                    "tx": "b6e03e13ed00716bf1179c45439010e07313860d2f4df8a9d902626996720bcf",
+                    "url": "https://base.easscan.org/attestation/view/0x941533c42918499c65521a87fc1fb0f809b5852e1e3ba9ee50d8f90512b7dc3e",
+                    "tx_url": "https://basescan.org/tx/0xb6e03e13ed00716bf1179c45439010e07313860d2f4df8a9d902626996720bcf",
+                    "status": "confirmed"
+                }
+            }
+        },
         {
             "day": "2026-12-28",
             "root": "edcf1326e1c7b80dd354fd6d6adb910ea897d0501e2c7ffee602b63ad1c51b0b",
@@ -1382,29 +1399,6 @@
                     "status": "confirmed"
                 }
             }
-        },
-        {
-            "day": "2026-10-30",
-            "root": "1885aea37b5f43135639a265cc45d794c881ed34f8536187dac804fbc752e832",
-            "ots_status": "complete",
-            "bitcoin_block": 973962,
-            "sealed_at_utc": "2026-10-31 09:49:27",
-            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-10-30",
-            "chain": {
-                "base": {
-                    "uid": "0xabe5b87d8561313782465347fe1d471069d875099814d90459a5f0afb14b9f27",
-                    "tx": "f58c8d34ce486272f42eb98338cdd2c4b4d6daba20d5195fb015eaea521f8722",
-                    "url": "https://base.easscan.org/attestation/view/0xabe5b87d8561313782465347fe1d471069d875099814d90459a5f0afb14b9f27",
-                    "tx_url": "https://basescan.org/tx/0xf58c8d34ce486272f42eb98338cdd2c4b4d6daba20d5195fb015eaea521f8722",
-                    "status": "confirmed"
-                },
-                "arweave": {
-                    "id": "1yDkDu1XXkkBlsPE_OmeQsonQviMpsq8SAC2bOHyhKA",
-                    "url": "https://arweave.net/raw/1yDkDu1XXkkBlsPE_OmeQsonQviMpsq8SAC2bOHyhKA",
-                    "view_url": "https://viewblock.io/arweave/tx/1yDkDu1XXkkBlsPE_OmeQsonQviMpsq8SAC2bOHyhKA",
-                    "status": "confirmed"
-                }
-            }
         }
     ],
     "stats": {
@@ -1432,7 +1426,78 @@
                 "salt": "3bce206d611fdbec21d08b7ec8de1e906c10ec0c3ba66f2c62623003e7075c78",
                 "leaf_hash": "8e06c8912100fcab916932213bad3dbe193651ee4c5800e797e8bd7b3f28faff",
                 "day": "2026-12-29",
-                "sealed": false
+                "sealed": true,
+                "index": 56133,
+                "path": [
+                    {
+                        "side": "L",
+                        "hash": "ad1f9f5bc7adf188ff059a006ac0063c534030b3d2d99b78e7dfd244f407595a"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "38bc8d2924a58d749a08babab75c170f5a370325cc112617e36ef9057aba338d"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "b71bfee8a645c5bffb243a536d3cf71daba39cbba6ec5c35c637e5c89f4bac97"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "89634fae048eebfb1a2eb5989c622ebbc0ec8b3e8af5a681527d829e25fe84ac"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "d93157c4029c0825ddfd7aa4cb2dae3806401272ce171a8b5b37bf20e4a1c89f"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "fb78bbc0e44103e311864478bee39e924f06a2ee446ece22895b7d191eac1638"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "035e175ea5386846acb895b6fcd3ba9597c798854962efdb4f4477d8efb802c0"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "17585ac1337c232cce4ffcd76422ad818ca0b6f7469a5d7724f84ed93fd03833"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "0dcc7997f7e752736d6424537811d18a76a6ed372876e793d6f51aac56e4cca8"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "70157628f8b25f9867f8bf6f09534a11f54be7d05591312e8c46ca95c97e5258"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "f13f238cdf4850180316e99d822838e4253f93ab4ed2346d9dad791dd3164d3b"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "8ea7ef4589b15eb2cae1f95da6bb382d27accfa668ce38949bdc5c8d2068f1e7"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "23110de740b5cc840caa94b515a656648040686ec421feb66c466bb1782c7f70"
+                    },
+                    {
+                        "side": "R",
+                        "hash": "db67912cf264b3ab64c3da592e006bdd939c0b2a9ef6892d64ec90bb433c4e53"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "896faf99ecba045205f5943f4209e11f732c34a5334c7ddf4f40ce64ac9374cb"
+                    },
+                    {
+                        "side": "L",
+                        "hash": "cd04025c86104f1ddfbf623faac2666dafe0a70447c40415af9949a5ceb35f82"
+                    }
+                ],
+                "root": "86eb29a4de60ecc638883f67405f59699499bc62b7aeb6e4ce24747965d4adbc",
+                "ots_status": "pending",
+                "bitcoin_block": null,
+                "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-29"
             },
             "chain": {
                 "base": {
@@ -1501,7 +1566,78 @@
                             "salt": "fdcf031a71e143bee0793d846961c3befaa515ea4d8d9bb3cc3998e55362c3c0",
                             "leaf_hash": "c3cfe0fcc2db044f885ecd524fa12929571d9bf9611a6b0e39edc8d7b0313854",
                             "day": "2026-12-29",
-                            "sealed": false
+                            "sealed": true,
+                            "index": 39902,
+                            "path": [
+                                {
+                                    "side": "R",
+                                    "hash": "fa0ca0db5c3095c73501223f6d1f5e6e48acd96c399784527a4f3b2802270877"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "6734149fe548143947d2d4e90f7760d1939129de3052516d6d672cdfaaba0630"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "daaf997db0346cbe1dfc3579c4a44f055e813b0b94347aef375bf6e6e1785d3b"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "f09fb526396c31411cc5a1a7564d61edb730460c6de4919664a4c14178ac67f0"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "b253b3af6a57ba6b4245417323087bd01b1d675394a50765728bc50dd530679d"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "2010f69c633c25ff7d7d214db890e418ab341a2912b3668df7857699ea8fa46f"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "ee1b86270e5264dfed4f4d985444d0ee57f78da1a4639bb36957de3c8a28e8db"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "78306e8f4eceea533e8c664c44cd02370cf3043dac4e3f85ae5e1cd3030139c4"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "81c5261609b3d83e5963ce2aa5258090b6f94fab225dca7e0d722b9c0367a674"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "29371fe106b843ed259923a975efd781df6deef48dfc8094bf06d013994814e4"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "4532a548e121ead0a236b232ff82908dcead6ed74440e72e8409fed5671a23b0"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "d880d84a2a5b908e7f57f188b8feaf72701f7e3b23c78134978884abf42772ae"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "5b1696954401c04222d8f5521b1567bdc835e9a03b86c71e8dc7b804d604a553"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "ee3e81d03b70e262501788db348842d2e9eb3e62dbdb01979a77e74662ee5b60"
+                                },
+                                {
+                                    "side": "R",
+                                    "hash": "e48aff1458eb3861c9d730e58ee73ccaaec2f95e71285d5b82ddb1b44642e1c3"
+                                },
+                                {
+                                    "side": "L",
+                                    "hash": "cd04025c86104f1ddfbf623faac2666dafe0a70447c40415af9949a5ceb35f82"
+                                }
+                            ],
+                            "root": "86eb29a4de60ecc638883f67405f59699499bc62b7aeb6e4ce24747965d4adbc",
+                            "ots_status": "pending",
+                            "bitcoin_block": null,
+                            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-29"
                         }
                     }
                 ],
