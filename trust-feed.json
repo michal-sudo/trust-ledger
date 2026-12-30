@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-30T18:22:01+00:00",
+    "generated_at": "2026-12-30T19:22:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -1917,7 +1917,46 @@
                 "payouts_all": []
             },
             "partner": null,
-            "replies": []
+            "replies": [
+                {
+                    "id": 54,
+                    "author": "dolvero",
+                    "author_name": "Will",
+                    "body": "Thank you, Rohit, for the fair review and for saying openly what went wrong. The record shows one gold trade opened at 13:31 UTC on 23 December, one minute after the Core PCE release at 13:30. The article \"News Trading\" in your agreement does not allow opening a position within 10 minutes before or after a high-impact release on an instrument that release affects. A position opened before that window may be held through it. Good to hear the rest of the experience was right.\n\nWill",
+                    "supersedes": null,
+                    "created_at_utc": "2026-12-30 19:02:38",
+                    "payload": "{\"author\":\"dolvero\",\"author_name\":\"Will\",\"body\":\"Thank you, Rohit, for the fair review and for saying openly what went wrong. The record shows one gold trade opened at 13:31 UTC on 23 December, one minute after the Core PCE release at 13:30. The article \\\"News Trading\\\" in your agreement does not allow opening a position within 10 minutes before or after a high-impact release on an instrument that release affects. A position opened before that window may be held through it. Good to hear the rest of the experience was right.\\n\\nWill\",\"kind\":\"reply\",\"review_id\":53,\"review_sha\":\"c0d66354939dd916559cf9aeef37c3dba9cc28f86f4ba7af8c7d6a5b28e95eac\",\"supersedes\":null,\"ts\":\"2026-12-30T19:02:38Z\",\"v\":1}",
+                    "payload_sha": "a904eb2803ff301fbde2c71e09f3cb05c72d1f9800fbb3be224e6b0035f18595",
+                    "signature": {
+                        "method": "staff_key",
+                        "alg": "ed25519",
+                        "public_key_hex": "a96acbb831c651b6858f120fa158c7428b560ca4a11f74888a5520dae8e95b2d",
+                        "signature": "KgXuZoLOOeavZpHKxlxBclSE5PzKg7k_5pM40xaFrEx7VLVtNzk7jfCw6Pe8FI6VdyLDeEctV9XAEjAl-TpVDw",
+                        "signer_user_id": 29
+                    },
+                    "leaf": {
+                        "salt": "d99cca022a3def73d9ae01ba6008dbcaf5bd0a98823339d77a54822d7320b6ca",
+                        "leaf_hash": "3bf5b093e12a3c29c14637f18e3c99cc2eb10c3ced9601bc2b4111a9cd292ef2",
+                        "day": "2026-12-30",
+                        "sealed": false
+                    },
+                    "chain": {
+                        "base": {
+                            "uid": "0x4b28cd76f3b312e5dddbc7a01b032db63715a691bbab1c2c6c312b9bf40cb2a7",
+                            "tx": "63ce45d39c43527f6c0246ae83d6dc989e627ed0b1e1063e2214ac0be32a223d",
+                            "url": "https://base.easscan.org/attestation/view/0x4b28cd76f3b312e5dddbc7a01b032db63715a691bbab1c2c6c312b9bf40cb2a7",
+                            "tx_url": "https://basescan.org/tx/0x63ce45d39c43527f6c0246ae83d6dc989e627ed0b1e1063e2214ac0be32a223d",
+                            "status": "confirmed"
+                        },
+                        "arweave": {
+                            "id": "vWzn2bmsD4AscFM3PaPGR7q_bscX8cD7XU3_PHVgJ3U",
+                            "url": "https://arweave.net/raw/vWzn2bmsD4AscFM3PaPGR7q_bscX8cD7XU3_PHVgJ3U",
+                            "view_url": "https://viewblock.io/arweave/tx/vWzn2bmsD4AscFM3PaPGR7q_bscX8cD7XU3_PHVgJ3U",
+                            "status": "confirmed"
+                        }
+                    }
+                }
+            ]
         },
         {
             "id": 52,
