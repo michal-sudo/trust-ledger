@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-30T21:22:02+00:00",
+    "generated_at": "2026-12-30T22:22:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -2096,10 +2096,42 @@
                             "signed_at_utc": "2026-12-26 01:50:47",
                             "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-55CD-A0F3"
                         },
-                        "report_url": null,
+                        "report_url": "https://app.dolvero.com/reviews/live2612261658-daily-loss.html",
                         "proof": {
                             "salt": "61aaa81fdc342ab1698c08a6c1c22eec1a8aec8a3be8a20f60170b1279d8ef0c",
                             "leaf_hash": "035267cd7e63a91845a4cddb860d1d2baf93febb7ab4871da57287457b2cc30d",
+                            "day": "2026-12-30",
+                            "sealed": false
+                        }
+                    },
+                    {
+                        "rule": "Daily Loss Limit",
+                        "detail": "On 2026-12-30, the combined daily net P&L (closed trades plus floating P&L on open positions) was -$146.07 (4.87% of starting balance $3,000.00). This exceeds the daily loss limit of 3.0% ($90.00) by $56.07. Trades on this day: #600019693637 XAUUSD BUY 0.05L P&L: +$3.75; #600019693327 EURUSD BUY 0.10L P&L: $-76.70; #600019693650 EURUSD BUY 0.20L P&L: $-41.80; #600019693925 EURUSD BUY 0.12L P&L: $-4.32; #600019693926 EURUSD BUY 0.12L P&L: $-5.28; #600019693927 EURUSD BUY 0.12L P&L: $-5.76; #600019693928 EURUSD BUY 0.12L P&L: $-5.40; #600019693929 EURUSD BUY 0.12L P&L: $-5.40; #600019693930 EURUSD BUY 0.12L P&L: $-5.16",
+                        "summary": "On 2026-12-30, the combined daily net P&L (closed trades plus floating P&L on open positions) was -$146.07 (4.87% of starting balance $3,000.00). This exceeds the daily loss limit of 3.0% ($90.00) by $56.07.",
+                        "items": [
+                            "#600019693637 XAUUSD BUY 0.05L P&L: +$3.75",
+                            "#600019693327 EURUSD BUY 0.10L P&L: $-76.70",
+                            "#600019693650 EURUSD BUY 0.20L P&L: $-41.80",
+                            "#600019693925 EURUSD BUY 0.12L P&L: $-4.32",
+                            "#600019693926 EURUSD BUY 0.12L P&L: $-5.28",
+                            "#600019693927 EURUSD BUY 0.12L P&L: $-5.76",
+                            "#600019693928 EURUSD BUY 0.12L P&L: $-5.40",
+                            "#600019693929 EURUSD BUY 0.12L P&L: $-5.40",
+                            "#600019693930 EURUSD BUY 0.12L P&L: $-5.16"
+                        ],
+                        "items_label": "Trades on this day",
+                        "detected_at_utc": "2026-12-30 22:10:32",
+                        "agreement": {
+                            "no": "DLV-RLA-2612-06617",
+                            "rules_sha256": "43be84d922e5763300c8ae762a06e0f7453a6035feea4c224f09319d3b7f0487",
+                            "doc_sha256": "dedbd32a360a74ff9c6073afdac93c4538b9edcffb915b4c5817b6ca616166be",
+                            "signed_at_utc": "2026-12-26 01:50:47",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-55CD-A0F3"
+                        },
+                        "report_url": "https://app.dolvero.com/reviews/live2612261658-daily-loss.html",
+                        "proof": {
+                            "salt": "79eb2f9475c4c3f03d53b0c788b0dc358104a44e178245c1fbf66642da669ad8",
+                            "leaf_hash": "67e59d68f2546e0dd164c9117a53ea7c2ff21b8378c702ecd315a4b4d98b490a",
                             "day": "2026-12-30",
                             "sealed": false
                         }
