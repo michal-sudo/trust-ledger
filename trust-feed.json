@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-30T11:22:02+00:00",
+    "generated_at": "2026-12-30T12:22:01+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -2002,8 +2002,31 @@
                 "platform": "DOLVEROTRADER",
                 "size_usd": 3000,
                 "purchased_on": "2026-12-26",
-                "status": "funded",
-                "breaches": [],
+                "status": "failed",
+                "breaches": [
+                    {
+                        "rule": "Trailing Drawdown",
+                        "detail": "At 2026-12-30 11:34:30 UTC equity (balance plus floating P&L on open positions) was $2,867.13, at or below the trailing drawdown floor of $2,868.04 (5.0%). Open positions were closed automatically at that moment. All times are UTC.",
+                        "summary": "At 2026-12-30 11:34:30 UTC equity (balance plus floating P&L on open positions) was $2,867.13, at or below the trailing drawdown floor of $2,868.04 (5.0%). Open positions were closed automatically at that moment. All times are UTC.",
+                        "items": [],
+                        "items_label": "",
+                        "detected_at_utc": "2026-12-30 11:34:31",
+                        "agreement": {
+                            "no": "DLV-RLA-2612-06617",
+                            "rules_sha256": "43be84d922e5763300c8ae762a06e0f7453a6035feea4c224f09319d3b7f0487",
+                            "doc_sha256": "dedbd32a360a74ff9c6073afdac93c4538b9edcffb915b4c5817b6ca616166be",
+                            "signed_at_utc": "2026-12-26 01:50:47",
+                            "verify_url": "https://app.dolvero.com/verify-agreement?mark=DSM-2612-55CD-A0F3"
+                        },
+                        "report_url": null,
+                        "proof": {
+                            "salt": "61aaa81fdc342ab1698c08a6c1c22eec1a8aec8a3be8a20f60170b1279d8ef0c",
+                            "leaf_hash": "035267cd7e63a91845a4cddb860d1d2baf93febb7ab4871da57287457b2cc30d",
+                            "day": "2026-12-30",
+                            "sealed": false
+                        }
+                    }
+                ],
                 "payouts": [],
                 "payouts_all": []
             },
