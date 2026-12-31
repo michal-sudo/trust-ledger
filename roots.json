@@ -1,5 +1,11 @@
 [
  {
+  "day": "2026-12-30",
+  "root": "64650a46e607f333f2046f0ab7f15bd1285708f189b33ae83b9523b744bfdc67",
+  "bitcoin_block": null,
+  "chain": []
+ },
+ {
   "day": "2026-12-29",
   "root": "86eb29a4de60ecc638883f67405f59699499bc62b7aeb6e4ce24747965d4adbc",
   "bitcoin_block": 982228,
@@ -1175,26 +1181,6 @@
     "id": "g3FHszG-rh2bVaOaMO49MeaCQETMNY2jojt5-c-gWFU",
     "url": "https://arweave.net/raw/g3FHszG-rh2bVaOaMO49MeaCQETMNY2jojt5-c-gWFU",
     "view_url": "https://viewblock.io/arweave/tx/g3FHszG-rh2bVaOaMO49MeaCQETMNY2jojt5-c-gWFU",
-    "status": "confirmed"
-   }
-  }
- },
- {
-  "day": "2026-10-31",
-  "root": "38e8d1234e7a0d49fb2c196758f282b5b1416d6179bfbaf2a2f3235bef9c7230",
-  "bitcoin_block": 974047,
-  "chain": {
-   "base": {
-    "uid": "0x6c0b815063260c268dd1c3391774a053fdd29d057f6af1534392f35ba2aaf0de",
-    "tx": "57bc59a2fbd8e52de762b1611d68f63b512a1be1c7173208a395cdd4e3b91beb",
-    "url": "https://base.easscan.org/attestation/view/0x6c0b815063260c268dd1c3391774a053fdd29d057f6af1534392f35ba2aaf0de",
-    "tx_url": "https://basescan.org/tx/0x57bc59a2fbd8e52de762b1611d68f63b512a1be1c7173208a395cdd4e3b91beb",
-    "status": "confirmed"
-   },
-   "arweave": {
-    "id": "5UR4zWs79edtfyGrYnlphna0oCvdXhS7ZcNikTBrrFM",
-    "url": "https://arweave.net/raw/5UR4zWs79edtfyGrYnlphna0oCvdXhS7ZcNikTBrrFM",
-    "view_url": "https://viewblock.io/arweave/tx/5UR4zWs79edtfyGrYnlphna0oCvdXhS7ZcNikTBrrFM",
     "status": "confirmed"
    }
   }
