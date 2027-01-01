@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2027-01-01T00:22:02+00:00",
+    "generated_at": "2027-01-01T01:22:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -33,7 +33,15 @@
             "bitcoin_block": null,
             "sealed_at_utc": "2027-01-01 00:20:06",
             "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-31",
-            "chain": []
+            "chain": {
+                "base": {
+                    "uid": "0x0f8a5e32443abdd1f401fdce07325c0b38ded5a4eefdeec04203ae8a62f3300c",
+                    "tx": "8f7e1348836b267d6c13774026e5050280933f27e9cc60609d6793793078c7aa",
+                    "url": "https://base.easscan.org/attestation/view/0x0f8a5e32443abdd1f401fdce07325c0b38ded5a4eefdeec04203ae8a62f3300c",
+                    "tx_url": "https://basescan.org/tx/0x8f7e1348836b267d6c13774026e5050280933f27e9cc60609d6793793078c7aa",
+                    "status": "confirmed"
+                }
+            }
         },
         {
             "day": "2026-12-30",
@@ -20924,6 +20932,212 @@
         "note": "Replies published from the Dolvero admin desk while the signer is logged in are signed with this key over the reply hash (sha256 of the canonical payload)."
     },
     "reports": [
+        {
+            "month": "2026-12",
+            "sha256": "04f8e4b63c3187ac0ba8204a22cf17fe8540305c9557e03258a15205562a64d7",
+            "leaf": {
+                "salt": "d1454af85a9b62a444ce9523f6c92df479b82eee4043ea3850e58417a46ee323",
+                "leaf_hash": "246ab6aa57306c2950df6a97bd7b5665947bf2def4e955e67ff792378ab9cb05",
+                "day": "2027-01-01",
+                "sealed": false
+            },
+            "data": {
+                "anchors": {
+                    "arweave_records": 69,
+                    "base_attestations": 69,
+                    "bitcoin_blocks": [
+                        978401,
+                        978548,
+                        978685,
+                        978825,
+                        978947,
+                        979091,
+                        979217,
+                        979355,
+                        979490,
+                        979624,
+                        979741,
+                        979896,
+                        980059,
+                        980206,
+                        980345,
+                        980490,
+                        980616,
+                        980733,
+                        980864,
+                        980999,
+                        981116,
+                        981250,
+                        981366,
+                        981492,
+                        981616,
+                        981764,
+                        981916,
+                        982082,
+                        982228,
+                        982382
+                    ],
+                    "bitcoin_confirmed": 30,
+                    "days_sealed": 31,
+                    "roots": [
+                        {
+                            "day": "2026-12-01",
+                            "root": "912de23c7b7669e5bf91eb799ad0859a76d1675104365b68155cf406c22a32b7"
+                        },
+                        {
+                            "day": "2026-12-02",
+                            "root": "5bf075f08fa75f7da2cc9fc96c59e1a886b33f396e290fc71e82919f1f317b12"
+                        },
+                        {
+                            "day": "2026-12-03",
+                            "root": "ba919af0cdef14c83641aef8d129572a421707b328a86e3c6e12351b6d9872be"
+                        },
+                        {
+                            "day": "2026-12-04",
+                            "root": "831d093577fdf3b066a82fa081bb1d621de56554c5e360d18445f816f4c5ac36"
+                        },
+                        {
+                            "day": "2026-12-05",
+                            "root": "fb5eaeb16e618235830e7b43f978b7c0ff3eb34be82f8ff3858cec0fa037b9ae"
+                        },
+                        {
+                            "day": "2026-12-06",
+                            "root": "47727e7e44af393ca9d1a915ce08450aecbb0065a0c6446d961c429e9a18c21d"
+                        },
+                        {
+                            "day": "2026-12-07",
+                            "root": "4fa0129424c6a84dc1eede5b7495d9efd6451ac1ecd12d3afb6f80436137c659"
+                        },
+                        {
+                            "day": "2026-12-08",
+                            "root": "a2eb5222995f800aac29abb9fb4c714d1331bc7ca123c1876f35085b0fdaf8a4"
+                        },
+                        {
+                            "day": "2026-12-09",
+                            "root": "050ce1877fae05961019e0aec39a1c21ed61c0e5c2b3c4da7089132b8b3c6d34"
+                        },
+                        {
+                            "day": "2026-12-10",
+                            "root": "0fc6bf7e30a0188cb3314c07b51abfbc8cd246322135690b7b1a6f0fd9a2b08a"
+                        },
+                        {
+                            "day": "2026-12-11",
+                            "root": "89a4ae619fa55650d44120c4aab41e97a894d78d3a075ca94ea71962abd3c283"
+                        },
+                        {
+                            "day": "2026-12-12",
+                            "root": "a85bffdf77df874562509a803207c22858d3e59a82cb93cbd29cd65dd9e1c98e"
+                        },
+                        {
+                            "day": "2026-12-13",
+                            "root": "3a706fb2cb06f3a15fcb4321737ab0f933a49c0fb6ff2a28255f9a8a2f727e7c"
+                        },
+                        {
+                            "day": "2026-12-14",
+                            "root": "5ee73816c8d6599790580b0879d53380ce8b93370d1a6e9b0f93ead2db282d74"
+                        },
+                        {
+                            "day": "2026-12-15",
+                            "root": "a29ecf33934885febf48369e8e2b5f572d3e96f918dbf15401ffed523f2aee6e"
+                        },
+                        {
+                            "day": "2026-12-16",
+                            "root": "f6269efd2bc7e3c557afd09826f91b8ec231945fbbbcf43b46585bcdcb008e50"
+                        },
+                        {
+                            "day": "2026-12-17",
+                            "root": "92cb5de8025f51d7e9da19a7cdb55a5b28957920e3b9d691cd9949024af79eb6"
+                        },
+                        {
+                            "day": "2026-12-18",
+                            "root": "f81596a083a7809cf0198ade4a3c67856b3962113c4ab92e76dc2a2758af8c97"
+                        },
+                        {
+                            "day": "2026-12-19",
+                            "root": "7e0ad73c9e02295fd21b076d9fe46506366ea2365de514bef05ed36e5aec5343"
+                        },
+                        {
+                            "day": "2026-12-20",
+                            "root": "983a4dba9989ea40ece495f18398e69975e5a3dddd098cc18d7f9cfb565ab739"
+                        },
+                        {
+                            "day": "2026-12-21",
+                            "root": "2fad0b02282f1e2eef5417b8c3dd7b085e6a96260634a6ee80f16a91cccd7241"
+                        },
+                        {
+                            "day": "2026-12-22",
+                            "root": "a06ff2a279bfd5ab9dcd295772d0d85aed7c732d3fa1026c4f13d33323babb53"
+                        },
+                        {
+                            "day": "2026-12-23",
+                            "root": "133cadc562c23ffb6cacf3e06a9f5aea6e234b1feaddf63c1b2fd4e652c9c65b"
+                        },
+                        {
+                            "day": "2026-12-24",
+                            "root": "732d9f2370da8293164578d309e7eb84f30009af021d56680a7a903f809e5ea1"
+                        },
+                        {
+                            "day": "2026-12-25",
+                            "root": "fe6e3fa4cf230e8db85823210de0346e6542ffd2ff9f824380a48e8bfdb7e354"
+                        },
+                        {
+                            "day": "2026-12-26",
+                            "root": "a2073aa58107c7dcac8c21668b87af8f70eadd290f1e1e25b484c6fc453c4b78"
+                        },
+                        {
+                            "day": "2026-12-27",
+                            "root": "6f27738d151d26e26f89ab16f132420ee50bcae1d736f308898c0dffb807f770"
+                        },
+                        {
+                            "day": "2026-12-28",
+                            "root": "edcf1326e1c7b80dd354fd6d6adb910ea897d0501e2c7ffee602b63ad1c51b0b"
+                        },
+                        {
+                            "day": "2026-12-29",
+                            "root": "86eb29a4de60ecc638883f67405f59699499bc62b7aeb6e4ce24747965d4adbc"
+                        },
+                        {
+                            "day": "2026-12-30",
+                            "root": "64650a46e607f333f2046f0ab7f15bd1285708f189b33ae83b9523b744bfdc67"
+                        },
+                        {
+                            "day": "2026-12-31",
+                            "root": "84f7481c09b7cc9981824e1bdc5adafad5f06947f8a8b566c0e4545084732244"
+                        }
+                    ]
+                },
+                "closed": true,
+                "generated_at": "2027-01-01T00:40:04+00:00",
+                "mirror": {
+                    "feed": "https://dolvero.com/trust-feed.json",
+                    "github": "https://github.com/michal-sudo/trust-ledger"
+                },
+                "month": "2026-12",
+                "replies": {
+                    "dolvero": 20,
+                    "edited_versions": 0,
+                    "passkey_signed": 0,
+                    "trader_follow_ups": 0
+                },
+                "reviews": {
+                    "about_failed_accounts": 14,
+                    "average_rating": 4.33,
+                    "deleted_ever": 0,
+                    "distribution": {
+                        "1": 2,
+                        "4": 4,
+                        "5": 12
+                    },
+                    "hidden_in_month": 0,
+                    "hidden_reasons": [],
+                    "passkey_signed": 8,
+                    "published": 18,
+                    "total_to_date": 52
+                },
+                "schema": "dolvero-trust-report/1",
+                "signed_by": "Michal Król, CEO"
+            }
+        },
         {
             "month": "2026-11",
             "sha256": "4dd0580f736e8745a4e0d7c9b4b1ac071847922f37e7f33ff94a1dae1d19ad08",
