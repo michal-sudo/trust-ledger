@@ -1,6 +1,6 @@
 {
     "schema": "dolvero-trust/1",
-    "generated_at": "2026-12-31T23:22:01+00:00",
+    "generated_at": "2027-01-01T00:22:02+00:00",
     "rp_id": "app.dolvero.com",
     "leaf_scheme": {
         "leaf": "sha256(0x00 || \"dolvero.leaf.v1\" || salt || sha256(payload))",
@@ -26,6 +26,15 @@
         }
     },
     "anchors": [
+        {
+            "day": "2026-12-31",
+            "root": "84f7481c09b7cc9981824e1bdc5adafad5f06947f8a8b566c0e4545084732244",
+            "ots_status": "pending",
+            "bitcoin_block": null,
+            "sealed_at_utc": "2027-01-01 00:20:06",
+            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-12-31",
+            "chain": []
+        },
         {
             "day": "2026-12-30",
             "root": "64650a46e607f333f2046f0ab7f15bd1285708f189b33ae83b9523b744bfdc67",
@@ -1379,29 +1388,6 @@
                     "id": "5uamCZc1Drrmcbq9jvv2YHi1vsvWmihoUnnyfdz9fAc",
                     "url": "https://arweave.net/raw/5uamCZc1Drrmcbq9jvv2YHi1vsvWmihoUnnyfdz9fAc",
                     "view_url": "https://viewblock.io/arweave/tx/5uamCZc1Drrmcbq9jvv2YHi1vsvWmihoUnnyfdz9fAc",
-                    "status": "confirmed"
-                }
-            }
-        },
-        {
-            "day": "2026-11-01",
-            "root": "a948e0ff4cbdc7309b4404bb030827c6d22e39f6dcb4ff7d0472b09d8de7ffea",
-            "ots_status": "complete",
-            "bitcoin_block": 974194,
-            "sealed_at_utc": "2026-11-02 00:20:07",
-            "ots_url": "https://app.dolvero.com/api/trust/ots.php?day=2026-11-01",
-            "chain": {
-                "base": {
-                    "uid": "0xf48353191e9e1103fe43b18a6708dccaf564fc3844541e8c0a27a5ccb4690223",
-                    "tx": "3cb6757d59dfcd26c3e041c7bd011073a0aea824bee6f616f8cf4c07bfcd90ae",
-                    "url": "https://base.easscan.org/attestation/view/0xf48353191e9e1103fe43b18a6708dccaf564fc3844541e8c0a27a5ccb4690223",
-                    "tx_url": "https://basescan.org/tx/0x3cb6757d59dfcd26c3e041c7bd011073a0aea824bee6f616f8cf4c07bfcd90ae",
-                    "status": "confirmed"
-                },
-                "arweave": {
-                    "id": "g3FHszG-rh2bVaOaMO49MeaCQETMNY2jojt5-c-gWFU",
-                    "url": "https://arweave.net/raw/g3FHszG-rh2bVaOaMO49MeaCQETMNY2jojt5-c-gWFU",
-                    "view_url": "https://viewblock.io/arweave/tx/g3FHszG-rh2bVaOaMO49MeaCQETMNY2jojt5-c-gWFU",
                     "status": "confirmed"
                 }
             }
