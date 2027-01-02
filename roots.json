@@ -10,6 +10,12 @@
     "url": "https://base.easscan.org/attestation/view/0xa238f94f0877e714dd1ab6c19d6308b54c6de6412f810cb76a516698dadb1ec3",
     "tx_url": "https://basescan.org/tx/0x20991b9126ef94ac0dfb8aaf0bb0e8c584b3e0796bc10297439652bf4d971339",
     "status": "confirmed"
+   },
+   "arweave": {
+    "id": "ei_BbHqUmDv-WIRhrqevHHQFULVzgeOzZUAMqdUymko",
+    "url": "https://arweave.net/raw/ei_BbHqUmDv-WIRhrqevHHQFULVzgeOzZUAMqdUymko",
+    "view_url": "https://viewblock.io/arweave/tx/ei_BbHqUmDv-WIRhrqevHHQFULVzgeOzZUAMqdUymko",
+    "status": "confirmed"
    }
   }
  },
